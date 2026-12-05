@@ -1,0 +1,254 @@
+{
+ "fecha": null,
+ "tc": null,
+ "tcFecha": null,
+ "canasta": [
+  {
+   "id": "lacteos-leche-entera",
+   "nombre": "Leche entera",
+   "unidad": "L"
+  },
+  {
+   "id": "lacteos-leche-deslactosada",
+   "nombre": "Leche deslactosada",
+   "unidad": "L"
+  },
+  {
+   "id": "lacteos-huevo-30-piezas",
+   "nombre": "Huevo 30 piezas",
+   "unidad": "charola"
+  },
+  {
+   "id": "lacteos-huevo-docena",
+   "nombre": "Huevo docena",
+   "unidad": "paq"
+  },
+  {
+   "id": "lacteos-mantequilla",
+   "nombre": "Mantequilla",
+   "unidad": "barra"
+  },
+  {
+   "id": "lacteos-queso-fresco",
+   "nombre": "Queso fresco",
+   "unidad": "pza"
+  },
+  {
+   "id": "lacteos-yogur-griego",
+   "nombre": "Yogur griego",
+   "unidad": "bote"
+  },
+  {
+   "id": "carnes-pechuga-de-pollo",
+   "nombre": "Pechuga de pollo",
+   "unidad": "kg"
+  },
+  {
+   "id": "carnes-carne-molida-de-res",
+   "nombre": "Carne molida de res",
+   "unidad": "kg"
+  },
+  {
+   "id": "carnes-bistec-de-res",
+   "nombre": "Bistec de res",
+   "unidad": "kg"
+  },
+  {
+   "id": "carnes-arrachera",
+   "nombre": "Arrachera",
+   "unidad": "kg"
+  },
+  {
+   "id": "carnes-tocino",
+   "nombre": "Tocino",
+   "unidad": "paq"
+  },
+  {
+   "id": "carnes-jamon",
+   "nombre": "Jamón",
+   "unidad": "paq"
+  },
+  {
+   "id": "carnes-salmon",
+   "nombre": "Salmón",
+   "unidad": "kg"
+  },
+  {
+   "id": "frutas-aguacate",
+   "nombre": "Aguacate",
+   "unidad": "kg"
+  },
+  {
+   "id": "frutas-jitomate",
+   "nombre": "Jitomate",
+   "unidad": "kg"
+  },
+  {
+   "id": "frutas-cebolla-blanca",
+   "nombre": "Cebolla blanca",
+   "unidad": "kg"
+  },
+  {
+   "id": "frutas-limon",
+   "nombre": "Limón",
+   "unidad": "kg"
+  },
+  {
+   "id": "frutas-platano",
+   "nombre": "Plátano",
+   "unidad": "kg"
+  },
+  {
+   "id": "frutas-manzana",
+   "nombre": "Manzana",
+   "unidad": "kg"
+  },
+  {
+   "id": "frutas-papa",
+   "nombre": "Papa",
+   "unidad": "kg"
+  },
+  {
+   "id": "frutas-fresa",
+   "nombre": "Fresa",
+   "unidad": "caja"
+  },
+  {
+   "id": "pan-tortillas-de-maiz",
+   "nombre": "Tortillas de maíz",
+   "unidad": "kg"
+  },
+  {
+   "id": "pan-tortillas-de-harina",
+   "nombre": "Tortillas de harina",
+   "unidad": "paq"
+  },
+  {
+   "id": "pan-pan-de-caja-blanco",
+   "nombre": "Pan de caja blanco",
+   "unidad": "paq"
+  },
+  {
+   "id": "abarrotes-arroz",
+   "nombre": "Arroz",
+   "unidad": "kg"
+  },
+  {
+   "id": "abarrotes-frijol-pinto",
+   "nombre": "Frijol pinto",
+   "unidad": "kg"
+  },
+  {
+   "id": "abarrotes-aceite-vegetal",
+   "nombre": "Aceite vegetal",
+   "unidad": "botella"
+  },
+  {
+   "id": "abarrotes-aceite-de-oliva",
+   "nombre": "Aceite de oliva",
+   "unidad": "botella"
+  },
+  {
+   "id": "abarrotes-azucar",
+   "nombre": "Azúcar",
+   "unidad": "kg"
+  },
+  {
+   "id": "abarrotes-atun-en-lata",
+   "nombre": "Atún en lata",
+   "unidad": "lata"
+  },
+  {
+   "id": "abarrotes-pasta-espagueti",
+   "nombre": "Pasta espagueti",
+   "unidad": "paq"
+  },
+  {
+   "id": "desayuno-cafe-molido",
+   "nombre": "Café molido",
+   "unidad": "bolsa"
+  },
+  {
+   "id": "desayuno-cereal",
+   "nombre": "Cereal",
+   "unidad": "caja"
+  },
+  {
+   "id": "desayuno-avena",
+   "nombre": "Avena",
+   "unidad": "bolsa"
+  },
+  {
+   "id": "bebidas-agua-embotellada",
+   "nombre": "Agua embotellada",
+   "unidad": "paq"
+  },
+  {
+   "id": "bebidas-refresco-de-cola",
+   "nombre": "Refresco de cola",
+   "unidad": "botella"
+  },
+  {
+   "id": "bebidas-cerveza",
+   "nombre": "Cerveza",
+   "unidad": "paq"
+  },
+  {
+   "id": "limpieza-detergente-para-ropa",
+   "nombre": "Detergente para ropa",
+   "unidad": "pza"
+  },
+  {
+   "id": "limpieza-papel-higienico",
+   "nombre": "Papel higiénico",
+   "unidad": "paq"
+  },
+  {
+   "id": "limpieza-toallas-de-papel",
+   "nombre": "Toallas de papel",
+   "unidad": "paq"
+  },
+  {
+   "id": "limpieza-jabon-para-trastes",
+   "nombre": "Jabón para trastes",
+   "unidad": "botella"
+  },
+  {
+   "id": "limpieza-bolsas-para-basura",
+   "nombre": "Bolsas para basura",
+   "unidad": "paq"
+  },
+  {
+   "id": "limpieza-cloro",
+   "nombre": "Cloro",
+   "unidad": "botella"
+  },
+  {
+   "id": "higiene-champu",
+   "nombre": "Champú",
+   "unidad": "botella"
+  },
+  {
+   "id": "higiene-pasta-de-dientes",
+   "nombre": "Pasta de dientes",
+   "unidad": "pza"
+  },
+  {
+   "id": "mascotas-croquetas-para-perro",
+   "nombre": "Croquetas para perro",
+   "unidad": "bulto"
+  },
+  {
+   "id": "hogar-pilas-aa",
+   "nombre": "Pilas AA",
+   "unidad": "paq"
+  },
+  {
+   "id": "hogar-focos-led",
+   "nombre": "Focos LED",
+   "unidad": "paq"
+  }
+ ],
+ "precios": {},
+ "ofertas": []
+}

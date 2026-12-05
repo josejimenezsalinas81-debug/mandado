@@ -1,0 +1,51 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'mx.jjs.mandado'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'mx.jjs.mandado'
+        minSdk 29
+        targetSdk 34
+        versionCode((System.getenv('GITHUB_RUN_NUMBER') ?: '1').toInteger())
+        versionName "1.0." + (System.getenv('GITHUB_RUN_NUMBER') ?: '0')
+    }
+
+    // La pantalla de la app vive en /web: se empaqueta como respaldo sin conexion
+    // y la app descarga sola la version mas nueva desde el repositorio.
+    sourceSets {
+        main { assets.srcDirs = ['../web'] }
+    }
+
+    // Llave fija para que cada version nueva se instale encima de la anterior sin
+    // borrar los datos. No esta en el repositorio: la compilacion la toma de los
+    // secretos FIRMA_B64 y FIRMA_CLAVE.
+    signingConfigs {
+        app {
+            storeFile file('firma.jks')
+            storePassword System.getenv('FIRMA_CLAVE') ?: ''
+            keyAlias 'app'
+            keyPassword System.getenv('FIRMA_CLAVE') ?: ''
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.app
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    lint {
+        checkReleaseBuilds false
+        abortOnError false
+    }
+}

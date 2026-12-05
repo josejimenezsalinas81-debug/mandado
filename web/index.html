@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<!--mandado-app-->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mandado Tijuana–San Diego</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Plan: app de una columna para teléfono; tiendas por país, cada tienda con su pantalla; verde para México y azul para Estados Unidos. */
+:root{--bg:#f3f6f1;--card:#ffffff;--ink:#16221b;--mut:#5d6b62;--line:#dbe3da;--acc:#1c7a4b;--acc-ink:#ffffff;--mx:#1c7a4b;--us:#2a5db0;--warn:#b4690e;--bad:#b3261e;--soft:#e6efe6;
+--disp:"Bricolage Grotesque","Figtree",system-ui,sans-serif;--body:"Figtree",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101612;--card:#18211b;--ink:#e8efe9;--mut:#9aa89e;--line:#2a372e;--acc:#4fbf85;--acc-ink:#08130c;--mx:#4fbf85;--us:#7fa8ee;--warn:#e0a04a;--bad:#f0837b;--soft:#1f2b23;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#101612;--card:#18211b;--ink:#e8efe9;--mut:#9aa89e;--line:#2a372e;--acc:#4fbf85;--acc-ink:#08130c;--mx:#4fbf85;--us:#7fa8ee;--warn:#e0a04a;--bad:#f0837b;--soft:#1f2b23;color-scheme:dark}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.45 var(--body);padding:0 16px 96px;font-variant-numeric:tabular-nums}
+main{max-width:640px;margin:0 auto}
+h1,h2,h3{font-family:var(--disp);text-wrap:balance;margin:0}
+button,input,select{font:inherit;color:inherit}
+a{color:var(--acc)}
+:focus-visible{outline:3px solid var(--us);outline-offset:2px}
+header.top{max-width:640px;margin:0 auto;padding:18px 0 6px;display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap}
+header.top h1{font-size:30px;font-weight:800;letter-spacing:-.02em;line-height:1}
+header.top p{margin:4px 0 0;color:var(--mut);font-size:13px}
+#estado{font-size:12px;color:var(--mut);background:none;border:0;padding:6px 0;cursor:pointer;text-align:right}
+#estado u{color:var(--acc);font-weight:700;text-decoration:none}
+#nueva{background:var(--ink);color:var(--bg);border-radius:12px;padding:10px 14px;display:flex;justify-content:space-between;align-items:center;gap:10px;font-weight:600;margin:6px auto 0;max-width:640px}
+#nueva[hidden]{display:none}
+.view h2{font-size:20px;margin:14px 0 8px}
+.view h2 small{font-family:var(--body);font-size:13px;color:var(--mut);font-weight:600;margin-left:6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin:0 0 12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--acc);background:var(--acc);color:var(--acc-ink);font-weight:600;text-decoration:none;cursor:pointer}
+.btn.sec{background:transparent;color:var(--acc)}
+.btn.min{min-height:36px;padding:0 12px;font-size:14px}
+.btn.bad{border-color:var(--bad);background:transparent;color:var(--bad)}
+.btn[disabled]{opacity:.45;cursor:default}
+.pill{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:99px;border:1px solid currentColor;letter-spacing:.03em;white-space:nowrap}
+.pill.mx{color:var(--mx)}.pill.us{color:var(--us)}.pill.w{color:var(--warn)}
+.mut{color:var(--mut);font-size:13px}
+.empty{text-align:center;padding:18px 10px;color:var(--mut)}
+label.f{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--mut);font-weight:600;flex:1 1 140px;min-width:0}
+input[type=text],input[type=number],input[type=date],input[type=search],select{min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--bg);padding:0 10px;width:100%;min-width:0;font-weight:500;color:var(--ink)}
+.frow{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+/* tarjetas de tienda */
+a.tienda{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit;border-left:6px solid var(--mx)}
+a.tienda.us{border-left-color:var(--us)}
+a.tienda div{flex:1;min-width:0}
+a.tienda b{font-family:var(--disp);font-size:19px;display:block}
+a.tienda .n{flex:none;font-family:var(--disp);font-size:22px;font-weight:800;min-width:40px;height:40px;border-radius:99px;background:var(--soft);display:grid;place-items:center;padding:0 8px}
+a.tienda .n.z{color:var(--mut);font-weight:600}
+a.tienda i{font-style:normal;color:var(--mut);font-size:22px}
+.atras{display:inline-block;margin-top:12px;font-weight:700;text-decoration:none}
+/* renglones */
+.grp-h{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:6px}
+.grp-h h3{font-size:17px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.it{display:flex;align-items:center;gap:10px;padding:8px 0;border-top:1px solid var(--line)}
+.it:first-child,.it.p0{border-top:0}
+.it .nm{flex:1;min-width:0;background:none;border:0;text-align:left;padding:4px 0;cursor:pointer}
+.it .nm b{display:block;font-weight:600;overflow-wrap:anywhere}
+.it.hecho .nm b{text-decoration:line-through;color:var(--mut)}
+.chk{flex:none;width:30px;height:30px;border-radius:50%;border:2px solid var(--line);background:transparent;cursor:pointer;display:grid;place-items:center;font-weight:800;color:var(--acc-ink)}
+.chk[aria-pressed=true]{background:var(--acc);border-color:var(--acc)}
+.step{display:flex;align-items:center;gap:2px;flex:none}
+.step button{width:34px;height:34px;border-radius:8px;border:1px solid var(--line);background:var(--bg);font-weight:700;cursor:pointer}
+.step span{min-width:26px;text-align:center;font-weight:700}
+.pr{flex:none;min-width:60px;text-align:right;font-weight:600;font-size:14px}
+.grp-f{display:flex;justify-content:flex-end;padding-top:10px;border-top:1px solid var(--line)}
+.pais{font-family:var(--disp);font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);margin:16px 0 6px}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:8px 0 10px;scrollbar-width:none}
+.chips button{flex:none;min-height:36px;padding:0 12px;border-radius:99px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-weight:600;font-size:14px}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.cat-h{font-family:var(--disp);font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);margin:14px 0 2px}
+/* gastos */
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-bottom:12px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}
+.tile b{display:block;font-family:var(--disp);font-size:22px;line-height:1.1;overflow-wrap:anywhere}
+.tile span{font-size:12px;color:var(--mut);font-weight:600}
+.mes{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:6px 0 10px}
+.mes b{font-family:var(--disp);font-size:18px;text-transform:capitalize}
+.bar{margin:10px 0}
+.bar .l{display:flex;justify-content:space-between;gap:8px;font-size:14px;font-weight:600}
+.bar .t{height:10px;background:var(--soft);border-radius:99px;overflow:hidden;margin-top:4px}
+.bar .t i{display:block;height:100%;border-radius:99px;background:var(--mx)}
+.bar.us .t i{background:var(--us)}
+.vis{display:flex;gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}
+.vis div{flex:1;min-width:0}
+.cmp{padding:10px 0;border-top:1px solid var(--line)}
+.cmp .r{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:14px;margin-top:2px;align-items:center}
+.of{padding:8px 0;border-top:1px solid var(--line)}
+/* hoja */
+#hoja{position:fixed;inset:0;background:rgba(0,0,0,.45);display:flex;align-items:flex-end;justify-content:center;z-index:20}
+#hoja[hidden]{display:none}
+#hoja .p{background:var(--card);width:100%;max-width:640px;max-height:90%;overflow:auto;border-radius:18px 18px 0 0;padding:18px 16px 24px;display:flex;flex-direction:column;gap:12px}
+#hoja h3{font-size:20px}
+.prow{display:flex;align-items:center;gap:8px;padding:5px 0}
+.prow span.n{flex:1;min-width:0;font-weight:600;font-size:14px}
+.prow input{width:104px;flex:none;min-height:40px}
+.prow small{width:34px;color:var(--mut);font-weight:700}
+/* nav */
+nav.tabs{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);display:flex;justify-content:center;z-index:10;padding-bottom:env(safe-area-inset-bottom,0)}
+nav.tabs a{flex:1;max-width:160px;text-align:center;padding:12px 2px;text-decoration:none;color:var(--mut);font-weight:700;font-size:14px;border-top:3px solid transparent}
+nav.tabs a[aria-current=page]{color:var(--acc);border-top-color:var(--acc)}
+nav.tabs sup{font-size:11px;background:var(--acc);color:var(--acc-ink);border-radius:99px;padding:0 6px;margin-left:3px}
+nav.tabs sup:empty{display:none}
+#toast{position:fixed;left:50%;bottom:76px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-weight:600;font-size:14px;z-index:30;max-width:90%}
+#toast[hidden]{display:none}
+</style>
+</head>
+<body>
+<header class="top">
+  <div><h1>Mandado</h1><p>Tijuana y San Diego, hasta Mission Valley</p></div>
+  <button id="estado" type="button">Sin revisión semanal todavía · <u>Actualizar</u></button>
+</header>
+<div id="nueva" hidden><span>Hay una versión nueva de la app.</span><button class="btn min" type="button" id="nueva-btn">Actualizar</button></div>
+<main>
+<section class="view" id="v-mexico">
+  <h2>Tiendas en Tijuana<small>toca una para elegir qué comprar</small></h2>
+  <div id="mx-tiendas"></div>
+</section>
+
+<section class="view" id="v-eeuu" hidden>
+  <h2>Tiendas en San Diego<small>hasta Mission Valley</small></h2>
+  <div id="us-tiendas"></div>
+  <div class="card">
+    <div class="frow">
+      <label class="f">Pesos por dólar<input type="number" id="tc" step="0.01" min="0" inputmode="decimal" placeholder="ej. 18.50"></label>
+      <button class="btn sec" id="tc-guardar" type="button">Guardar</button>
+    </div>
+    <p class="mut" id="tc-nota" style="margin:8px 0 0"></p>
+  </div>
+  <div class="card"><h3>Conviene comprarlo allá</h3><p class="mut" style="margin:4px 0 6px">Productos con mejor precio registrado en San Diego que en Tijuana. Revisa que la presentación sea parecida.</p><div id="us-conviene"></div></div>
+  <div class="card"><h3>Sale mejor en Tijuana</h3><div id="mx-conviene"></div></div>
+</section>
+
+<section class="view" id="v-tienda" hidden>
+  <a class="atras" id="t-atras" href="#mexico">‹ Tiendas</a>
+  <div id="t-head"></div>
+  <div class="card" id="t-lista"></div>
+  <div class="card" id="t-ofertas"></div>
+  <h2>Productos</h2>
+  <div class="frow">
+    <label class="f" style="flex:1 1 200px">Buscar<input type="search" id="q" placeholder="leche, pilas, croquetas…" autocomplete="off"></label>
+    <button class="btn sec" id="btn-nuevo" type="button">+ Producto propio</button>
+  </div>
+  <div class="chips" id="chips"></div>
+  <div id="t-prods"></div>
+</section>
+
+<section class="view" id="v-lista" hidden>
+  <h2>Qué comprar en cada tienda</h2>
+  <p class="mut" id="lista-resumen"></p>
+  <div id="lista-body"></div>
+</section>
+
+<section class="view" id="v-gastos" hidden>
+  <h2>Gasto por tienda</h2>
+  <form class="card" id="f-gasto">
+    <div class="frow">
+      <label class="f">Tienda<select id="g-tienda" required></select></label>
+      <label class="f">Fecha<input type="date" id="g-fecha" required></label>
+    </div>
+    <div class="frow" style="margin-top:10px">
+      <label class="f">Total del ticket<input type="number" id="g-total" step="0.01" min="0" inputmode="decimal" required placeholder="0.00"></label>
+      <label class="f" style="flex:0 1 110px">Moneda<select id="g-moneda"><option value="MXN">Pesos</option><option value="USD">Dólares</option></select></label>
+    </div>
+    <div class="frow" style="margin-top:10px">
+      <label class="f">Nota (opcional)<input type="text" id="g-nota" maxlength="80" placeholder="despensa de la semana"></label>
+      <button class="btn" type="submit">Guardar gasto</button>
+    </div>
+  </form>
+  <div class="mes"><button class="btn sec min" id="mes-prev" type="button" aria-label="Mes anterior">‹</button><b id="mes-label"></b><button class="btn sec min" id="mes-next" type="button" aria-label="Mes siguiente">›</button></div>
+  <div class="tiles" id="g-tiles"></div>
+  <div class="card" id="g-barras"></div>
+  <div class="card" id="g-visitas"></div>
+  <p class="mut">Tu lista y tus gastos se guardan solo en este teléfono. Si desinstalas la app, se borran.</p>
+</section>
+</main>
+
+<div id="hoja" hidden><div class="p" id="hoja-p" role="dialog" aria-modal="true"></div></div>
+<div id="toast" hidden role="status"></div>
+
+<nav class="tabs" aria-label="Secciones">
+  <a href="#mexico" data-v="mexico">México</a>
+  <a href="#eeuu" data-v="eeuu">EE. UU.</a>
+  <a href="#lista" data-v="lista">Lista<sup id="nav-count"></sup></a>
+  <a href="#gastos" data-v="gastos">Gastos</a>
+</nav>
+
+<script>
+"use strict";
+const DATA_URL="https://raw.githubusercontent.com/josejimenezsalinas81-debug/mandado/main/web/datos.json";
+const STORES=[
+ {id:"calimax",n:"Calimax",pais:"MX",url:"https://www.calimax.com.mx/"},
+ {id:"soriana",n:"Soriana",pais:"MX",url:"https://www.soriana.com/"},
+ {id:"florido",n:"El Florido",pais:"MX",url:"https://www.elflorido.com.mx/"},
+ {id:"costco-mx",n:"Costco México",pais:"MX",url:"https://www.costco.com.mx/"},
+ {id:"homedepot-mx",n:"Home Depot México",pais:"MX",url:"https://www.homedepot.com.mx/",solo:["hogar","limpieza","otros"]},
+ {id:"walmart-us",n:"Walmart",pais:"US",url:"https://www.walmart.com/"},
+ {id:"costco-us",n:"Costco USA",pais:"US",url:"https://www.costco.com/"},
+ {id:"target",n:"Target",pais:"US",url:"https://www.target.com/"},
+ {id:"traderjoes",n:"Trader Joe's",pais:"US",url:"https://www.traderjoes.com/",sin:["hogar"]},
+ {id:"sprouts",n:"Sprouts",pais:"US",url:"https://www.sprouts.com/",sin:["hogar"]}];
+const SMAP=Object.fromEntries(STORES.map(s=>[s.id,s]));
+const mon=s=>s&&s.pais==="US"?"USD":"MXN";
+const CATS=[["frutas","Frutas y verduras"],["carnes","Carnes, pollo y pescado"],["lacteos","Lácteos y huevo"],["pan","Pan y tortillas"],["abarrotes","Abarrotes"],["desayuno","Cereales y café"],["bebidas","Bebidas"],["botanas","Botanas y dulces"],["congelados","Congelados"],["limpieza","Limpieza"],["higiene","Cuidado personal"],["mascotas","Mascotas"],["hogar","Hogar y ferretería"],["otros","Otros"]];
+const CATN=Object.fromEntries(CATS);
+const BASE_TXT={
+frutas:"Aguacate|kg;Ajo|pza;Apio|pza;Arándanos|caja;Brócoli|pza;Calabacita|kg;Cebolla blanca|kg;Cebolla morada|kg;Champiñones|charola;Chile jalapeño|kg;Chile serrano|kg;Cilantro|manojo;Elote|pza;Ensalada en bolsa|bolsa;Espinaca|bolsa;Fresa|caja;Jitomate|kg;Lechuga|pza;Limón|kg;Mango|kg;Manzana|kg;Melón|pza;Naranja|kg;Nopales|kg;Papa|kg;Papaya|pza;Pepino|kg;Pimiento morrón|kg;Piña|pza;Plátano|kg;Sandía|pza;Tomate verde|kg;Uva|kg;Zanahoria|kg",
+carnes:"Arrachera|kg;Bistec de res|kg;Camarón|kg;Carne molida de res|kg;Carne para asar|kg;Chorizo|paq;Chuleta de cerdo|kg;Costilla de cerdo|kg;Filete de pescado|kg;Jamón|paq;Pechuga de pavo|paq;Pechuga de pollo|kg;Pierna y muslo de pollo|kg;Pollo entero|pza;Pollo rostizado|pza;Salchichas|paq;Salmón|kg;Tocino|paq",
+lacteos:"Crema|bote;Huevo 30 piezas|charola;Huevo docena|paq;Leche de almendra|L;Leche deslactosada|L;Leche entera|L;Mantequilla|barra;Margarina|pza;Queso cheddar|paq;Queso crema|pza;Queso fresco|pza;Queso manchego rebanado|paq;Queso Oaxaca|kg;Queso panela|pza;Queso rallado|bolsa;Requesón|pza;Yogur bebible|paq;Yogur griego|bote;Yogur natural|bote",
+pan:"Bagels|paq;Bolillo|pza;Pan de caja blanco|paq;Pan dulce|pza;Pan integral|paq;Pan para hamburguesa|paq;Pan para hot dog|paq;Tortillas de harina|paq;Tortillas de maíz|kg;Tostadas|paq",
+abarrotes:"Aceite de oliva|botella;Aceite vegetal|botella;Almendras|bolsa;Arroz|kg;Atún en lata|lata;Azúcar|kg;Caldo de pollo líquido|caja;Canela|bolsa;Cátsup|botella;Chiles en lata|lata;Consomé de pollo|frasco;Crema de cacahuate|frasco;Elote en lata|lata;Frijol negro|kg;Frijol pinto|kg;Frijoles refritos|lata;Gelatina|caja;Harina de trigo|kg;Harina para hot cakes|caja;Leche condensada|lata;Leche evaporada|lata;Lentejas|bolsa;Mayonesa|frasco;Mermelada|frasco;Miel|botella;Mostaza|botella;Nueces|bolsa;Pasta espagueti|paq;Pasta para sopa|paq;Pimienta|frasco;Puré de tomate|pza;Sal|pza;Salsa de soya|botella;Salsa picante|botella;Sardinas|lata;Sopa instantánea|pza;Vinagre|botella",
+desayuno:"Avena|bolsa;Barras de granola|caja;Café en cápsulas|caja;Café molido|bolsa;Café soluble|frasco;Cereal|caja;Chocolate en polvo|bote;Granola|bolsa;Jarabe de maple|botella;Sustituto de crema|frasco;Té|caja",
+bebidas:"Agua embotellada|paq;Agua mineral|paq;Bebida deportiva|botella;Bebida energética|lata;Cerveza|paq;Garrafón de agua|pza;Jugo de manzana|L;Jugo de naranja|L;Refresco de cola|botella;Refresco de sabor|botella;Té helado|botella;Tequila|botella;Vino tinto|botella",
+botanas:"Cacahuates|bolsa;Chicles|paq;Chocolate|barra;Dulces|bolsa;Fruta seca|bolsa;Galletas dulces|paq;Galletas saladas|caja;Palomitas|caja;Papas fritas|bolsa;Totopos|bolsa",
+congelados:"Camarón congelado|bolsa;Fruta congelada|bolsa;Hamburguesas congeladas|caja;Helado|bote;Hielo|bolsa;Nuggets de pollo|bolsa;Papas a la francesa|bolsa;Pizza congelada|pza;Verduras congeladas|bolsa;Waffles congelados|caja",
+limpieza:"Aromatizante|pza;Bolsas para basura|paq;Bolsas resellables|caja;Cloro|botella;Desinfectante en aerosol|pza;Detergente para lavavajillas|caja;Detergente para ropa|pza;Esponjas|paq;Fibras|paq;Insecticida|pza;Jabón para trastes|botella;Limpiador de vidrios|botella;Limpiador multiusos|botella;Limpiador para baño|botella;Papel aluminio|rollo;Papel higiénico|paq;Plástico para envolver|rollo;Quitamanchas|pza;Servilletas|paq;Suavizante|botella;Toallas de papel|paq;Toallitas desinfectantes|bote",
+higiene:"Acondicionador|botella;Alcohol|botella;Algodón|bolsa;Cepillo de dientes|pza;Champú|botella;Cotonetes|caja;Crema corporal|botella;Crema para afeitar|pza;Curitas|caja;Desodorante|pza;Enjuague bucal|botella;Gel antibacterial|botella;Hilo dental|pza;Jabón de baño|paq;Jabón líquido para manos|botella;Pañuelos desechables|caja;Pasta de dientes|pza;Protector solar|pza;Rastrillos|paq;Toallas femeninas|paq",
+mascotas:"Alimento húmedo para perro|lata;Arena para gato|bolsa;Bolsas para desechos|paq;Champú para perro|botella;Croquetas para gato|bulto;Croquetas para perro|bulto;Premios para perro|bolsa;Tapetes entrenadores|paq",
+hogar:"Brochas y rodillos|pza;Candado|pza;Carbón|bolsa;Cinta adhesiva|rollo;Cubeta|pza;Encendedor|pza;Escoba|pza;Extensión eléctrica|pza;Fertilizante|pza;Filtro de agua|pza;Filtro para aire acondicionado|pza;Focos LED|paq;Gas propano para asador|tanque;Guantes de limpieza|par;Manguera|pza;Pegamento|pza;Pilas AA|paq;Pilas AAA|paq;Pintura|galón;Platos desechables|paq;Silicón sellador|tubo;Tierra para plantas|bolsa;Trapeador|pza;Vasos desechables|paq;Velas|paq"};
+const norm=s=>String(s||"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
+const slug=s=>norm(s).replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+const BASE={};
+for(const c in BASE_TXT)for(const t of BASE_TXT[c].split(";")){const[n,u]=t.split("|");BASE[c+"-"+slug(n)]={nombre:n,cat:c,unidad:u};}
+
+const $=s=>document.querySelector(s);
+function h(tag,attrs,...kids){const e=document.createElement(tag);if(attrs)for(const k in attrs){const v=attrs[k];if(v==null||v===false)continue;if(k==="class")e.className=v;else if(k==="text")e.textContent=v;else if(k.slice(0,2)==="on")e.addEventListener(k.slice(2),v);else e.setAttribute(k,v===true?"":v);}for(const c of kids.flat()){if(c==null||c===false)continue;e.append(c.nodeType?c:document.createTextNode(String(c)));}return e;}
+const nf=new Intl.NumberFormat("es-MX",{minimumFractionDigits:2,maximumFractionDigits:2});
+const money=(n,m)=>(m==="USD"?"US$":"$")+nf.format(+n||0);
+const hoy=()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");};
+const fechaTxt=f=>{const m=/^(\d{4})-(\d{2})-(\d{2})/.exec(String(f||""));if(!m)return String(f||"");return new Date(+m[1],+m[2]-1,+m[3]).toLocaleDateString("es-MX",{day:"numeric",month:"short"});};
+const byName=(a,b)=>a.nombre.localeCompare(b.nombre,"es");
+let toastT;function toast(t){const e=$("#toast");e.textContent=t;e.hidden=false;clearTimeout(toastT);toastT=setTimeout(()=>e.hidden=true,2600);}
+
+/* ---------- datos en el teléfono ---------- */
+const KEY="mandado.v1";
+let S={items:{},propios:{},precios:{},visitas:[],tc:null,tcFecha:null,datos:null};
+try{const r=JSON.parse(localStorage.getItem(KEY)||"null");if(r&&typeof r==="object")S=Object.assign(S,r);}catch(e){}
+for(const k of["items","propios","precios"])if(!S[k]||typeof S[k]!=="object")S[k]={};
+if(!Array.isArray(S.visitas))S.visitas=[];
+let avisoGuardar=false;
+function persist(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){if(!avisoGuardar){avisoGuardar=true;toast("No se pudo guardar en el teléfono.");}}}
+const D=()=>(S.datos&&typeof S.datos==="object")?S.datos:{};
+const tcAct=()=>+S.tc||+D().tc||0;
+function precio(pid,sid){const m=S.precios[pid]&&S.precios[pid][sid];const dp=D().precios;const d=dp&&dp[pid]&&dp[pid][sid];const a=m&&+m.p>0?m:null,b=d&&+d.p>0?d:null;if(a&&b)return String(a.f||"")>=String(b.f||"")?a:b;return a||b;}
+function prodInfo(id){const b=BASE[id]||S.propios[id];if(!b)return null;return{id,nombre:String(b.nombre||"Sin nombre"),cat:CATN[b.cat]?b.cat:"otros",unidad:String(b.unidad||""),propio:!BASE[id]};}
+function allProds(){return Object.keys(BASE).concat(Object.keys(S.propios)).map(prodInfo).filter(Boolean);}
+function setItem(sid,pid,patch){if(patch===null){if(S.items[sid])delete S.items[sid][pid];}else{const g=S.items[sid]||(S.items[sid]={});g[pid]=Object.assign({c:1,h:false},g[pid],patch);}persist();renderAll();}
+function itemsDe(sid){const g=S.items[sid]||{};return Object.keys(g).map(pid=>{const p=prodInfo(pid);return p?Object.assign(p,{c:+g[pid].c>0?+g[pid].c:1,h:!!g[pid].h}):null;}).filter(Boolean).sort(byName);}
+function ofertasDe(sid){const o=D().ofertas;return Array.isArray(o)?o.filter(x=>x&&x.tienda===sid):[];}
+function subtotal(sid,its){let t=0,sin=0;for(const p of its){const x=precio(p.id,sid);if(x)t+=+x.p*p.c;else sin++;}return{t,sin};}
+
+async function cargarDatos(manual){try{const r=await fetch(DATA_URL+"?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw new Error("http");const j=await r.json();if(j&&typeof j==="object"){S.datos=j;persist();pintarEstado();pintarTc();renderAll();if(manual)toast("Precios y ofertas al día");}}catch(e){if(manual)toast("No se pudo actualizar. Revisa tu conexión.");}}
+function pintarEstado(){const e=$("#estado");e.replaceChildren(D().fecha?"Precios y ofertas del "+fechaTxt(D().fecha)+" · ":"Sin revisión semanal todavía · ",h("u",{text:"Actualizar"}));}
+window.hayVersionNueva=function(){$("#nueva").hidden=false;};
+
+/* ---------- tiendas ---------- */
+function tarjeta(s){const its=itemsDe(s.id),pend=its.filter(p=>!p.h).length,of=ofertasDe(s.id).length,st=subtotal(s.id,its);
+ const sub=[pend?(pend===1?"1 producto por comprar":pend+" productos por comprar"):"Nada en la lista",st.t?"aprox. "+money(st.t,mon(s)):null,of?(of===1?"1 oferta":of+" ofertas"):null].filter(Boolean).join(" · ");
+ return h("a",{class:"card tienda"+(s.pais==="US"?" us":""),href:"#t-"+s.id},h("div",null,h("b",{text:s.n}),h("span",{class:"mut",text:sub})),h("span",{class:"n"+(pend?"":" z"),text:String(pend)}),h("i",{text:"›"}));}
+function renderPais(pais){const box=$(pais==="MX"?"#mx-tiendas":"#us-tiendas");box.replaceChildren(...STORES.filter(s=>s.pais===pais).map(tarjeta));if(pais==="US")renderCompara();}
+function mejor(pid,pais){let b=null;for(const s of STORES){if(s.pais!==pais)continue;const x=precio(pid,s.id);if(x&&(!b||+x.p<b.p))b={p:+x.p,s};}return b;}
+function renderCompara(){const U=$("#us-conviene"),M=$("#mx-conviene");U.replaceChildren();M.replaceChildren();const tc=tcAct();let nu=0,nm=0;
+ if(tc)for(const p of allProds().sort(byName)){const a=mejor(p.id,"MX"),b=mejor(p.id,"US");if(!a||!b)continue;const us=b.p*tc,dif=Math.round(Math.abs(us-a.p)/Math.max(us,a.p)*100);if(dif<3)continue;const alla=us<a.p;const gana=alla?b.s:a.s;const ya=S.items[gana.id]&&S.items[gana.id][p.id];
+  const fila=h("div",{class:"cmp",style:(alla?nu:nm)?null:"border-top:0"},h("b",null,p.nombre," ",h("span",{class:"pill "+(alla?"us":"mx"),text:dif+"% menos"})),h("div",{class:"r"},h("span",{text:b.s.n+" "+money(b.p,"USD")+" (≈ "+money(us,"MXN")+") · "+a.s.n+" "+money(a.p,"MXN")}),h("button",{class:"btn min"+(ya?"":" sec"),type:"button",onclick:()=>{if(ya)setItem(gana.id,p.id,null);else{setItem(gana.id,p.id,{});toast("Agregado a "+gana.n);}},text:ya?"En lista ✓":"Agregar a "+gana.n})));
+  if(alla){nu++;U.append(fila);}else{nm++;M.append(fila);}}
+ const vacio=tc?"Aún no hay precios de los dos lados para comparar. Llegan con la revisión semanal.":"Falta el tipo de cambio para comparar.";
+ if(!nu)U.append(h("p",{class:"mut",text:vacio}));if(!nm)M.append(h("p",{class:"mut",text:vacio}));}
+
+/* ---------- pantalla de una tienda ---------- */
+let tiendaAct=null;const F={q:"",cat:""};
+function stepper(sid,p){return h("div",{class:"step"},h("button",{type:"button","aria-label":p.c<=1?"Quitar de la lista":"Quitar uno",onclick:()=>{if(p.c<=1)setItem(sid,p.id,null);else setItem(sid,p.id,{c:p.c-1});},text:p.c<=1?"✕":"−"}),h("span",{text:String(p.c)}),h("button",{type:"button","aria-label":"Agregar uno",onclick:()=>setItem(sid,p.id,{c:p.c+1}),text:"+"}));}
+function filaLista(sid,p,i){const s=SMAP[sid],x=precio(p.id,sid);return h("div",{class:"it"+(p.h?" hecho":"")+(i?"":" p0")},
+ h("button",{class:"chk",type:"button","aria-pressed":p.h?"true":"false","aria-label":"Marcar "+p.nombre+" como comprado",onclick:()=>setItem(sid,p.id,{h:!p.h}),text:p.h?"✓":""}),
+ h("button",{class:"nm",type:"button",onclick:()=>abrirHoja(p.id,sid)},h("b",{text:p.nombre}),h("span",{class:"mut",text:p.unidad})),
+ stepper(sid,p),h("span",{class:"pr",text:x?money(+x.p*p.c,mon(s)):"—"}));}
+function bloqueLista(sid,its){const s=SMAP[sid],st=subtotal(sid,its),hechos=its.filter(p=>p.h);const out=[];
+ its.forEach((p,i)=>out.push(filaLista(sid,p,i)));
+ out.push(h("div",{class:"grp-f"},h("button",{class:"btn min"+(hechos.length?"":" sec"),type:"button",disabled:!hechos.length,onclick:()=>terminar(sid,hechos),text:"Terminé en "+s.n})));return{out,st};}
+function terminar(sid,hechos){for(const p of hechos)delete S.items[sid][p.id];persist();const s=SMAP[sid];$("#g-tienda").value=sid;$("#g-moneda").value=mon(s);$("#g-fecha").value=hoy();location.hash="#gastos";setTimeout(()=>$("#g-total").focus(),50);toast("Anota el total del ticket de "+s.n);}
+function catsDe(s){return CATS.filter(([c])=>(!s.solo||s.solo.includes(c))&&(!s.sin||!s.sin.includes(c)));}
+function pintarChips(){const s=SMAP[tiendaAct],ch=$("#chips");const mk=(c,n)=>h("button",{type:"button","aria-pressed":F.cat===c?"true":"false",onclick:()=>{F.cat=c;pintarChips();renderProds();},text:n});ch.replaceChildren(mk("","Todo"),...catsDe(s).map(([c,n])=>mk(c,n)));}
+function renderTienda(){const s=SMAP[tiendaAct];if(!s)return;
+ $("#t-atras").href=s.pais==="US"?"#eeuu":"#mexico";
+ $("#t-head").replaceChildren(h("h2",{style:"font-size:26px;margin-top:6px"},s.n," ",h("span",{class:"pill "+(s.pais==="US"?"us":"mx"),text:s.pais==="US"?"San Diego":"Tijuana"})),h("p",{class:"mut",style:"margin:0 0 10px"},"Precios en "+(s.pais==="US"?"dólares":"pesos")+" · ",h("a",{href:s.url,target:"_blank",rel:"noopener",text:"Abrir su página"})));
+ const L=$("#t-lista"),its=itemsDe(s.id);L.replaceChildren();
+ if(its.length){const b=bloqueLista(s.id,its);L.append(h("div",{class:"grp-h"},h("h3",{text:"Por comprar aquí"}),b.st.t?h("b",{text:"aprox. "+money(b.st.t,mon(s))}):null),...b.out);}
+ else L.append(h("h3",{text:"Por comprar aquí"}),h("p",{class:"mut",style:"margin:4px 0 0",text:"Todavía nada. Agrega productos de la lista de abajo."}));
+ const O=$("#t-ofertas"),ofs=ofertasDe(s.id);O.replaceChildren(h("h3",{text:"Ofertas de la semana"}));
+ if(!ofs.length)O.append(h("p",{class:"mut",style:"margin:4px 0 0",text:D().fecha?"Sin ofertas registradas esta semana.":"Aparecen aquí después de la revisión semanal."}));
+ ofs.forEach((o,i)=>{const url=typeof o.url==="string"&&o.url.startsWith("https://")?o.url:null;O.append(h("div",{class:"of",style:i?null:"border-top:0"},h("b",{text:String(o.texto||"")}),h("div",{class:"mut"},[o.precio!=null&&o.precio!==""?String(o.precio):null,o.vigencia?"Vigencia: "+String(o.vigencia):null].filter(Boolean).join(" · ")," ",url?h("a",{href:url,target:"_blank",rel:"noopener",text:"Ver"}):null)));});
+ renderProds();}
+function renderProds(){const s=SMAP[tiendaAct];if(!s)return;const box=$("#t-prods");box.replaceChildren();const q=norm(F.q),cats=catsDe(s),ok=new Set(cats.map(c=>c[0]));
+ const list=allProds().filter(p=>ok.has(p.cat)&&(!F.cat||p.cat===F.cat)&&(!q||norm(p.nombre).includes(q))).sort(byName);
+ if(!list.length){box.append(h("div",{class:"empty"},h("p",{text:"No hay productos con ese nombre."}),h("button",{class:"btn sec",type:"button",onclick:()=>nuevoProd(F.q),text:"Agregarlo como producto propio"})));return;}
+ for(const[c,cn]of cats){const g=list.filter(p=>p.cat===c);if(!g.length)continue;box.append(h("div",{class:"cat-h",text:cn}));const card=h("div",{class:"card",style:"padding-top:4px;padding-bottom:4px"});
+  g.forEach((p,i)=>{const en=S.items[s.id]&&S.items[s.id][p.id],x=precio(p.id,s.id);card.append(h("div",{class:"it"+(i?"":" p0")},
+   h("button",{class:"nm",type:"button",onclick:()=>abrirHoja(p.id,s.id)},h("b",{text:p.nombre}),h("span",{class:"mut",text:[p.unidad,x?money(x.p,mon(s))+(x.pres?" ("+String(x.pres)+")":""):null].filter(Boolean).join(" · ")})),
+   h("button",{class:"btn min"+(en?"":" sec"),type:"button","aria-pressed":en?"true":"false",onclick:()=>setItem(s.id,p.id,en?null:{}),text:en?"En lista ✓":"Agregar"})));});
+  box.append(card);}}
+
+/* ---------- hoja de producto ---------- */
+function cerrarHoja(){$("#hoja").hidden=true;$("#hoja-p").replaceChildren();}
+function selTienda(id,val){const sel=h("select",{id},h("option",{value:"",text:"Elige tienda"}),h("optgroup",{label:"Tijuana"},STORES.filter(s=>s.pais==="MX").map(s=>h("option",{value:s.id,text:s.n}))),h("optgroup",{label:"San Diego"},STORES.filter(s=>s.pais==="US").map(s=>h("option",{value:s.id,text:s.n}))));sel.value=val||"";return sel;}
+function abrirHoja(pid,sid){const p=prodInfo(pid);if(!p)return;const P=$("#hoja-p");P.replaceChildren();const it=sid&&S.items[sid]&&S.items[sid][pid];
+ const filas=STORES.map(s=>{const cur=precio(pid,s.id);return h("div",{class:"prow"},h("span",{class:"n"},s.n," ",cur&&cur.f?h("span",{class:"mut",text:"· "+fechaTxt(cur.f)}):null),h("input",{type:"number",step:"0.01",min:"0",inputmode:"decimal",id:"h-pr-"+s.id,"aria-label":"Precio en "+s.n,value:cur?String(cur.p):null,placeholder:"—"}),h("small",{text:mon(s)}));});
+ P.append(h("div",null,h("h3",{text:p.nombre}),h("span",{class:"mut",text:CATN[p.cat]+(p.unidad?" · "+p.unidad:"")})),
+  sid?h("label",{class:"f"},"Cantidad en "+SMAP[sid].n+" (0 para quitarlo)",h("input",{type:"number",id:"h-cant",min:"0",step:"0.5",inputmode:"decimal",value:String(it?(+it.c||1):0)})):null,
+  h("div",null,h("b",{text:"Precio por tienda"}),h("p",{class:"mut",style:"margin:2px 0 4px",text:"Se llenan con la revisión semanal; también puedes anotarlos tú."}),filas),
+  h("div",{class:"frow"},h("button",{class:"btn",type:"button",style:"flex:1",onclick:()=>guardarHoja(pid,sid),text:"Guardar"}),h("button",{class:"btn sec",type:"button",onclick:cerrarHoja,text:"Cerrar"})),
+  p.propio?h("button",{class:"btn bad min",type:"button",onclick:e=>{const b=e.currentTarget;if(b.dataset.ok){delete S.propios[pid];delete S.precios[pid];for(const k in S.items)delete S.items[k][pid];persist();cerrarHoja();renderAll();}else{b.dataset.ok="1";b.textContent="Toca otra vez para borrarlo";}},text:"Borrar producto"}):null);
+ $("#hoja").hidden=false;}
+function guardarHoja(pid,sid){for(const s of STORES){const raw=$("#h-pr-"+s.id).value.trim(),cur=precio(pid,s.id),old=cur?+cur.p:null,nv=raw===""?null:+raw;if(nv===old||(nv!=null&&isNaN(nv)))continue;const g=S.precios[pid]||(S.precios[pid]={});if(nv>0)g[s.id]={p:nv,f:hoy()};else delete g[s.id];}
+ if(sid){const c=+$("#h-cant").value;if(c>0){const g=S.items[sid]||(S.items[sid]={});g[pid]=Object.assign({c:1,h:false},g[pid],{c});}else if(S.items[sid])delete S.items[sid][pid];}
+ persist();cerrarHoja();renderAll();toast("Guardado");}
+function nuevoProd(nombre){const sid=tiendaAct,P=$("#hoja-p");P.replaceChildren();const s=SMAP[sid];
+ const cat=h("select",{id:"n-cat"},CATS.map(([c,n])=>h("option",{value:c,text:n})));cat.value=F.cat||(s&&s.solo?s.solo[0]:"otros");
+ P.append(h("h3",{text:"Producto propio"}),
+  h("label",{class:"f"},"Nombre (con marca y tamaño si quieres)",h("input",{type:"text",id:"n-nombre",maxlength:"80",value:nombre||null})),
+  h("div",{class:"frow"},h("label",{class:"f"},"Categoría",cat),h("label",{class:"f",style:"flex:0 1 120px"},"Unidad",h("input",{type:"text",id:"n-unidad",maxlength:"16",placeholder:"pza, kg, paq"}))),
+  h("div",{class:"frow"},h("button",{class:"btn",type:"button",style:"flex:1",onclick:()=>{const n=$("#n-nombre").value.trim();if(!n){toast("Escribe el nombre del producto.");return;}const id="p-"+Date.now().toString(36);S.propios[id]={nombre:n,cat:$("#n-cat").value,unidad:$("#n-unidad").value.trim()};if(s){const g=S.items[sid]||(S.items[sid]={});g[id]={c:1,h:false};}persist();cerrarHoja();renderAll();toast(s?"Agregado a "+s.n:"Producto agregado");},text:s?"Agregar a "+s.n:"Agregar"}),h("button",{class:"btn sec",type:"button",onclick:cerrarHoja,text:"Cancelar"})));
+ $("#hoja").hidden=false;setTimeout(()=>$("#n-nombre").focus(),50);}
+
+/* ---------- lista completa ---------- */
+function totalLista(){let n=0;for(const s of STORES)n+=itemsDe(s.id).filter(p=>!p.h).length;return n;}
+function renderLista(){const box=$("#lista-body");box.replaceChildren();let mx=0,us=0,sin=0,n=0;
+ for(const pais of["MX","US"]){let puesto=false;for(const s of STORES){if(s.pais!==pais)continue;const its=itemsDe(s.id);if(!its.length)continue;n+=its.length;
+   if(!puesto){box.append(h("div",{class:"pais",text:pais==="US"?"San Diego":"Tijuana"}));puesto=true;}
+   const b=bloqueLista(s.id,its);if(pais==="US")us+=b.st.t;else mx+=b.st.t;sin+=b.st.sin;
+   box.append(h("div",{class:"card"},h("div",{class:"grp-h"},h("h3",null,h("a",{href:"#t-"+s.id,style:"color:inherit;text-decoration:none",text:s.n}),h("span",{class:"pill "+(pais==="US"?"us":"mx"),text:pais==="US"?"EE. UU.":"MX"})),b.st.t?h("b",{text:money(b.st.t,mon(s))}):null),b.out));}}
+ if(!n){$("#lista-resumen").textContent="";box.append(h("div",{class:"card empty"},h("p",{text:"Tu lista está vacía. Entra a una tienda y elige lo que ocupas comprar ahí."}),h("div",{class:"frow",style:"justify-content:center"},h("a",{class:"btn",href:"#mexico",text:"Tiendas en Tijuana"}),h("a",{class:"btn sec",href:"#eeuu",text:"Tiendas en San Diego"}))));return;}
+ const partes=[n+(n===1?" producto":" productos")];if(mx||us)partes.push("aprox. "+[mx?money(mx,"MXN"):"",us?money(us,"USD"):""].filter(Boolean).join(" + "));if(sin)partes.push(sin+" sin precio");$("#lista-resumen").textContent=partes.join(" · ");}
+
+/* ---------- gastos ---------- */
+const G={ym:hoy().slice(0,7)};
+function moverMes(d){const[y,m]=G.ym.split("-").map(Number);const n=new Date(y,m-1+d,1);G.ym=n.getFullYear()+"-"+String(n.getMonth()+1).padStart(2,"0");renderGastos();}
+function renderGastos(){
+ const[y,m]=G.ym.split("-").map(Number);$("#mes-label").textContent=new Date(y,m-1,1).toLocaleDateString("es-MX",{month:"long",year:"numeric"});
+ const vs=S.visitas.filter(v=>String(v.fecha||"").slice(0,7)===G.ym).sort((a,b)=>String(b.fecha).localeCompare(String(a.fecha))||(+b.creado||0)-(+a.creado||0));
+ let mxn=0,usd=0,usdMx=0,falta=false;const por={};
+ for(const v of vs){const t=+v.total||0;const o=por[v.tienda]||(por[v.tienda]={n:0,mxn:0,usd:0,eq:0});o.n++;if(v.moneda==="USD"){usd+=t;o.usd+=t;const tc=+v.tc||tcAct();if(tc){usdMx+=t*tc;o.eq+=t*tc;}else falta=true;}else{mxn+=t;o.mxn+=t;o.eq+=t;}}
+ $("#g-tiles").replaceChildren(
+  h("div",{class:"tile"},h("span",{text:"En Tijuana"}),h("b",{text:money(mxn,"MXN")})),
+  h("div",{class:"tile"},h("span",{text:"En San Diego"}),h("b",{text:money(usd,"USD")})),
+  h("div",{class:"tile"},h("span",{text:"Total en pesos"}),h("b",{text:falta?"Falta tipo de cambio":money(mxn+usdMx,"MXN")})));
+ const B=$("#g-barras");B.replaceChildren(h("h3",{text:"Por tienda"}));
+ const ks=Object.keys(por).sort((a,b)=>por[b].eq-por[a].eq);const max=Math.max(1,...ks.map(k=>por[k].eq));
+ if(!ks.length)B.append(h("p",{class:"mut",text:"Sin gastos registrados este mes."}));
+ for(const k of ks){const o=por[k],s=SMAP[k];B.append(h("div",{class:"bar"+(s&&s.pais==="US"?" us":"")},h("div",{class:"l"},h("span",{text:(s?s.n:String(k))+" · "+o.n+(o.n===1?" visita":" visitas")}),h("span",{text:[o.mxn?money(o.mxn,"MXN"):"",o.usd?money(o.usd,"USD"):""].filter(Boolean).join(" + ")})),h("div",{class:"t"},h("i",{style:"width:"+Math.max(2,Math.round(o.eq/max*100))+"%"}))));}
+ const V=$("#g-visitas");V.replaceChildren(h("h3",{text:"Visitas del mes"}));
+ if(!vs.length)V.append(h("p",{class:"mut",text:"Cuando guardes un ticket aparece aquí."}));
+ vs.forEach((v,i)=>{const s=SMAP[v.tienda];V.append(h("div",{class:"vis",style:i?null:"border-top:0"},h("div",null,h("b",{text:s?s.n:String(v.tienda||"")}),h("div",{class:"mut",text:[fechaTxt(v.fecha),v.nota].filter(Boolean).join(" · ")})),h("b",{text:money(v.total,v.moneda)}),h("button",{class:"btn bad min",type:"button",onclick:e=>{const b=e.currentTarget;if(b.dataset.ok){S.visitas=S.visitas.filter(x=>x.id!==v.id);persist();renderAll();}else{b.dataset.ok="1";b.textContent="¿Borrar?";setTimeout(()=>{delete b.dataset.ok;b.textContent="Borrar";},3000);}},text:"Borrar"})));});
+}
+function guardarGasto(ev){ev.preventDefault();const tienda=$("#g-tienda").value,fecha=$("#g-fecha").value,total=+$("#g-total").value;if(!SMAP[tienda]){toast("Elige la tienda.");return;}if(!fecha){toast("Pon la fecha.");return;}if(!(total>0)){toast("Escribe el total del ticket.");return;}
+ const v={id:"v"+Date.now().toString(36),tienda,fecha,total:Math.round(total*100)/100,moneda:$("#g-moneda").value,nota:$("#g-nota").value.trim(),creado:Date.now()};if(v.moneda==="USD"&&tcAct())v.tc=tcAct();
+ S.visitas.push(v);persist();$("#g-total").value="";$("#g-nota").value="";G.ym=fecha.slice(0,7);renderAll();toast("Gasto guardado");}
+
+/* ---------- tipo de cambio ---------- */
+function pintarTc(){const i=$("#tc");if(document.activeElement!==i)i.value=tcAct()?String(tcAct()):"";const mio=+S.tc>0;$("#tc-nota").textContent=tcAct()?(mio?"Lo anotaste tú el "+fechaTxt(S.tcFecha)+".":"De la revisión semanal del "+fechaTxt(D().tcFecha||D().fecha)+".")+" Se usa para sumar dólares y comparar precios.":"Sin tipo de cambio todavía. Escríbelo aquí o espera la revisión semanal.";}
+function guardarTc(){const raw=$("#tc").value.trim();if(raw===""){S.tc=null;S.tcFecha=null;}else{const v=+raw;if(!(v>0)){toast("Escribe cuántos pesos vale un dólar.");return;}S.tc=v;S.tcFecha=hoy();}persist();pintarTc();renderAll();toast("Tipo de cambio guardado");}
+
+/* ---------- arranque ---------- */
+let vista="mexico";
+function renderAll(){$("#nav-count").textContent=String(totalLista()||"");if(vista==="mexico")renderPais("MX");else if(vista==="eeuu")renderPais("US");else if(vista==="tienda")renderTienda();else if(vista==="lista")renderLista();else renderGastos();}
+function ruta(){const v=location.hash.slice(1);let tab;
+ if(v.slice(0,2)==="t-"&&SMAP[v.slice(2)]){vista="tienda";if(tiendaAct!==v.slice(2)){tiendaAct=v.slice(2);F.q="";F.cat="";$("#q").value="";}pintarChips();tab=SMAP[tiendaAct].pais==="US"?"eeuu":"mexico";}
+ else{vista=["mexico","eeuu","lista","gastos"].includes(v)?v:"mexico";tab=vista;}
+ for(const s of document.querySelectorAll(".view"))s.hidden=s.id!=="v-"+vista;
+ for(const a of document.querySelectorAll("nav.tabs a")){if(a.dataset.v===tab)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");}
+ renderAll();window.scrollTo(0,0);}
+(function init(){
+ $("#q").addEventListener("input",e=>{F.q=e.target.value;renderProds();});
+ $("#btn-nuevo").addEventListener("click",()=>nuevoProd(""));
+ $("#g-tienda").replaceWith(selTienda("g-tienda",""));$("#g-tienda").required=true;
+ $("#g-tienda").addEventListener("change",e=>{if(SMAP[e.target.value])$("#g-moneda").value=mon(SMAP[e.target.value]);});
+ $("#g-fecha").value=hoy();
+ $("#f-gasto").addEventListener("submit",guardarGasto);
+ $("#mes-prev").addEventListener("click",()=>moverMes(-1));$("#mes-next").addEventListener("click",()=>moverMes(1));
+ $("#tc-guardar").addEventListener("click",guardarTc);
+ $("#estado").addEventListener("click",()=>cargarDatos(true));
+ $("#nueva-btn").addEventListener("click",()=>location.reload());
+ $("#hoja").addEventListener("click",e=>{if(e.target.id==="hoja")cerrarHoja();});
+ window.addEventListener("hashchange",ruta);pintarEstado();pintarTc();ruta();cargarDatos(false);
+})();
+</script>
+</body>
+</html>
