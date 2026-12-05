@@ -26,14 +26,16 @@ jobs:
         with:
           gradle-version: '8.7'
 
-      - name: Preparar la llave de firma
+      # La llave app/firma.jks esta cifrada; su clave vive en el secreto FIRMA_CLAVE.
+      - name: Revisar la clave de firma
+        id: clave
         env:
-          FIRMA_B64: ${{ secrets.FIRMA_B64 }}
+          FIRMA_CLAVE: ${{ secrets.FIRMA_CLAVE }}
         run: |
-          test -n "$FIRMA_B64" || { echo "Falta el secreto FIRMA_B64"; exit 1; }
-          echo "$FIRMA_B64" | base64 -d > app/firma.jks
+          if [ -n "$FIRMA_CLAVE" ]; then echo "ok=si" >> "$GITHUB_OUTPUT"; else echo "Falta el secreto FIRMA_CLAVE: no se compila."; fi
 
       - name: Compilar
+        if: steps.clave.outputs.ok == 'si'
         env:
           FIRMA_CLAVE: ${{ secrets.FIRMA_CLAVE }}
         run: |
@@ -41,6 +43,7 @@ jobs:
           gradle --no-daemon --stacktrace assembleRelease 2>&1 | tee build.log
 
       - name: Publicar el APK
+        if: steps.clave.outputs.ok == 'si'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

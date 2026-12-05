@@ -21,8 +21,8 @@ android {
     }
 
     // Llave fija para que cada version nueva se instale encima de la anterior sin
-    // borrar los datos. No esta en el repositorio: la compilacion la toma de los
-    // secretos FIRMA_B64 y FIRMA_CLAVE.
+    // borrar los datos. El archivo esta cifrado; su clave no esta en el repositorio:
+    // la compilacion la toma del secreto FIRMA_CLAVE.
     signingConfigs {
         app {
             storeFile file('firma.jks')

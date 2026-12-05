@@ -8,4 +8,4 @@ App personal para la lista del mandado y el gasto por tienda.
 
 La lista y los gastos de cada persona se guardan únicamente en su teléfono; aquí no hay datos personales.
 
-La llave de firma no está en el repositorio: la compilación la toma de los secretos `FIRMA_B64` y `FIRMA_CLAVE`.
+La llave de firma (`app/firma.jks`) está cifrada. Su clave no está en el repositorio: la compilación la toma del secreto `FIRMA_CLAVE`.
