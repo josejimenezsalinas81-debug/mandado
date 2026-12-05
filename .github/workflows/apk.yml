@@ -1,5 +1,7 @@
 name: Compilar APK
 
+# Primera compilacion: 2026-12-05, ya con el secreto FIRMA_CLAVE.
+
 # Solo cuando cambia la parte Android. Los cambios en /web (pantalla, precios y
 # ofertas) llegan solos a la app sin compilar otro APK.
 on:
