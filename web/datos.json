@@ -1,7 +1,7 @@
 {
- "fecha": null,
- "tc": null,
- "tcFecha": null,
+ "fecha": "2026-12-16",
+ "tc": 19.8737,
+ "tcFecha": "2026-12-15",
  "canasta": [
   {
    "id": "lacteos-leche-entera",
