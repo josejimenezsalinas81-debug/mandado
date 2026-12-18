@@ -469,6 +469,48 @@
    "precio": "$201.75 MXN (antes $269)",
    "vigencia": "hasta 20 dic 2026",
    "url": "https://www.costco.com.mx/Grocery/Grocery/Mascotas/BarKys-Palitos-de-Carne-1kg/p/500547"
+  },
+  {
+   "tienda": "costco-us",
+   "texto": "Salsa marinara Rao's Homemade 2 x 31.7 oz",
+   "precio": "$9.69 USD (con $3.30 de descuento)",
+   "vigencia": "16 nov al 20 dic 2026",
+   "url": "https://www.costco.com/warehouse-coupon-offers.html"
+  },
+  {
+   "tienda": "costco-us",
+   "texto": "Cápsulas K-Cup Donut Shop o McCafé 80 pzas",
+   "precio": "$31.99 USD (con $8 de descuento)",
+   "vigencia": "16 nov al 20 dic 2026",
+   "url": "https://www.costco.com/warehouse-coupon-offers.html"
+  },
+  {
+   "tienda": "costco-us",
+   "texto": "Premios para perro Top Chews cerdo y pollo 36 oz",
+   "precio": "$12.49 USD (con $5 de descuento)",
+   "vigencia": "16 nov al 20 dic 2026",
+   "url": "https://www.costco.com/warehouse-coupon-offers.html"
+  },
+  {
+   "tienda": "costco-us",
+   "texto": "Detergente líquido Kirkland Signature UltraClean 194 fl oz",
+   "precio": "$3.60 USD de descuento",
+   "vigencia": "16 nov al 20 dic 2026",
+   "url": "https://www.costco.com/warehouse-coupon-offers.html"
+  },
+  {
+   "tienda": "costco-us",
+   "texto": "Toallas de papel Bounty Advanced 12 rollos",
+   "precio": "$5.60 USD de descuento",
+   "vigencia": "16 nov al 20 dic 2026",
+   "url": "https://www.costco.com/warehouse-coupon-offers.html"
+  },
+  {
+   "tienda": "costco-us",
+   "texto": "Detergente Tide + OXI 138 fl oz",
+   "precio": "$4 USD de descuento",
+   "vigencia": "16 nov al 20 dic 2026",
+   "url": "https://www.costco.com/warehouse-coupon-offers.html"
   }
  ]
 }
