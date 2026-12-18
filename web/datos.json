@@ -1,7 +1,7 @@
 {
- "fecha": "2026-12-16",
- "tc": 19.8737,
- "tcFecha": "2026-12-15",
+ "fecha": "2026-12-17",
+ "tc": 19.966,
+ "tcFecha": "2026-12-16",
  "canasta": [
   {
    "id": "lacteos-leche-entera",
@@ -249,6 +249,226 @@
    "unidad": "paq"
   }
  ],
- "precios": {},
- "ofertas": []
+ "precios": {
+  "lacteos-leche-entera": {
+   "costco-mx": {
+    "p": 43.17,
+    "f": "2026-12-17",
+    "pres": "Santa Clara UHT 6 x 1 L ($259 paq)",
+    "url": "https://www.costco.com.mx/Grocery/Grocery/Leches-y-Bebidas/Santa-Clara-Leche-Entera-6-pzas-de-1-l/p/668241"
+   }
+  },
+  "lacteos-leche-deslactosada": {
+   "costco-mx": {
+    "p": 43.17,
+    "f": "2026-12-17",
+    "pres": "Santa Clara UHT 6 x 1 L ($259 paq)",
+    "url": "https://www.costco.com.mx/Grocery/Grocery/Leches-y-Bebidas/Santa-Clara-Leche-Deslactosada-6-pzas-de-1-l/p/668242"
+   }
+  },
+  "abarrotes-arroz": {
+   "costco-mx": {
+    "p": 44.22,
+    "f": "2026-12-17",
+    "pres": "San Lázaro 5 x 900 g ($199 paq)",
+    "url": "https://www.costco.com.mx/Grocery/Grocery/Semillas-Harinas-y-Pastas/San-Lazaro-Arroz-Super-Extra-5-pzas-de-900-g/p/523485"
+   }
+  },
+  "abarrotes-frijol-pinto": {
+   "costco-mx": {
+    "p": 64.22,
+    "f": "2026-12-17",
+    "pres": "San Lázaro 5 x 900 g ($289 paq)",
+    "url": "https://www.costco.com.mx/Grocery/Grocery/Semillas-Harinas-y-Pastas/San-Lazaro-Frijol-Pinto-Nacional-5-pzas-de-900-g/p/524192"
+   }
+  },
+  "abarrotes-aceite-vegetal": {
+   "costco-mx": {
+    "p": 299,
+    "f": "2026-12-17",
+    "pres": "Capullo canola 3.7 L",
+    "url": "https://www.costco.com.mx/Grocery/Grocery/Aceites-y-Vinagres/Capullo-Aceite-de-Canola-37-l/p/500276"
+   }
+  },
+  "abarrotes-aceite-de-oliva": {
+   "costco-mx": {
+    "p": 479,
+    "f": "2026-12-17",
+    "pres": "Kirkland extra virgen 2 L",
+    "url": "https://www.costco.com.mx/Grocery/Grocery/Aceites-y-Vinagres/Kirkland-Signature-Aceite-de-Oliva-Extravirgen-Italiano-2-L/p/71003"
+   }
+  },
+  "abarrotes-azucar": {
+   "costco-mx": {
+    "p": 34.9,
+    "f": "2026-12-17",
+    "pres": "Zulka refinada 10 x 1 kg ($349 paq)",
+    "url": "https://www.costco.com.mx/Grocery/Grocery/Cafe-Te-y-Endulzantes/Zulka-Azucar-Refinada-10-bolsas-de-1-kg/p/520832"
+   }
+  },
+  "abarrotes-atun-en-lata": {
+   "costco-mx": {
+    "p": 31.9,
+    "f": "2026-12-17",
+    "pres": "Dolores en agua 10 x 140 g ($319 paq)",
+    "url": "https://www.costco.com.mx/Grocery/Grocery/Latas-y-Conservas/Dolores-Atun-en-Agua-10-pzas-de-140-g/p/626836"
+   }
+  },
+  "abarrotes-pasta-espagueti": {
+   "costco-mx": {
+    "p": 64.75,
+    "f": "2026-12-17",
+    "pres": "Barilla 4 x 1 kg ($259), por paq de 1 kg",
+    "url": "https://www.costco.com.mx/Grocery/Grocery/Semillas-Harinas-y-Pastas/Barilla-Spaguetti-No-5-4-pzas-de-1-kg/p/527236"
+   }
+  },
+  "desayuno-cafe-molido": {
+   "costco-mx": {
+    "p": 319,
+    "f": "2026-12-17",
+    "pres": "Kirkland Chiapas 1 kg (oferta)",
+    "url": "https://www.costco.com.mx/Grocery/Grocery/Kirkland-Signature/Kirkland-Signature-Cafe-Molido-de-Chiapas-1-kg/p/601380"
+   }
+  },
+  "desayuno-avena": {
+   "costco-mx": {
+    "p": 359,
+    "f": "2026-12-17",
+    "pres": "Quaker 4.5 kg",
+    "url": "https://www.costco.com.mx/Grocery/Grocery/Galletas-y-Cereales/Quaker-Avena-45-Kg/p/609343"
+   }
+  },
+  "bebidas-agua-embotellada": {
+   "costco-mx": {
+    "p": 89,
+    "f": "2026-12-17",
+    "pres": "Epura 6 x 1 L",
+    "url": "https://www.costco.com.mx/Grocery/Grocery/Leches-y-Bebidas/Epura-Agua-Purificada-sin-Sodio-6-pzas-de-1-l/p/680752"
+   }
+  },
+  "limpieza-detergente-para-ropa": {
+   "costco-mx": {
+    "p": 349,
+    "f": "2026-12-17",
+    "pres": "Kirkland líquido 9.5 L (oferta)",
+    "url": "https://www.costco.com.mx/Grocery/Grocery/Kirkland-Signature/Kirkland-Signature-Detergente-Liquido-95-l/p/693858"
+   }
+  },
+  "limpieza-papel-higienico": {
+   "costco-mx": {
+    "p": 439,
+    "f": "2026-12-17",
+    "pres": "Kirkland 30 rollos (oferta)",
+    "url": "https://www.costco.com.mx/Grocery/Grocery/Higienicos-y-Desechables/Kirkland-Signature-Papel-Higienico-30-pzas/p/6262016"
+   }
+  },
+  "limpieza-jabon-para-trastes": {
+   "costco-mx": {
+    "p": 179,
+    "f": "2026-12-17",
+    "pres": "Axion Tricloro 2.8 L (oferta)",
+    "url": "https://www.costco.com.mx/Grocery/Grocery/Limpieza/Axion-Tricloro-Lavatrastes-Liquido-28-l/p/561998"
+   }
+  },
+  "limpieza-bolsas-para-basura": {
+   "costco-mx": {
+    "p": 419,
+    "f": "2026-12-17",
+    "pres": "Kirkland 200 pzas 49.2 L (oferta)",
+    "url": "https://www.costco.com.mx/Grocery/Grocery/Higienicos-y-Desechables/Kirkland-Signature-Bolsas-para-Bote-de-Basura-200-pzas-de-492-l/p/1089787"
+   }
+  },
+  "limpieza-cloro": {
+   "costco-mx": {
+    "p": 179,
+    "f": "2026-12-17",
+    "pres": "Clorox Power gel 10 kg (oferta)",
+    "url": "https://www.costco.com.mx/Grocery/Grocery/Limpieza/Clorox-Power-Cloro-en-Gel-10-kg/p/678200"
+   }
+  },
+  "higiene-champu": {
+   "costco-mx": {
+    "p": 175.2,
+    "f": "2026-12-17",
+    "pres": "Pantene Pro-V 1.19 L (oferta)",
+    "url": "https://www.costco.com.mx/Grocery/Grocery/Belleza-y-Cuidado-Personal/Pantene-Pro-V-Shampoo-Complete-Care-Multi-Beneficios-119-L/p/681668"
+   }
+  },
+  "higiene-pasta-de-dientes": {
+   "costco-mx": {
+    "p": 82.08,
+    "f": "2026-12-17",
+    "pres": "Colgate Total 4 x 170 ml ($328.30 paq, oferta)",
+    "url": "https://www.costco.com.mx/Salud-y-Belleza/Belleza-y-Cuidado-Personal/Cuidado-Corporal/Colgate-Pasta-Dental-Total-Active-4-pzs-de-170ml/p/692838"
+   }
+  },
+  "mascotas-croquetas-para-perro": {
+   "costco-mx": {
+    "p": 1249,
+    "f": "2026-12-17",
+    "pres": "Kirkland adulto pollo y arroz 18.1 kg",
+    "url": "https://www.costco.com.mx/Mascotas/Alimentos-y-Premios/Kirkland-Signature-Alimento-para-Perro-Adulto-con-Pollo-y-Arroz-181kg/p/25347"
+   }
+  },
+  "hogar-pilas-aa": {
+   "costco-mx": {
+    "p": 499,
+    "f": "2026-12-17",
+    "pres": "Kirkland alcalinas 48 pzas",
+    "url": "https://www.costco.com.mx/Ferreteria-Llantas-y-Automotriz/Herramientas-de-Trabajo/Baterias-y-Cargadores/Kirkland-Signature-Pilas-Alcalinas-AA-de-48-piezas/p/2322010"
+   }
+  },
+  "hogar-focos-led": {
+   "costco-mx": {
+    "p": 299,
+    "f": "2026-12-17",
+    "pres": "Feit 10 focos LED 60W",
+    "url": "https://www.costco.com.mx/Ferreteria-Llantas-y-Automotriz/Herramientas-de-Trabajo/Iluminacion/Feit-Set-de-10-Focos-LED-60W/p/1755156"
+   }
+  }
+ },
+ "ofertas": [
+  {
+   "tienda": "costco-mx",
+   "texto": "Detergente líquido Kirkland Signature 9.5 L",
+   "precio": "$349 MXN (antes $419)",
+   "vigencia": "hasta 20 dic 2026",
+   "url": "https://www.costco.com.mx/Grocery/Grocery/Kirkland-Signature/Kirkland-Signature-Detergente-Liquido-95-l/p/693858"
+  },
+  {
+   "tienda": "costco-mx",
+   "texto": "Papel higiénico Kirkland Signature 30 rollos",
+   "precio": "$439 MXN (antes $529)",
+   "vigencia": "hasta 20 dic 2026",
+   "url": "https://www.costco.com.mx/Grocery/Grocery/Higienicos-y-Desechables/Kirkland-Signature-Papel-Higienico-30-pzas/p/6262016"
+  },
+  {
+   "tienda": "costco-mx",
+   "texto": "Lavatrastes Axion Tricloro 2.8 L",
+   "precio": "$179 MXN (antes $249)",
+   "vigencia": "hasta 20 dic 2026",
+   "url": "https://www.costco.com.mx/Grocery/Grocery/Limpieza/Axion-Tricloro-Lavatrastes-Liquido-28-l/p/561998"
+  },
+  {
+   "tienda": "costco-mx",
+   "texto": "Café molido Kirkland Signature Chiapas 1 kg",
+   "precio": "$319 MXN (antes $419)",
+   "vigencia": "hasta 20 dic 2026",
+   "url": "https://www.costco.com.mx/Grocery/Grocery/Kirkland-Signature/Kirkland-Signature-Cafe-Molido-de-Chiapas-1-kg/p/601380"
+  },
+  {
+   "tienda": "costco-mx",
+   "texto": "Bolsas para basura Kirkland Signature 200 pzas de 49.2 L",
+   "precio": "$419 MXN (antes $549)",
+   "vigencia": "hasta 20 dic 2026",
+   "url": "https://www.costco.com.mx/Grocery/Grocery/Higienicos-y-Desechables/Kirkland-Signature-Bolsas-para-Bote-de-Basura-200-pzas-de-492-l/p/1089787"
+  },
+  {
+   "tienda": "costco-mx",
+   "texto": "Premios para perro BarKys palitos de carne 1 kg",
+   "precio": "$201.75 MXN (antes $269)",
+   "vigencia": "hasta 20 dic 2026",
+   "url": "https://www.costco.com.mx/Grocery/Grocery/Mascotas/BarKys-Palitos-de-Carne-1kg/p/500547"
+  }
+ ]
 }
