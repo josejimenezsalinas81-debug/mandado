@@ -1,7 +1,7 @@
 {
- "fecha": "2026-12-17",
- "tc": 19.966,
- "tcFecha": "2026-12-16",
+ "fecha": "2026-12-18",
+ "tc": 20.0927,
+ "tcFecha": "2026-12-18",
  "canasta": [
   {
    "id": "lacteos-leche-entera",
@@ -280,6 +280,12 @@
     "f": "2026-12-17",
     "pres": "San Lázaro 5 x 900 g ($289 paq)",
     "url": "https://www.costco.com.mx/Grocery/Grocery/Semillas-Harinas-y-Pastas/San-Lazaro-Frijol-Pinto-Nacional-5-pzas-de-900-g/p/524192"
+   },
+   "walmart-us": {
+    "p": 2.11,
+    "f": "2026-12-18",
+    "pres": "Great Value bolsa 4 lb ($3.82)",
+    "url": "https://www.walmart.com/ip/Great-Value-Pinto-Beans-4-lb/10314948"
    }
   },
   "abarrotes-aceite-vegetal": {
@@ -288,6 +294,12 @@
     "f": "2026-12-17",
     "pres": "Capullo canola 3.7 L",
     "url": "https://www.costco.com.mx/Grocery/Grocery/Aceites-y-Vinagres/Capullo-Aceite-de-Canola-37-l/p/500276"
+   },
+   "walmart-us": {
+    "p": 3.82,
+    "f": "2026-12-18",
+    "pres": "Great Value 48 fl oz (1.42 L)",
+    "url": "https://www.walmart.com/ip/Great-Value-Vegetable-Oil-48-fl-oz/10451002"
    }
   },
   "abarrotes-aceite-de-oliva": {
@@ -296,6 +308,12 @@
     "f": "2026-12-17",
     "pres": "Kirkland extra virgen 2 L",
     "url": "https://www.costco.com.mx/Grocery/Grocery/Aceites-y-Vinagres/Kirkland-Signature-Aceite-de-Oliva-Extravirgen-Italiano-2-L/p/71003"
+   },
+   "walmart-us": {
+    "p": 6.12,
+    "f": "2026-12-18",
+    "pres": "Great Value extra virgen 17 fl oz (503 ml)",
+    "url": "https://www.walmart.com/ip/Great-Value-Extra-Virgin-Olive-Oil-17-fl-oz/10315102"
    }
   },
   "abarrotes-azucar": {
@@ -320,6 +338,12 @@
     "f": "2026-12-17",
     "pres": "Barilla 4 x 1 kg ($259), por paq de 1 kg",
     "url": "https://www.costco.com.mx/Grocery/Grocery/Semillas-Harinas-y-Pastas/Barilla-Spaguetti-No-5-4-pzas-de-1-kg/p/527236"
+   },
+   "walmart-us": {
+    "p": 1.36,
+    "f": "2026-12-18",
+    "pres": "Great Value 16 oz (454 g)",
+    "url": "https://www.walmart.com/ip/Great-Value-Spaghetti-16oz/10534115"
    }
   },
   "desayuno-cafe-molido": {
@@ -328,6 +352,12 @@
     "f": "2026-12-17",
     "pres": "Kirkland Chiapas 1 kg (oferta)",
     "url": "https://www.costco.com.mx/Grocery/Grocery/Kirkland-Signature/Kirkland-Signature-Cafe-Molido-de-Chiapas-1-kg/p/601380"
+   },
+   "walmart-us": {
+    "p": 12.96,
+    "f": "2026-12-18",
+    "pres": "Folgers Classic 25.9 oz (734 g, rollback)",
+    "url": "https://www.walmart.com/ip/Folgers-Classic-Roast-Ground-Coffee-Medium-Roast-25-9-oz-Canister/578550306"
    }
   },
   "desayuno-avena": {
@@ -384,6 +414,12 @@
     "f": "2026-12-17",
     "pres": "Clorox Power gel 10 kg (oferta)",
     "url": "https://www.costco.com.mx/Grocery/Grocery/Limpieza/Clorox-Power-Cloro-en-Gel-10-kg/p/678200"
+   },
+   "walmart-us": {
+    "p": 6.26,
+    "f": "2026-12-18",
+    "pres": "Clorox 81 fl oz (2.4 L)",
+    "url": "https://www.walmart.com/ip/Clorox-Disinfecting-Liquid-Bleach-Cleaner-Regular-Scent-81-fl-oz/586467973"
    }
   },
   "higiene-champu": {
@@ -424,6 +460,108 @@
     "f": "2026-12-17",
     "pres": "Feit 10 focos LED 60W",
     "url": "https://www.costco.com.mx/Ferreteria-Llantas-y-Automotriz/Herramientas-de-Trabajo/Iluminacion/Feit-Set-de-10-Focos-LED-60W/p/1755156"
+   },
+   "walmart-us": {
+    "p": 6.97,
+    "f": "2026-12-18",
+    "pres": "Great Value 4 focos LED 60W",
+    "url": "https://www.walmart.com/ip/Great-Value-A19-LED-Light-Bulbs-60W-Equivalent-Soft-White-General-Purpose-9-Year-4-Pack/17385660876"
+   }
+  },
+  "lacteos-huevo-docena": {
+   "walmart-us": {
+    "p": 1.97,
+    "f": "2026-12-18",
+    "pres": "Great Value cage-free 12 pzas",
+    "url": "https://www.walmart.com/ip/Great-Value-Cage-Free-Large-White-Eggs-12-Count/421705528"
+   }
+  },
+  "lacteos-mantequilla": {
+   "walmart-us": {
+    "p": 2.48,
+    "f": "2026-12-18",
+    "pres": "Great Value con sal 16 oz (4 barras)",
+    "url": "https://www.walmart.com/ip/Great-Value-Sweet-Cream-Salted-Butter-4-Sticks-16-oz-Box-Refrigerated/26954458"
+   }
+  },
+  "lacteos-yogur-griego": {
+   "walmart-us": {
+    "p": 3.28,
+    "f": "2026-12-18",
+    "pres": "Great Value natural sin grasa 32 oz",
+    "url": "https://www.walmart.com/ip/Great-Value-Greek-Plain-Nonfat-Yogurt-32-oz-Tub/26559565"
+   }
+  },
+  "carnes-carne-molida-de-res": {
+   "walmart-us": {
+    "p": 14.18,
+    "f": "2026-12-18",
+    "pres": "80/20 rollo 1 lb ($6.43/lb)",
+    "url": "https://www.walmart.com/ip/80-Lean-20-Fat-Ground-Beef-Chuck-1-lb-Roll-Fresh-All-Natural/15136791"
+   }
+  },
+  "carnes-bistec-de-res": {
+   "walmart-us": {
+    "p": 25.22,
+    "f": "2026-12-18",
+    "pres": "Milanesa top round (prom. $11.44/lb)",
+    "url": "https://www.walmart.com/ip/Top-Round-Beef-for-Milanesa-7-per-Tray-Fresh-0-95-2-3-lb/21553583"
+   }
+  },
+  "carnes-tocino": {
+   "walmart-us": {
+    "p": 4.54,
+    "f": "2026-12-18",
+    "pres": "Great Value ahumado 16 oz",
+    "url": "https://www.walmart.com/ip/Great-Value-Sliced-Hickory-Smoked-Original-Bacon-16-oz/1526212837"
+   }
+  },
+  "carnes-jamon": {
+   "walmart-us": {
+    "p": 4.47,
+    "f": "2026-12-18",
+    "pres": "Great Value cocido 16 oz",
+    "url": "https://www.walmart.com/ip/Great-Value-Cooked-Ham-16-oz/10315957"
+   }
+  },
+  "carnes-salmon": {
+   "walmart-us": {
+    "p": 29.63,
+    "f": "2026-12-18",
+    "pres": "Marketside Atlántico congelado 1 lb ($13.44/lb)",
+    "url": "https://www.walmart.com/ip/Marketside-Skinless-Atlantic-Salmon-Portions-1-lb-Bag-Frozen-Fish/1971171415"
+   }
+  },
+  "frutas-cebolla-blanca": {
+   "walmart-us": {
+    "p": 2.73,
+    "f": "2026-12-18",
+    "pres": "a granel ($1.24/lb)",
+    "url": "https://www.walmart.com/ip/Fresh-Whole-White-Onions-Each/51259208"
+   }
+  },
+  "frutas-papa": {
+   "walmart-us": {
+    "p": 1.09,
+    "f": "2026-12-18",
+    "pres": "Russet bolsa 5 lb ($2.47, rollback)",
+    "url": "https://www.walmart.com/ip/Fresh-Whole-Russet-Potatoes-5lb-bag/10447837"
+   }
+  },
+  "bebidas-refresco-de-cola": {
+   "walmart-us": {
+    "p": 1.97,
+    "f": "2026-12-18",
+    "pres": "Coca-Cola 2 L (rollback)",
+    "url": "https://www.walmart.com/ip/Coca-Cola-Soda-Pop-2-Liters-Bottle/16618684"
+   }
+  },
+  "limpieza-toallas-de-papel": {
+   "walmart-us": {
+    "p": 7.97,
+    "f": "2026-12-18",
+    "pres": "Bounty Essentials 6 rollos dobles",
+    "url": "https://www.walmart.com/ip/Bounty-Essentials-Paper-Towels-Select-a-Size-6-Double-Rolls/5308263928"
    }
   }
  },
@@ -511,6 +649,41 @@
    "precio": "$4 USD de descuento",
    "vigencia": "16 nov al 20 dic 2026",
    "url": "https://www.costco.com/warehouse-coupon-offers.html"
+  },
+  {
+   "tienda": "walmart-us",
+   "texto": "Coca-Cola 2 L (rollback)",
+   "precio": "$1.97 USD (antes $2.97)",
+   "vigencia": "rollback publicado al 18 dic 2026 (sin fecha de término)",
+   "url": "https://www.walmart.com/ip/Coca-Cola-Soda-Pop-2-Liters-Bottle/16618684"
+  },
+  {
+   "tienda": "walmart-us",
+   "texto": "Papa Russet bolsa 5 lb (rollback)",
+   "precio": "$2.47 USD (antes $3.76)",
+   "vigencia": "rollback publicado al 18 dic 2026 (sin fecha de término)",
+   "url": "https://www.walmart.com/ip/Fresh-Whole-Russet-Potatoes-5lb-bag/10447837"
+  },
+  {
+   "tienda": "walmart-us",
+   "texto": "Café Folgers Classic Roast 25.9 oz (rollback)",
+   "precio": "$12.96 USD (antes $14.96)",
+   "vigencia": "rollback publicado al 18 dic 2026 (sin fecha de término)",
+   "url": "https://www.walmart.com/ip/Folgers-Classic-Roast-Ground-Coffee-Medium-Roast-25-9-oz-Canister/578550306"
+  },
+  {
+   "tienda": "walmart-us",
+   "texto": "Cebolla blanca bolsa 3 lb (rollback)",
+   "precio": "$3.29 USD (antes $4.27)",
+   "vigencia": "rollback publicado al 18 dic 2026 (sin fecha de término)",
+   "url": "https://www.walmart.com/ip/Fresh-White-Onions-3-lb-Bag/172435859"
+  },
+  {
+   "tienda": "walmart-us",
+   "texto": "Aguacate Hass, pieza (rollback)",
+   "precio": "$0.65 USD (antes $0.73)",
+   "vigencia": "rollback publicado al 18 dic 2026 (sin fecha de término)",
+   "url": "https://www.walmart.com/ip/Fresh-Hass-Avocados-Each/44390949"
   }
  ]
 }
