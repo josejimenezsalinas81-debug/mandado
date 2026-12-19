@@ -256,6 +256,12 @@
     "f": "2026-12-17",
     "pres": "Santa Clara UHT 6 x 1 L ($259 paq)",
     "url": "https://www.costco.com.mx/Grocery/Grocery/Leches-y-Bebidas/Santa-Clara-Leche-Entera-6-pzas-de-1-l/p/668241"
+   },
+   "walmart-us": {
+    "p": 0.98,
+    "f": "2026-12-18",
+    "pres": "Great Value galón 3.78 L ($3.72)",
+    "url": "https://www.walmart.com/ip/Great-Value-Whole-Vitamin-D-Milk-Gallon/10450114"
    }
   },
   "lacteos-leche-deslactosada": {
@@ -264,6 +270,12 @@
     "f": "2026-12-17",
     "pres": "Santa Clara UHT 6 x 1 L ($259 paq)",
     "url": "https://www.costco.com.mx/Grocery/Grocery/Leches-y-Bebidas/Santa-Clara-Leche-Deslactosada-6-pzas-de-1-l/p/668242"
+   },
+   "walmart-us": {
+    "p": 1.63,
+    "f": "2026-12-18",
+    "pres": "Great Value medio galón 1.89 L ($3.08)",
+    "url": "https://www.walmart.com/ip/Great-Value-Lactose-Free-Whole-Vitamin-D-Milk-Half-Gallon-64-fl-oz/11979180"
    }
   },
   "abarrotes-arroz": {
@@ -272,6 +284,12 @@
     "f": "2026-12-17",
     "pres": "San Lázaro 5 x 900 g ($199 paq)",
     "url": "https://www.costco.com.mx/Grocery/Grocery/Semillas-Harinas-y-Pastas/San-Lazaro-Arroz-Super-Extra-5-pzas-de-900-g/p/523485"
+   },
+   "walmart-us": {
+    "p": 1.55,
+    "f": "2026-12-18",
+    "pres": "Great Value grano largo 5 lb ($3.52)",
+    "url": "https://www.walmart.com/ip/Great-Value-Long-Grain-Enriched-Rice-5-lbs/10315395"
    }
   },
   "abarrotes-frijol-pinto": {
@@ -322,6 +340,12 @@
     "f": "2026-12-17",
     "pres": "Zulka refinada 10 x 1 kg ($349 paq)",
     "url": "https://www.costco.com.mx/Grocery/Grocery/Cafe-Te-y-Endulzantes/Zulka-Azucar-Refinada-10-bolsas-de-1-kg/p/520832"
+   },
+   "walmart-us": {
+    "p": 1.64,
+    "f": "2026-12-18",
+    "pres": "Great Value 4 lb ($2.97)",
+    "url": "https://www.walmart.com/ip/Great-Value-Pure-Granulated-Sugar-4-lbs/10315162"
    }
   },
   "abarrotes-atun-en-lata": {
@@ -330,6 +354,12 @@
     "f": "2026-12-17",
     "pres": "Dolores en agua 10 x 140 g ($319 paq)",
     "url": "https://www.costco.com.mx/Grocery/Grocery/Latas-y-Conservas/Dolores-Atun-en-Agua-10-pzas-de-140-g/p/626836"
+   },
+   "walmart-us": {
+    "p": 0.96,
+    "f": "2026-12-18",
+    "pres": "Great Value en agua 5 oz (142 g)",
+    "url": "https://www.walmart.com/ip/Great-Value-Chunk-Light-Tuna-in-Water-5-oz/11965048"
    }
   },
   "abarrotes-pasta-espagueti": {
@@ -366,6 +396,12 @@
     "f": "2026-12-17",
     "pres": "Quaker 4.5 kg",
     "url": "https://www.costco.com.mx/Grocery/Grocery/Galletas-y-Cereales/Quaker-Avena-45-Kg/p/609343"
+   },
+   "walmart-us": {
+    "p": 4.18,
+    "f": "2026-12-18",
+    "pres": "Great Value 42 oz (1.19 kg)",
+    "url": "https://www.walmart.com/ip/Great-Value-Instant-100-Whole-Grain-Old-Fashioned-Oats-Cup-42-oz/10314925"
    }
   },
   "bebidas-agua-embotellada": {
@@ -374,6 +410,12 @@
     "f": "2026-12-17",
     "pres": "Epura 6 x 1 L",
     "url": "https://www.costco.com.mx/Grocery/Grocery/Leches-y-Bebidas/Epura-Agua-Purificada-sin-Sodio-6-pzas-de-1-l/p/680752"
+   },
+   "walmart-us": {
+    "p": 5.37,
+    "f": "2026-12-18",
+    "pres": "Great Value 40 x 500 ml (rollback)",
+    "url": "https://www.walmart.com/ip/Great-Value-Purified-Drinking-Water-169-fl-oz-Bottles-40-Count-Pack/992524020"
    }
   },
   "limpieza-detergente-para-ropa": {
@@ -382,6 +424,12 @@
     "f": "2026-12-17",
     "pres": "Kirkland líquido 9.5 L (oferta)",
     "url": "https://www.costco.com.mx/Grocery/Grocery/Kirkland-Signature/Kirkland-Signature-Detergente-Liquido-95-l/p/693858"
+   },
+   "walmart-us": {
+    "p": 12.97,
+    "f": "2026-12-18",
+    "pres": "Tide Ultra Stain Release 84 fl oz (2.48 L)",
+    "url": "https://www.walmart.com/ip/Tide-Ultra-Stain-Release-Liquid-Laundry-Detergent-Original-Scent-84-fl-oz-43-Loads/5927651799"
    }
   },
   "limpieza-papel-higienico": {
@@ -390,6 +438,12 @@
     "f": "2026-12-17",
     "pres": "Kirkland 30 rollos (oferta)",
     "url": "https://www.costco.com.mx/Grocery/Grocery/Higienicos-y-Desechables/Kirkland-Signature-Papel-Higienico-30-pzas/p/6262016"
+   },
+   "walmart-us": {
+    "p": 9.98,
+    "f": "2026-12-18",
+    "pres": "Great Value Soft & Strong 12 mega rollos",
+    "url": "https://www.walmart.com/ip/Great-Value-Soft-Strong-Premium-Toilet-Paper-12-Mega-Rolls/294238821"
    }
   },
   "limpieza-jabon-para-trastes": {
@@ -398,6 +452,12 @@
     "f": "2026-12-17",
     "pres": "Axion Tricloro 2.8 L (oferta)",
     "url": "https://www.costco.com.mx/Grocery/Grocery/Limpieza/Axion-Tricloro-Lavatrastes-Liquido-28-l/p/561998"
+   },
+   "walmart-us": {
+    "p": 2.94,
+    "f": "2026-12-18",
+    "pres": "Dawn Ultra 18 fl oz (532 ml)",
+    "url": "https://www.walmart.com/ip/Dawn-Ultra-Dishwashing-Liquid-Original-Scent-18-Fl-oz/1095568875"
    }
   },
   "limpieza-bolsas-para-basura": {
@@ -406,6 +466,12 @@
     "f": "2026-12-17",
     "pres": "Kirkland 200 pzas 49.2 L (oferta)",
     "url": "https://www.costco.com.mx/Grocery/Grocery/Higienicos-y-Desechables/Kirkland-Signature-Bolsas-para-Bote-de-Basura-200-pzas-de-492-l/p/1089787"
+   },
+   "walmart-us": {
+    "p": 6.78,
+    "f": "2026-12-18",
+    "pres": "Great Value 13 gal, 40 bolsas",
+    "url": "https://www.walmart.com/ip/Great-Value-Tall-Kitchen-Trash-Bags-13-gal-Drawstring-Unscented-40-Bags/344638043"
    }
   },
   "limpieza-cloro": {
@@ -428,6 +494,12 @@
     "f": "2026-12-17",
     "pres": "Pantene Pro-V 1.19 L (oferta)",
     "url": "https://www.costco.com.mx/Grocery/Grocery/Belleza-y-Cuidado-Personal/Pantene-Pro-V-Shampoo-Complete-Care-Multi-Beneficios-119-L/p/681668"
+   },
+   "walmart-us": {
+    "p": 9.97,
+    "f": "2026-12-18",
+    "pres": "Pantene Pro-V 27.7 fl oz (819 ml)",
+    "url": "https://www.walmart.com/ip/Pantene-ProV-Shampoo-Daily-Moisture-Renewal-277-oz/155024682"
    }
   },
   "higiene-pasta-de-dientes": {
@@ -436,6 +508,12 @@
     "f": "2026-12-17",
     "pres": "Colgate Total 4 x 170 ml ($328.30 paq, oferta)",
     "url": "https://www.costco.com.mx/Salud-y-Belleza/Belleza-y-Cuidado-Personal/Cuidado-Corporal/Colgate-Pasta-Dental-Total-Active-4-pzs-de-170ml/p/692838"
+   },
+   "walmart-us": {
+    "p": 3.98,
+    "f": "2026-12-18",
+    "pres": "Colgate Total 2 x 5.1 oz ($7.96 paq)",
+    "url": "https://www.walmart.com/ip/Colgate-Total-Active-Prevention-Whitening-Toothpaste-Mint-2-Pack-51-oz/897695536"
    }
   },
   "mascotas-croquetas-para-perro": {
@@ -444,6 +522,12 @@
     "f": "2026-12-17",
     "pres": "Kirkland adulto pollo y arroz 18.1 kg",
     "url": "https://www.costco.com.mx/Mascotas/Alimentos-y-Premios/Kirkland-Signature-Alimento-para-Perro-Adulto-con-Pollo-y-Arroz-181kg/p/25347"
+   },
+   "walmart-us": {
+    "p": 16.98,
+    "f": "2026-12-18",
+    "pres": "Pedigree adulto pollo 18 lb (8.16 kg)",
+    "url": "https://www.walmart.com/ip/Pedigree-High-Protein-Roasted-Chicken--Vegetable-Flavor-Adult-Dry-Dog-Food-18-lb-Bag/365811940"
    }
   },
   "hogar-pilas-aa": {
@@ -452,6 +536,12 @@
     "f": "2026-12-17",
     "pres": "Kirkland alcalinas 48 pzas",
     "url": "https://www.costco.com.mx/Ferreteria-Llantas-y-Automotriz/Herramientas-de-Trabajo/Baterias-y-Cargadores/Kirkland-Signature-Pilas-Alcalinas-AA-de-48-piezas/p/2322010"
+   },
+   "walmart-us": {
+    "p": 12.44,
+    "f": "2026-12-18",
+    "pres": "Duracell Coppertop 16 pzas",
+    "url": "https://www.walmart.com/ip/Duracell-Coppertop-AA-Alkaline-Batteries--16-Pack/20350074905"
    }
   },
   "hogar-focos-led": {
@@ -563,6 +653,94 @@
     "pres": "Bounty Essentials 6 rollos dobles",
     "url": "https://www.walmart.com/ip/Bounty-Essentials-Paper-Towels-Select-a-Size-6-Double-Rolls/5308263928"
    }
+  },
+  "lacteos-queso-fresco": {
+   "walmart-us": {
+    "p": 2.97,
+    "f": "2026-12-18",
+    "pres": "Cacique Ranchero 10 oz (283 g)",
+    "url": "https://www.walmart.com/ip/Cacique-Ranchero-Queso-Fresco-Fresh-Mexican-Crumbling-Cheese-Part-Skim-Milk-10-oz-Refrigerated/10451920"
+   }
+  },
+  "carnes-pechuga-de-pollo": {
+   "walmart-us": {
+    "p": 4.92,
+    "f": "2026-12-18",
+    "pres": "Sin hueso, charola familiar (prom. $2.23/lb, rollback)",
+    "url": "https://www.walmart.com/ip/Freshness-Guaranteed-Boneless-Skinless-Chicken-Breasts-30--73-lb-Tray/27935840"
+   }
+  },
+  "frutas-jitomate": {
+   "walmart-us": {
+    "p": 3.24,
+    "f": "2026-12-18",
+    "pres": "Roma a granel ($1.47/lb)",
+    "url": "https://www.walmart.com/ip/Fresh-Roma-Tomato-Each/44390944"
+   }
+  },
+  "frutas-limon": {
+   "walmart-us": {
+    "p": 5.49,
+    "f": "2026-12-18",
+    "pres": "Bolsa 2 lb ($4.98)",
+    "url": "https://www.walmart.com/ip/Fresh-Limes-2-lb-Bag/44391064"
+   }
+  },
+  "frutas-platano": {
+   "walmart-us": {
+    "p": 1.1,
+    "f": "2026-12-18",
+    "pres": "a granel ($0.50/lb)",
+    "url": "https://www.walmart.com/ip/Fresh-Banana-Each/44390948"
+   }
+  },
+  "frutas-manzana": {
+   "walmart-us": {
+    "p": 2.78,
+    "f": "2026-12-18",
+    "pres": "Gala bolsa 3 lb ($3.78)",
+    "url": "https://www.walmart.com/ip/Fresh-Gala-Apples-3-lb-Bag/44390958"
+   }
+  },
+  "frutas-fresa": {
+   "walmart-us": {
+    "p": 5.63,
+    "f": "2026-12-18",
+    "pres": "caja 1 lb (454 g)",
+    "url": "https://www.walmart.com/ip/Fresh-Strawberries-1-lb-Container/44391605"
+   }
+  },
+  "pan-tortillas-de-maiz": {
+   "walmart-us": {
+    "p": 2.12,
+    "f": "2026-12-18",
+    "pres": "Guerrero 80 pzas ($3.98, 6¢/oz)",
+    "url": "https://www.walmart.com/ip/Guerrero-White-Corn-Tortillas-80-Count/12166719"
+   }
+  },
+  "pan-pan-de-caja-blanco": {
+   "walmart-us": {
+    "p": 1.52,
+    "f": "2026-12-18",
+    "pres": "Great Value 20 oz (567 g)",
+    "url": "https://www.walmart.com/ip/Great-Value-White-Sandwich-Bread-20-oz/10315752"
+   }
+  },
+  "desayuno-cereal": {
+   "walmart-us": {
+    "p": 4.5,
+    "f": "2026-12-18",
+    "pres": "Kellogg's Corn Flakes 18 oz (510 g, antes $4.98)",
+    "url": "https://www.walmart.com/ip/Kellogg-s-Corn-Flakes-Original-Breakfast-Cereal-8-Vitamins-and-Minerals-Family-Size-18-oz/10818608"
+   }
+  },
+  "bebidas-cerveza": {
+   "walmart-us": {
+    "p": 17.47,
+    "f": "2026-12-18",
+    "pres": "Modelo Especial 12 botellas 355 ml",
+    "url": "https://www.walmart.com/ip/Modelo-Especial-Mexican-Lager-Import-Beer-12-Pack-12-fl-oz-Bottles-4-4-ABV/21553560"
+   }
   }
  },
  "ofertas": [
@@ -666,6 +844,13 @@
   },
   {
    "tienda": "walmart-us",
+   "texto": "Pechuga de pollo sin hueso, charola familiar (rollback)",
+   "precio": "$2.23 USD/lb promedio (charola $11.15, antes $12.85)",
+   "vigencia": "rollback publicado al 18 dic 2026 (sin fecha de término)",
+   "url": "https://www.walmart.com/ip/Freshness-Guaranteed-Boneless-Skinless-Chicken-Breasts-30--73-lb-Tray/27935840"
+  },
+  {
+   "tienda": "walmart-us",
    "texto": "Café Folgers Classic Roast 25.9 oz (rollback)",
    "precio": "$12.96 USD (antes $14.96)",
    "vigencia": "rollback publicado al 18 dic 2026 (sin fecha de término)",
@@ -673,17 +858,17 @@
   },
   {
    "tienda": "walmart-us",
+   "texto": "Jabón para trastes Dawn Ultra repuesto 87 fl oz (rollback)",
+   "precio": "$9.94 USD (antes $11.84)",
+   "vigencia": "rollback publicado al 18 dic 2026 (sin fecha de término)",
+   "url": "https://www.walmart.com/ip/Dawn-Ultra-Dishwashing-Liquid-Refill-Jug-Dish-Soap-Original-87-Fl-oz/18159717376"
+  },
+  {
+   "tienda": "walmart-us",
    "texto": "Cebolla blanca bolsa 3 lb (rollback)",
    "precio": "$3.29 USD (antes $4.27)",
    "vigencia": "rollback publicado al 18 dic 2026 (sin fecha de término)",
    "url": "https://www.walmart.com/ip/Fresh-White-Onions-3-lb-Bag/172435859"
-  },
-  {
-   "tienda": "walmart-us",
-   "texto": "Aguacate Hass, pieza (rollback)",
-   "precio": "$0.65 USD (antes $0.73)",
-   "vigencia": "rollback publicado al 18 dic 2026 (sin fecha de término)",
-   "url": "https://www.walmart.com/ip/Fresh-Hass-Avocados-Each/44390949"
   }
  ]
 }
