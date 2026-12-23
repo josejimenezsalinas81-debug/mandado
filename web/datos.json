@@ -1,7 +1,7 @@
 {
- "fecha": "2026-12-21",
- "tc": 20.0927,
- "tcFecha": "2026-12-18",
+ "fecha": "2026-12-22",
+ "tc": 19.9452,
+ "tcFecha": "2026-12-21",
  "canasta": [
   {
    "id": "lacteos-leche-entera",
@@ -268,6 +268,12 @@
     "f": "2026-12-21",
     "pres": "Jersey UHT 1 L (2 x $60)",
     "url": "https://www.calimax.com.mx/productos?search=leche%20entera"
+   },
+   "soriana": {
+    "p": 33.9,
+    "f": "2026-12-22",
+    "pres": "Alpura Clásica UHT 1 L",
+    "url": "https://www.soriana.com/leche-alpura-clasica-entera-1-l/377153.html"
    }
   },
   "lacteos-leche-deslactosada": {
@@ -288,6 +294,12 @@
     "f": "2026-12-21",
     "pres": "Jersey UHT 1 L (2 x $60)",
     "url": "https://www.calimax.com.mx/productos?search=leche%20deslactosada"
+   },
+   "soriana": {
+    "p": 32.5,
+    "f": "2026-12-22",
+    "pres": "Alpura deslactosada 1 L",
+    "url": "https://www.soriana.com/leche-alpura-deslactosada-1-l/1050529.html"
    }
   },
   "abarrotes-arroz": {
@@ -308,6 +320,12 @@
     "f": "2026-12-21",
     "pres": "Verde Valle súper extra 900 g ($41.50 bolsa)",
     "url": "https://www.calimax.com.mx/productos?search=arroz"
+   },
+   "soriana": {
+    "p": 37.25,
+    "f": "2026-12-22",
+    "pres": "Verde Valle súper extra 2 kg ($74.50 bolsa, oferta)",
+    "url": "https://www.soriana.com/arroz-super-extra-verde-valle-2-kg/1037896.html"
    }
   },
   "abarrotes-frijol-pinto": {
@@ -328,6 +346,12 @@
     "f": "2026-12-21",
     "pres": "Verde Valle 900 g ($44.90 bolsa)",
     "url": "https://www.calimax.com.mx/productos?search=frijol%20pinto"
+   },
+   "soriana": {
+    "p": 38.78,
+    "f": "2026-12-22",
+    "pres": "Verde Valle 900 g ($34.90 bolsa, oferta)",
+    "url": "https://www.soriana.com/frijol-pinto-verde-valle-900-gr/2231598.html"
    }
   },
   "abarrotes-aceite-vegetal": {
@@ -348,6 +372,12 @@
     "f": "2026-12-21",
     "pres": "1-2-3 1 L",
     "url": "https://www.calimax.com.mx/productos?search=aceite%20vegetal"
+   },
+   "soriana": {
+    "p": 42.9,
+    "f": "2026-12-22",
+    "pres": "1-2-3 1 L",
+    "url": "https://www.soriana.com/aceite-comestible-vegetal-1-2-3-1-lt/245588.html"
    }
   },
   "abarrotes-aceite-de-oliva": {
@@ -368,6 +398,12 @@
     "f": "2026-12-21",
     "pres": "Max Select extra virgen 500 ml",
     "url": "https://www.calimax.com.mx/productos?search=aceite%20de%20oliva%20extra%20virgen"
+   },
+   "soriana": {
+    "p": 134.0,
+    "f": "2026-12-22",
+    "pres": "Carbonell extra virgen 500 ml (oferta, antes $173)",
+    "url": "https://www.soriana.com/aceite-de-oliva-carbonell-extra-virgen-vidrio-500-ml/2439703.html"
    }
   },
   "abarrotes-azucar": {
@@ -388,6 +424,12 @@
     "f": "2026-12-21",
     "pres": "Zulka estándar 900 g ($27.50 bolsa, oferta)",
     "url": "https://www.calimax.com.mx/productos?search=azucar%20estandar"
+   },
+   "soriana": {
+    "p": 34.33,
+    "f": "2026-12-22",
+    "pres": "Zulka estándar 900 g ($30.90 bolsa)",
+    "url": "https://www.soriana.com/azucar-estandar-zulka-900-g/11482546.html"
    }
   },
   "abarrotes-atun-en-lata": {
@@ -428,6 +470,12 @@
     "f": "2026-12-21",
     "pres": "Talia 453 g",
     "url": "https://www.calimax.com.mx/productos?search=espagueti"
+   },
+   "soriana": {
+    "p": 27.5,
+    "f": "2026-12-22",
+    "pres": "Barilla No. 5 450 g (3 x 2)",
+    "url": "https://www.soriana.com/pasta-barilla-spaghetti-no.5-450-g/11709823.html"
    }
   },
   "desayuno-cafe-molido": {
@@ -448,6 +496,12 @@
     "f": "2026-12-21",
     "pres": "Garat 454 g (oferta, antes $222)",
     "url": "https://www.calimax.com.mx/productos?search=cafe%20molido"
+   },
+   "soriana": {
+    "p": 198.9,
+    "f": "2026-12-22",
+    "pres": "La Parroquia de Veracruz 400 g",
+    "url": "https://www.soriana.com/cafe-la-parroquia-de-veracruz-tostado-y-molido-400-g/11944507.html"
    }
   },
   "desayuno-avena": {
@@ -488,6 +542,12 @@
     "f": "2026-12-21",
     "pres": "Max Select 24 x 500 ml",
     "url": "https://www.calimax.com.mx/productos?search=agua%20purificada"
+   },
+   "soriana": {
+    "p": 65.4,
+    "f": "2026-12-22",
+    "pres": "Nestlé Pureza Vital 24 x 355 ml",
+    "url": "https://www.soriana.com/agua-purificada-nestle-pureza-vital-24-355-ml/2042261.html"
    }
   },
   "limpieza-detergente-para-ropa": {
@@ -508,6 +568,12 @@
     "f": "2026-12-21",
     "pres": "Foca líquido 3.785 L (oferta, antes $139)",
     "url": "https://www.calimax.com.mx/productos?search=detergente%20liquido%20ropa"
+   },
+   "soriana": {
+    "p": 144.9,
+    "f": "2026-12-22",
+    "pres": "Carisma líquido 3.785 L (oferta, antes $179; 3 x 2)",
+    "url": "https://www.soriana.com/detergente-liquido-carisma-3.785-lt/11378026.html"
    }
   },
   "limpieza-papel-higienico": {
@@ -528,6 +594,12 @@
     "f": "2026-12-21",
     "pres": "Adorable con aroma 12 rollos (oferta, antes $75.50)",
     "url": "https://www.calimax.com.mx/productos?search=papel%20higienico"
+   },
+   "soriana": {
+    "p": 90.9,
+    "f": "2026-12-22",
+    "pres": "Pétalo Rendimax 12 rollos 320 hojas (oferta, antes $104.90)",
+    "url": "https://www.soriana.com/papel-higienico-petalo-rendimax-12-rollos-de-320-hojas/1301849.html"
    }
   },
   "limpieza-jabon-para-trastes": {
@@ -548,6 +620,12 @@
     "f": "2026-12-21",
     "pres": "Axion Limón 750 ml (oferta, antes $64.50)",
     "url": "https://www.calimax.com.mx/productos?search=lavatrastes%20liquido"
+   },
+   "soriana": {
+    "p": 59.9,
+    "f": "2026-12-22",
+    "pres": "Axion Limón 750 ml (3 x 2)",
+    "url": "https://www.soriana.com/lavatrastes-axion-limon-liquido-750-ml/1307009.html"
    }
   },
   "limpieza-bolsas-para-basura": {
@@ -568,6 +646,12 @@
     "f": "2026-12-21",
     "pres": "Costalitos grandes 62 x 80 cm, 10 bolsas",
     "url": "https://www.calimax.com.mx/productos?search=bolsas%20para%20basura"
+   },
+   "soriana": {
+    "p": 48.0,
+    "f": "2026-12-22",
+    "pres": "Quality Day grandes, 12 bolsas",
+    "url": "https://www.soriana.com/bolsas-para-basura-grandes-quality-day-color-gris-12-piezas/11419298.html"
    }
   },
   "limpieza-cloro": {
@@ -588,6 +672,12 @@
     "f": "2026-12-21",
     "pres": "Cloralex regular 2 L (oferta, antes $37.50)",
     "url": "https://www.calimax.com.mx/productos?search=cloro"
+   },
+   "soriana": {
+    "p": 25.9,
+    "f": "2026-12-22",
+    "pres": "Cloralex 2 L (oferta, antes $30.90)",
+    "url": "https://www.soriana.com/blanqueador-cloralex-el-rendidor-2-lt/245496.html"
    }
   },
   "higiene-champu": {
@@ -608,6 +698,12 @@
     "f": "2026-12-21",
     "pres": "Pantene 700 ml (2 x $199)",
     "url": "https://www.calimax.com.mx/productos?search=shampoo%20pantene"
+   },
+   "soriana": {
+    "p": 160.0,
+    "f": "2026-12-22",
+    "pres": "Pantene Pro-V 700 ml (2 x $184.90)",
+    "url": "https://www.soriana.com/pantene-pro-v-restauracion-shampoo-700-ml/11313108.html"
    }
   },
   "higiene-pasta-de-dientes": {
@@ -628,6 +724,12 @@
     "f": "2026-12-21",
     "pres": "Colgate Total 12 150 ml (oferta, antes $91.90)",
     "url": "https://www.calimax.com.mx/productos?search=pasta%20dental%20colgate%20total"
+   },
+   "soriana": {
+    "p": 69.0,
+    "f": "2026-12-22",
+    "pres": "Colgate Total 160 ml (oferta, antes $102)",
+    "url": "https://www.soriana.com/pasta-dental-colgate-total-prevencion-activa-original-mint-160-ml/11452262.html"
    }
   },
   "mascotas-croquetas-para-perro": {
@@ -688,6 +790,12 @@
     "f": "2026-12-21",
     "pres": "Max Select 3 focos LED 9 W",
     "url": "https://www.calimax.com.mx/productos?search=foco%20led"
+   },
+   "soriana": {
+    "p": 49.9,
+    "f": "2026-12-22",
+    "pres": "3 focos LED 13 W",
+    "url": "https://www.soriana.com/foco-led-13w-100w-luz-fria-3-pzas/11846402.html"
    }
   },
   "lacteos-huevo-docena": {
@@ -702,6 +810,12 @@
     "f": "2026-12-21",
     "pres": "Bachoco blanco 12 pzas",
     "url": "https://www.calimax.com.mx/categoria/lacteos-y-huevo"
+   },
+   "soriana": {
+    "p": 31.0,
+    "f": "2026-12-22",
+    "pres": "San Juan blanco 12 pzas",
+    "url": "https://www.soriana.com/huevo-blanco-san-juan-12-piezas/1053256.html"
    }
   },
   "lacteos-mantequilla": {
@@ -716,6 +830,12 @@
     "f": "2026-12-21",
     "pres": "Challenge con sal 454 g (oferta, antes $169)",
     "url": "https://www.calimax.com.mx/productos?search=mantequilla%20con%20sal"
+   },
+   "soriana": {
+    "p": 68.9,
+    "f": "2026-12-22",
+    "pres": "Gloria con sal barra 225 g",
+    "url": "https://www.soriana.com/mantequilla-con-sal-gloria-barra-de-225-gr/363917.html"
    }
   },
   "lacteos-yogur-griego": {
@@ -730,6 +850,12 @@
     "f": "2026-12-21",
     "pres": "Oikos natural sin endulzar 900 g",
     "url": "https://www.calimax.com.mx/productos?search=yogurt%20griego%20natural"
+   },
+   "soriana": {
+    "p": 96.5,
+    "f": "2026-12-22",
+    "pres": "Oikos natural 900 g",
+    "url": "https://www.soriana.com/yoghurt-griego-oikos-natural-900-g/11312403.html"
    }
   },
   "carnes-carne-molida-de-res": {
@@ -744,6 +870,12 @@
     "f": "2026-12-21",
     "pres": "Molida selecta 80/20 1 kg",
     "url": "https://www.calimax.com.mx/productos?search=molida%20de%20res"
+   },
+   "soriana": {
+    "p": 108.9,
+    "f": "2026-12-22",
+    "pres": "Especial 80/20 Selecta por kg (oferta, antes $134.90)",
+    "url": "https://www.soriana.com/molida-de-res-especial-80-20-rancho-don-francisco-selecta-kg/303899.html"
    }
   },
   "carnes-bistec-de-res": {
@@ -758,6 +890,12 @@
     "f": "2026-12-21",
     "pres": "Bistec paleta Max Grill por kg (oferta, antes $229)",
     "url": "https://www.calimax.com.mx/productos?search=bistec%20de%20res"
+   },
+   "soriana": {
+    "p": 249.0,
+    "f": "2026-12-22",
+    "pres": "Bistec sin hueso Selecta por kg",
+    "url": "https://www.soriana.com/bisteck-de-res-sin-hueso-rancho-don-francisco-selecta-kg/2154237.html"
    }
   },
   "carnes-tocino": {
@@ -772,6 +910,12 @@
     "f": "2026-12-21",
     "pres": "Fud 250 g (oferta, antes $84.90)",
     "url": "https://www.calimax.com.mx/productos?search=tocino"
+   },
+   "soriana": {
+    "p": 76.9,
+    "f": "2026-12-22",
+    "pres": "Fud 250 g (oferta, antes $85.90)",
+    "url": "https://www.soriana.com/tocino-fud-250-gr/11374680.html"
    }
   },
   "carnes-jamon": {
@@ -786,6 +930,12 @@
     "f": "2026-12-21",
     "pres": "Fud Virginia de pavo 290 g (oferta, antes $61.50)",
     "url": "https://www.calimax.com.mx/productos?search=jamon%20de%20pavo"
+   },
+   "soriana": {
+    "p": 56.9,
+    "f": "2026-12-22",
+    "pres": "Fud Virginia de pavo 290 g (oferta, antes $64.50)",
+    "url": "https://www.soriana.com/fud-jamon-virginia-de-pavo-290-gr/1065498.html"
    }
   },
   "carnes-salmon": {
@@ -800,6 +950,12 @@
     "f": "2026-12-21",
     "pres": "Fresco en lonja por kg",
     "url": "https://www.calimax.com.mx/productos?search=salmon"
+   },
+   "soriana": {
+    "p": 449.0,
+    "f": "2026-12-22",
+    "pres": "Filete con piel Valley Foods Fresh por kg",
+    "url": "https://www.soriana.com/filete-de-salmon-con-piel-valley-foods-fresh-kg/9094268.html"
    }
   },
   "frutas-cebolla-blanca": {
@@ -814,6 +970,12 @@
     "f": "2026-12-21",
     "pres": "Limpia por kg (oferta, antes $37.90)",
     "url": "https://www.calimax.com.mx/productos?search=cebolla%20blanca"
+   },
+   "soriana": {
+    "p": 48.9,
+    "f": "2026-12-22",
+    "pres": "Por kg",
+    "url": "https://www.soriana.com/cebolla-blanca-kg/157.html"
    }
   },
   "frutas-papa": {
@@ -828,6 +990,12 @@
     "f": "2026-12-21",
     "pres": "Blanca por kg (Russet $19.90/kg)",
     "url": "https://www.calimax.com.mx/productos?search=papa%20blanca"
+   },
+   "soriana": {
+    "p": 46.8,
+    "f": "2026-12-22",
+    "pres": "Blanca por kg (oferta, antes $53.90; morena $21.90/kg)",
+    "url": "https://www.soriana.com/papa-blanca-kg/407.html"
    }
   },
   "bebidas-refresco-de-cola": {
@@ -842,6 +1010,12 @@
     "f": "2026-12-21",
     "pres": "Coca-Cola 2 L",
     "url": "https://www.calimax.com.mx/productos?search=coca%20cola"
+   },
+   "soriana": {
+    "p": 44.75,
+    "f": "2026-12-22",
+    "pres": "Coca-Cola 2 L (pack 2 x $89.50)",
+    "url": "https://www.soriana.com/refresco-coca-cola-2-lt-pack-con-2-piezas/1118009.html"
    }
   },
   "limpieza-toallas-de-papel": {
@@ -856,6 +1030,12 @@
     "f": "2026-12-21",
     "pres": "Max Select 3 rollos de 60 hojas (oferta, antes $33.90)",
     "url": "https://www.calimax.com.mx/productos?search=servitoalla"
+   },
+   "soriana": {
+    "p": 42.5,
+    "f": "2026-12-22",
+    "pres": "Vogue 3 rollos de 60 hojas dobles",
+    "url": "https://www.soriana.com/servitoalla-vogue-3-rollos-60-hojas-dobles/1398962.html"
    }
   },
   "lacteos-queso-fresco": {
@@ -870,6 +1050,12 @@
     "f": "2026-12-21",
     "pres": "Zwan 360 g (oferta, antes $84.90)",
     "url": "https://www.calimax.com.mx/productos?search=queso%20fresco"
+   },
+   "soriana": {
+    "p": 66.0,
+    "f": "2026-12-22",
+    "pres": "Zwan 360 g (oferta, antes $67.90)",
+    "url": "https://www.soriana.com/queso-fresco-zwan-360-g/11748180.html"
    }
   },
   "carnes-pechuga-de-pollo": {
@@ -884,6 +1070,12 @@
     "f": "2026-12-21",
     "pres": "Natural sin hueso por kg (oferta, antes $101)",
     "url": "https://www.calimax.com.mx/productos?search=pechuga%20de%20pollo"
+   },
+   "soriana": {
+    "p": 189.9,
+    "f": "2026-12-22",
+    "pres": "Sin hueso fresca por kg (congelada $94/kg en oferta)",
+    "url": "https://www.soriana.com/pechuga-de-pollo-sin-hueso-fresca-kg/2161275.html"
    }
   },
   "frutas-jitomate": {
@@ -898,6 +1090,12 @@
     "f": "2026-12-21",
     "pres": "Saladette por kg",
     "url": "https://www.calimax.com.mx/productos?search=tomate%20saladet"
+   },
+   "soriana": {
+    "p": 59.8,
+    "f": "2026-12-22",
+    "pres": "Huaje saladette por kg (oferta, antes $79.90)",
+    "url": "https://www.soriana.com/jitomate-huaje-saladette-kg/480.html"
    }
   },
   "frutas-limon": {
@@ -912,6 +1110,12 @@
     "f": "2026-12-21",
     "pres": "Mexicano Premium por kg (oferta, antes $29.90)",
     "url": "https://www.calimax.com.mx/productos?search=limon"
+   },
+   "soriana": {
+    "p": 34.9,
+    "f": "2026-12-22",
+    "pres": "Con semilla por kg",
+    "url": "https://www.soriana.com/limon-con-semilla-kg/348.html"
    }
   },
   "frutas-platano": {
@@ -926,6 +1130,12 @@
     "f": "2026-12-21",
     "pres": "Portalimón por kg (oferta, antes $33.90)",
     "url": "https://www.calimax.com.mx/productos?search=platano"
+   },
+   "soriana": {
+    "p": 21.9,
+    "f": "2026-12-22",
+    "pres": "Por kg",
+    "url": "https://www.soriana.com/platano-kg/456.html"
    }
   },
   "frutas-manzana": {
@@ -940,6 +1150,12 @@
     "f": "2026-12-21",
     "pres": "Gala por kg (oferta, antes $71.50)",
     "url": "https://www.calimax.com.mx/productos?search=manzana%20gala"
+   },
+   "soriana": {
+    "p": 43.8,
+    "f": "2026-12-22",
+    "pres": "Royal Gala por kg (oferta, antes $55.90)",
+    "url": "https://www.soriana.com/manzana-royal-gala-kg/404.html"
    }
   },
   "frutas-fresa": {
@@ -954,6 +1170,12 @@
     "f": "2026-12-21",
     "pres": "Domo 453.6 g",
     "url": "https://www.calimax.com.mx/productos?search=fresa"
+   },
+   "soriana": {
+    "p": 49.8,
+    "f": "2026-12-22",
+    "pres": "Charola 454 g (oferta, antes $88.90)",
+    "url": "https://www.soriana.com/fresas-charola-con-454-gr/371.html"
    }
   },
   "pan-tortillas-de-maiz": {
@@ -968,6 +1190,12 @@
     "f": "2026-12-21",
     "pres": "Max Select 1 kg",
     "url": "https://www.calimax.com.mx/productos?search=tortillas%20de%20maiz"
+   },
+   "soriana": {
+    "p": 13.9,
+    "f": "2026-12-22",
+    "pres": "Blanca 1 kg",
+    "url": "https://www.soriana.com/tortilla-de-maiz-blanca-1-kg/11557167.html"
    }
   },
   "pan-pan-de-caja-blanco": {
@@ -982,6 +1210,12 @@
     "f": "2026-12-21",
     "pres": "Bimbo blanco 620 g (oferta, antes $42.50)",
     "url": "https://www.calimax.com.mx/productos?search=pan%20blanco%20bimbo"
+   },
+   "soriana": {
+    "p": 55.9,
+    "f": "2026-12-22",
+    "pres": "Bimbo blanco grande 620 g",
+    "url": "https://www.soriana.com/pan-en-barra-blanco-bimbo-grande-620-g/11772567.html"
    }
   },
   "desayuno-cereal": {
@@ -1010,6 +1244,12 @@
     "f": "2026-12-21",
     "pres": "Modelo Especial 12 latas (oferta, antes $212)",
     "url": "https://www.calimax.com.mx/productos?search=cerveza%2012%20pack"
+   },
+   "soriana": {
+    "p": 238.0,
+    "f": "2026-12-22",
+    "pres": "Modelo Especial 12 latas 355 ml (oferta, antes $282)",
+    "url": "https://www.soriana.com/cerveza-clara-modelo-especial-12-pack-latas-355-ml/1336732.html"
    }
   },
   "lacteos-huevo-30-piezas": {
@@ -1018,6 +1258,12 @@
     "f": "2026-12-21",
     "pres": "Bachoco blanco 30 pzas (oferta, antes $91.90)",
     "url": "https://www.calimax.com.mx/categoria/lacteos-y-huevo"
+   },
+   "soriana": {
+    "p": 67.9,
+    "f": "2026-12-22",
+    "pres": "Precíssimo blanco 30 pzas (oferta, antes $72.90)",
+    "url": "https://www.soriana.com/huevo-blanco-precissimo-30-piezas/11834017.html"
    }
   },
   "carnes-arrachera": {
@@ -1026,6 +1272,12 @@
     "f": "2026-12-21",
     "pres": "Max Grill marinada 550 g ($189 paq)",
     "url": "https://www.calimax.com.mx/productos?search=arrachera"
+   },
+   "soriana": {
+    "p": 398.33,
+    "f": "2026-12-22",
+    "pres": "SuKarne marinada 600 g ($239 paq)",
+    "url": "https://www.soriana.com/arrachera-de-res-marinada-sukarne-600-gr/443169.html"
    }
   },
   "frutas-aguacate": {
@@ -1034,6 +1286,12 @@
     "f": "2026-12-21",
     "pres": "Hass Premium por kg (Hass regular $79.90 agotado)",
     "url": "https://www.calimax.com.mx/productos?search=aguacate%20hass"
+   },
+   "soriana": {
+    "p": 48.9,
+    "f": "2026-12-22",
+    "pres": "Hass Jumbo por kg",
+    "url": "https://www.soriana.com/aguacate-hass-jumbo-kg/1394186.html"
    }
   },
   "pan-tortillas-de-harina": {
@@ -1213,6 +1471,48 @@
    "precio": "3 x 2 ($55.90 MXN c/u)",
    "vigencia": "publicada en línea el 21 dic 2026 (sin fecha de término)",
    "url": "https://www.calimax.com.mx/promos/ofertas-de-la-semana?sortBy=offer"
+  },
+  {
+   "tienda": "soriana",
+   "texto": "Lavatrastes Axion líquido (640 ml, 750 ml, 900 ml y más) al 3 x 2",
+   "precio": "3 x 2 (750 ml: $59.90 MXN c/u, $39.93 llevando 3)",
+   "vigencia": "publicada en línea el 22 dic 2026 (sin fecha de término)",
+   "url": "https://www.soriana.com/lavatrastes-axion-limon-liquido-750-ml/1307009.html"
+  },
+  {
+   "tienda": "soriana",
+   "texto": "Pasta dental Colgate Total 160 ml",
+   "precio": "$69 MXN (antes $102)",
+   "vigencia": "publicada en línea el 22 dic 2026 (sin fecha de término)",
+   "url": "https://www.soriana.com/pasta-dental-colgate-total-prevencion-activa-original-mint-160-ml/11452262.html"
+  },
+  {
+   "tienda": "soriana",
+   "texto": "Detergente líquido Carisma 3.785 L, rebajado y al 3 x 2",
+   "precio": "$144.90 MXN (antes $179), 3 x 2",
+   "vigencia": "publicada en línea el 22 dic 2026 (sin fecha de término)",
+   "url": "https://www.soriana.com/detergente-liquido-carisma-3.785-lt/11378026.html"
+  },
+  {
+   "tienda": "soriana",
+   "texto": "Pasta Barilla espagueti 450 g al 3 x 2",
+   "precio": "3 x 2 ($27.50 MXN c/u, $18.33 llevando 3)",
+   "vigencia": "publicada en línea el 22 dic 2026 (sin fecha de término)",
+   "url": "https://www.soriana.com/pasta-barilla-spaghetti-no.5-450-g/11709823.html"
+  },
+  {
+   "tienda": "soriana",
+   "texto": "Leche entera Valley Foods 1 L",
+   "precio": "2 x $65 MXN ($36.90 c/u)",
+   "vigencia": "publicada en línea el 22 dic 2026 (sin fecha de término)",
+   "url": "https://www.soriana.com/leche-entera-valley-foods-1-l/11712182.html"
+  },
+  {
+   "tienda": "soriana",
+   "texto": "Fresas charola 454 g",
+   "precio": "$49.80 MXN (antes $88.90)",
+   "vigencia": "publicada en línea el 22 dic 2026 (sin fecha de término)",
+   "url": "https://www.soriana.com/fresas-charola-con-454-gr/371.html"
   }
  ]
 }
