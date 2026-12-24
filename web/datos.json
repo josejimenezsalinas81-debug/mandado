@@ -1,7 +1,7 @@
 {
- "fecha": "2026-12-22",
- "tc": 19.9452,
- "tcFecha": "2026-12-21",
+ "fecha": "2026-12-23",
+ "tc": 19.964,
+ "tcFecha": "2026-12-22",
  "canasta": [
   {
    "id": "lacteos-leche-entera",
@@ -274,6 +274,12 @@
     "f": "2026-12-22",
     "pres": "Alpura Clásica UHT 1 L",
     "url": "https://www.soriana.com/leche-alpura-clasica-entera-1-l/377153.html"
+   },
+   "florido": {
+    "p": 26.9,
+    "f": "2026-12-23",
+    "pres": "Alpura Clásica 1 L",
+    "url": "https://tienda.elflorido.com.mx/productos/8316"
    }
   },
   "lacteos-leche-deslactosada": {
@@ -300,6 +306,12 @@
     "f": "2026-12-22",
     "pres": "Alpura deslactosada 1 L",
     "url": "https://www.soriana.com/leche-alpura-deslactosada-1-l/1050529.html"
+   },
+   "florido": {
+    "p": 26.9,
+    "f": "2026-12-23",
+    "pres": "Alpura deslactosada 1 L",
+    "url": "https://tienda.elflorido.com.mx/productos/8328"
    }
   },
   "abarrotes-arroz": {
@@ -326,6 +338,12 @@
     "f": "2026-12-22",
     "pres": "Verde Valle súper extra 2 kg ($74.50 bolsa, oferta)",
     "url": "https://www.soriana.com/arroz-super-extra-verde-valle-2-kg/1037896.html"
+   },
+   "florido": {
+    "p": 53.2,
+    "f": "2026-12-23",
+    "pres": "Verde Valle súper extra 750 g ($39.90 bolsa)",
+    "url": "https://tienda.elflorido.com.mx/productos/9470"
    }
   },
   "abarrotes-frijol-pinto": {
@@ -352,6 +370,12 @@
     "f": "2026-12-22",
     "pres": "Verde Valle 900 g ($34.90 bolsa, oferta)",
     "url": "https://www.soriana.com/frijol-pinto-verde-valle-900-gr/2231598.html"
+   },
+   "florido": {
+    "p": 66.56,
+    "f": "2026-12-23",
+    "pres": "Verde Valle 900 g ($59.90 bolsa)",
+    "url": "https://tienda.elflorido.com.mx/productos/12194"
    }
   },
   "abarrotes-aceite-vegetal": {
@@ -378,6 +402,12 @@
     "f": "2026-12-22",
     "pres": "1-2-3 1 L",
     "url": "https://www.soriana.com/aceite-comestible-vegetal-1-2-3-1-lt/245588.html"
+   },
+   "florido": {
+    "p": 51.9,
+    "f": "2026-12-23",
+    "pres": "1-2-3 1 L",
+    "url": "https://tienda.elflorido.com.mx/productos/362"
    }
   },
   "abarrotes-aceite-de-oliva": {
@@ -404,6 +434,12 @@
     "f": "2026-12-22",
     "pres": "Carbonell extra virgen 500 ml (oferta, antes $173)",
     "url": "https://www.soriana.com/aceite-de-oliva-carbonell-extra-virgen-vidrio-500-ml/2439703.html"
+   },
+   "florido": {
+    "p": 136.9,
+    "f": "2026-12-23",
+    "pres": "Olibaja extra virgen 500 ml",
+    "url": "https://tienda.elflorido.com.mx/productos/14358"
    }
   },
   "abarrotes-azucar": {
@@ -430,6 +466,12 @@
     "f": "2026-12-22",
     "pres": "Zulka estándar 900 g ($30.90 bolsa)",
     "url": "https://www.soriana.com/azucar-estandar-zulka-900-g/11482546.html"
+   },
+   "florido": {
+    "p": 32.11,
+    "f": "2026-12-23",
+    "pres": "Zulka estándar 900 g ($28.90 bolsa)",
+    "url": "https://tienda.elflorido.com.mx/productos/6936"
    }
   },
   "abarrotes-atun-en-lata": {
@@ -450,6 +492,12 @@
     "f": "2026-12-21",
     "pres": "Dolores en agua 130 g (oferta, antes $26.90)",
     "url": "https://www.calimax.com.mx/productos?search=atun%20en%20agua"
+   },
+   "florido": {
+    "p": 25.9,
+    "f": "2026-12-23",
+    "pres": "Dolores en agua 133 g",
+    "url": "https://tienda.elflorido.com.mx/productos/22835"
    }
   },
   "abarrotes-pasta-espagueti": {
@@ -476,6 +524,12 @@
     "f": "2026-12-22",
     "pres": "Barilla No. 5 450 g (3 x 2)",
     "url": "https://www.soriana.com/pasta-barilla-spaghetti-no.5-450-g/11709823.html"
+   },
+   "florido": {
+    "p": 24.9,
+    "f": "2026-12-23",
+    "pres": "Barilla spaghetti 500 g",
+    "url": "https://tienda.elflorido.com.mx/productos/1104"
    }
   },
   "desayuno-cafe-molido": {
@@ -522,6 +576,12 @@
     "f": "2026-12-21",
     "pres": "Quaker 3 Minutos 400 g",
     "url": "https://www.calimax.com.mx/productos?search=avena"
+   },
+   "florido": {
+    "p": 46.9,
+    "f": "2026-12-23",
+    "pres": "Quaker 3 Minutos 400 g",
+    "url": "https://tienda.elflorido.com.mx/productos/8754"
    }
   },
   "bebidas-agua-embotellada": {
@@ -548,6 +608,12 @@
     "f": "2026-12-22",
     "pres": "Nestlé Pureza Vital 24 x 355 ml",
     "url": "https://www.soriana.com/agua-purificada-nestle-pureza-vital-24-355-ml/2042261.html"
+   },
+   "florido": {
+    "p": 79.9,
+    "f": "2026-12-23",
+    "pres": "Essential 24 x 500 ml",
+    "url": "https://tienda.elflorido.com.mx/productos/20520"
    }
   },
   "limpieza-detergente-para-ropa": {
@@ -574,6 +640,12 @@
     "f": "2026-12-22",
     "pres": "Carisma líquido 3.785 L (oferta, antes $179; 3 x 2)",
     "url": "https://www.soriana.com/detergente-liquido-carisma-3.785-lt/11378026.html"
+   },
+   "florido": {
+    "p": 136.9,
+    "f": "2026-12-23",
+    "pres": "Foca líquido 3.785 L",
+    "url": "https://tienda.elflorido.com.mx/productos/537"
    }
   },
   "limpieza-papel-higienico": {
@@ -600,6 +672,12 @@
     "f": "2026-12-22",
     "pres": "Pétalo Rendimax 12 rollos 320 hojas (oferta, antes $104.90)",
     "url": "https://www.soriana.com/papel-higienico-petalo-rendimax-12-rollos-de-320-hojas/1301849.html"
+   },
+   "florido": {
+    "p": 109.9,
+    "f": "2026-12-23",
+    "pres": "Pétalo Rendimax 12 rollos 320 hojas",
+    "url": "https://tienda.elflorido.com.mx/productos/23625"
    }
   },
   "limpieza-jabon-para-trastes": {
@@ -626,6 +704,12 @@
     "f": "2026-12-22",
     "pres": "Axion Limón 750 ml (3 x 2)",
     "url": "https://www.soriana.com/lavatrastes-axion-limon-liquido-750-ml/1307009.html"
+   },
+   "florido": {
+    "p": 62.9,
+    "f": "2026-12-23",
+    "pres": "Axion Limón 750 ml",
+    "url": "https://tienda.elflorido.com.mx/productos/382"
    }
   },
   "limpieza-bolsas-para-basura": {
@@ -652,6 +736,12 @@
     "f": "2026-12-22",
     "pres": "Quality Day grandes, 12 bolsas",
     "url": "https://www.soriana.com/bolsas-para-basura-grandes-quality-day-color-gris-12-piezas/11419298.html"
+   },
+   "florido": {
+    "p": 27.9,
+    "f": "2026-12-23",
+    "pres": "Costalitos colores grandes 62 x 80 cm, 10 bolsas",
+    "url": "https://tienda.elflorido.com.mx/productos/26106"
    }
   },
   "limpieza-cloro": {
@@ -678,6 +768,12 @@
     "f": "2026-12-22",
     "pres": "Cloralex 2 L (oferta, antes $30.90)",
     "url": "https://www.soriana.com/blanqueador-cloralex-el-rendidor-2-lt/245496.html"
+   },
+   "florido": {
+    "p": 34.9,
+    "f": "2026-12-23",
+    "pres": "Cloralex 2 L",
+    "url": "https://tienda.elflorido.com.mx/productos/1020"
    }
   },
   "higiene-champu": {
@@ -704,6 +800,12 @@
     "f": "2026-12-22",
     "pres": "Pantene Pro-V 700 ml (2 x $184.90)",
     "url": "https://www.soriana.com/pantene-pro-v-restauracion-shampoo-700-ml/11313108.html"
+   },
+   "florido": {
+    "p": 149.9,
+    "f": "2026-12-23",
+    "pres": "Pantene Restauración 700 ml",
+    "url": "https://tienda.elflorido.com.mx/productos/6255"
    }
   },
   "higiene-pasta-de-dientes": {
@@ -730,6 +832,12 @@
     "f": "2026-12-22",
     "pres": "Colgate Total 160 ml (oferta, antes $102)",
     "url": "https://www.soriana.com/pasta-dental-colgate-total-prevencion-activa-original-mint-160-ml/11452262.html"
+   },
+   "florido": {
+    "p": 32.9,
+    "f": "2026-12-23",
+    "pres": "Colgate Triple Acción 140 ml",
+    "url": "https://tienda.elflorido.com.mx/productos/20315"
    }
   },
   "mascotas-croquetas-para-perro": {
@@ -750,6 +858,12 @@
     "f": "2026-12-21",
     "pres": "Pedigree adulto 12 kg",
     "url": "https://www.calimax.com.mx/productos?search=croquetas%20perro%20adulto"
+   },
+   "florido": {
+    "p": 519.9,
+    "f": "2026-12-23",
+    "pres": "Pedigree adulto 13 kg + 2 kg gratis",
+    "url": "https://tienda.elflorido.com.mx/productos/22943"
    }
   },
   "hogar-pilas-aa": {
@@ -770,6 +884,12 @@
     "f": "2026-12-21",
     "pres": "Energizer Max 6 pzas (4+2, oferta, antes $171)",
     "url": "https://www.calimax.com.mx/productos?search=pilas%20aa"
+   },
+   "florido": {
+    "p": 104.9,
+    "f": "2026-12-23",
+    "pres": "Energizer AA 4 pzas",
+    "url": "https://tienda.elflorido.com.mx/productos/7063"
    }
   },
   "hogar-focos-led": {
@@ -816,6 +936,12 @@
     "f": "2026-12-22",
     "pres": "San Juan blanco 12 pzas",
     "url": "https://www.soriana.com/huevo-blanco-san-juan-12-piezas/1053256.html"
+   },
+   "florido": {
+    "p": 36.9,
+    "f": "2026-12-23",
+    "pres": "Rancho Grande 12 pzas",
+    "url": "https://tienda.elflorido.com.mx/productos/25979"
    }
   },
   "lacteos-mantequilla": {
@@ -836,6 +962,12 @@
     "f": "2026-12-22",
     "pres": "Gloria con sal barra 225 g",
     "url": "https://www.soriana.com/mantequilla-con-sal-gloria-barra-de-225-gr/363917.html"
+   },
+   "florido": {
+    "p": 27.9,
+    "f": "2026-12-23",
+    "pres": "Lala barra 90 g",
+    "url": "https://tienda.elflorido.com.mx/productos/7942"
    }
   },
   "lacteos-yogur-griego": {
@@ -856,6 +988,12 @@
     "f": "2026-12-22",
     "pres": "Oikos natural 900 g",
     "url": "https://www.soriana.com/yoghurt-griego-oikos-natural-900-g/11312403.html"
+   },
+   "florido": {
+    "p": 89.9,
+    "f": "2026-12-23",
+    "pres": "Yoplait griego natural 1 kg",
+    "url": "https://tienda.elflorido.com.mx/productos/23012"
    }
   },
   "carnes-carne-molida-de-res": {
@@ -876,6 +1014,12 @@
     "f": "2026-12-22",
     "pres": "Especial 80/20 Selecta por kg (oferta, antes $134.90)",
     "url": "https://www.soriana.com/molida-de-res-especial-80-20-rancho-don-francisco-selecta-kg/303899.html"
+   },
+   "florido": {
+    "p": 139.9,
+    "f": "2026-12-23",
+    "pres": "Molida de res por kg",
+    "url": "https://tienda.elflorido.com.mx/productos/249"
    }
   },
   "carnes-bistec-de-res": {
@@ -916,6 +1060,12 @@
     "f": "2026-12-22",
     "pres": "Fud 250 g (oferta, antes $85.90)",
     "url": "https://www.soriana.com/tocino-fud-250-gr/11374680.html"
+   },
+   "florido": {
+    "p": 54.9,
+    "f": "2026-12-23",
+    "pres": "Burr ahumado 170 g",
+    "url": "https://tienda.elflorido.com.mx/productos/20705"
    }
   },
   "carnes-jamon": {
@@ -936,6 +1086,12 @@
     "f": "2026-12-22",
     "pres": "Fud Virginia de pavo 290 g (oferta, antes $64.50)",
     "url": "https://www.soriana.com/fud-jamon-virginia-de-pavo-290-gr/1065498.html"
+   },
+   "florido": {
+    "p": 56.9,
+    "f": "2026-12-23",
+    "pres": "Fud Virginia de pavo 290 g",
+    "url": "https://tienda.elflorido.com.mx/productos/186"
    }
   },
   "carnes-salmon": {
@@ -956,6 +1112,12 @@
     "f": "2026-12-22",
     "pres": "Filete con piel Valley Foods Fresh por kg",
     "url": "https://www.soriana.com/filete-de-salmon-con-piel-valley-foods-fresh-kg/9094268.html"
+   },
+   "florido": {
+    "p": 249.9,
+    "f": "2026-12-23",
+    "pres": "Importado por kg",
+    "url": "https://tienda.elflorido.com.mx/productos/1837"
    }
   },
   "frutas-cebolla-blanca": {
@@ -976,6 +1138,12 @@
     "f": "2026-12-22",
     "pres": "Por kg",
     "url": "https://www.soriana.com/cebolla-blanca-kg/157.html"
+   },
+   "florido": {
+    "p": 33.9,
+    "f": "2026-12-23",
+    "pres": "Por kg",
+    "url": "https://tienda.elflorido.com.mx/productos/8"
    }
   },
   "frutas-papa": {
@@ -996,6 +1164,12 @@
     "f": "2026-12-22",
     "pres": "Blanca por kg (oferta, antes $53.90; morena $21.90/kg)",
     "url": "https://www.soriana.com/papa-blanca-kg/407.html"
+   },
+   "florido": {
+    "p": 24.9,
+    "f": "2026-12-23",
+    "pres": "Russet por kg",
+    "url": "https://tienda.elflorido.com.mx/productos/37"
    }
   },
   "bebidas-refresco-de-cola": {
@@ -1016,6 +1190,12 @@
     "f": "2026-12-22",
     "pres": "Coca-Cola 2 L (pack 2 x $89.50)",
     "url": "https://www.soriana.com/refresco-coca-cola-2-lt-pack-con-2-piezas/1118009.html"
+   },
+   "florido": {
+    "p": 43.9,
+    "f": "2026-12-23",
+    "pres": "Coca-Cola 2 L",
+    "url": "https://tienda.elflorido.com.mx/productos/179"
    }
   },
   "limpieza-toallas-de-papel": {
@@ -1056,6 +1236,12 @@
     "f": "2026-12-22",
     "pres": "Zwan 360 g (oferta, antes $67.90)",
     "url": "https://www.soriana.com/queso-fresco-zwan-360-g/11748180.html"
+   },
+   "florido": {
+    "p": 58.9,
+    "f": "2026-12-23",
+    "pres": "Buenrostro 400 g",
+    "url": "https://tienda.elflorido.com.mx/productos/20617"
    }
   },
   "carnes-pechuga-de-pollo": {
@@ -1076,6 +1262,12 @@
     "f": "2026-12-22",
     "pres": "Sin hueso fresca por kg (congelada $94/kg en oferta)",
     "url": "https://www.soriana.com/pechuga-de-pollo-sin-hueso-fresca-kg/2161275.html"
+   },
+   "florido": {
+    "p": 69.9,
+    "f": "2026-12-23",
+    "pres": "Sin hueso por kg",
+    "url": "https://tienda.elflorido.com.mx/productos/3"
    }
   },
   "frutas-jitomate": {
@@ -1096,6 +1288,12 @@
     "f": "2026-12-22",
     "pres": "Huaje saladette por kg (oferta, antes $79.90)",
     "url": "https://www.soriana.com/jitomate-huaje-saladette-kg/480.html"
+   },
+   "florido": {
+    "p": 77.9,
+    "f": "2026-12-23",
+    "pres": "Saladet por kg",
+    "url": "https://tienda.elflorido.com.mx/productos/6"
    }
   },
   "frutas-limon": {
@@ -1116,6 +1314,12 @@
     "f": "2026-12-22",
     "pres": "Con semilla por kg",
     "url": "https://www.soriana.com/limon-con-semilla-kg/348.html"
+   },
+   "florido": {
+    "p": 27.9,
+    "f": "2026-12-23",
+    "pres": "Mexicano por kg",
+    "url": "https://tienda.elflorido.com.mx/productos/13"
    }
   },
   "frutas-platano": {
@@ -1136,6 +1340,12 @@
     "f": "2026-12-22",
     "pres": "Por kg",
     "url": "https://www.soriana.com/platano-kg/456.html"
+   },
+   "florido": {
+    "p": 29.9,
+    "f": "2026-12-23",
+    "pres": "Portalimón por kg",
+    "url": "https://tienda.elflorido.com.mx/productos/7"
    }
   },
   "frutas-manzana": {
@@ -1156,6 +1366,12 @@
     "f": "2026-12-22",
     "pres": "Royal Gala por kg (oferta, antes $55.90)",
     "url": "https://www.soriana.com/manzana-royal-gala-kg/404.html"
+   },
+   "florido": {
+    "p": 49.9,
+    "f": "2026-12-23",
+    "pres": "Gala por kg",
+    "url": "https://tienda.elflorido.com.mx/productos/74"
    }
   },
   "frutas-fresa": {
@@ -1176,6 +1392,12 @@
     "f": "2026-12-22",
     "pres": "Charola 454 g (oferta, antes $88.90)",
     "url": "https://www.soriana.com/fresas-charola-con-454-gr/371.html"
+   },
+   "florido": {
+    "p": 75.9,
+    "f": "2026-12-23",
+    "pres": "Domo 1 lb (454 g)",
+    "url": "https://tienda.elflorido.com.mx/productos/309"
    }
   },
   "pan-tortillas-de-maiz": {
@@ -1196,6 +1418,12 @@
     "f": "2026-12-22",
     "pres": "Blanca 1 kg",
     "url": "https://www.soriana.com/tortilla-de-maiz-blanca-1-kg/11557167.html"
+   },
+   "florido": {
+    "p": 14.9,
+    "f": "2026-12-23",
+    "pres": "Nixtamalizada 1 kg",
+    "url": "https://tienda.elflorido.com.mx/productos/34"
    }
   },
   "pan-pan-de-caja-blanco": {
@@ -1216,6 +1444,12 @@
     "f": "2026-12-22",
     "pres": "Bimbo blanco grande 620 g",
     "url": "https://www.soriana.com/pan-en-barra-blanco-bimbo-grande-620-g/11772567.html"
+   },
+   "florido": {
+    "p": 52.9,
+    "f": "2026-12-23",
+    "pres": "Bimbo blanco 620 g",
+    "url": "https://tienda.elflorido.com.mx/productos/21556"
    }
   },
   "desayuno-cereal": {
@@ -1230,6 +1464,12 @@
     "f": "2026-12-21",
     "pres": "Kellogg's Corn Flakes 540 g",
     "url": "https://www.calimax.com.mx/productos?search=corn%20flakes"
+   },
+   "florido": {
+    "p": 72.9,
+    "f": "2026-12-23",
+    "pres": "Kellogg's Corn Flakes 540 g",
+    "url": "https://tienda.elflorido.com.mx/productos/23298"
    }
   },
   "bebidas-cerveza": {
@@ -1250,6 +1490,12 @@
     "f": "2026-12-22",
     "pres": "Modelo Especial 12 latas 355 ml (oferta, antes $282)",
     "url": "https://www.soriana.com/cerveza-clara-modelo-especial-12-pack-latas-355-ml/1336732.html"
+   },
+   "florido": {
+    "p": 189.9,
+    "f": "2026-12-23",
+    "pres": "Tecate Light 12 latas 355 ml",
+    "url": "https://tienda.elflorido.com.mx/productos/26"
    }
   },
   "lacteos-huevo-30-piezas": {
@@ -1264,6 +1510,12 @@
     "f": "2026-12-22",
     "pres": "Precíssimo blanco 30 pzas (oferta, antes $72.90)",
     "url": "https://www.soriana.com/huevo-blanco-precissimo-30-piezas/11834017.html"
+   },
+   "florido": {
+    "p": 82.9,
+    "f": "2026-12-23",
+    "pres": "Blanco B.C. emplayado 30 pzas",
+    "url": "https://tienda.elflorido.com.mx/productos/4"
    }
   },
   "carnes-arrachera": {
@@ -1278,6 +1530,12 @@
     "f": "2026-12-22",
     "pres": "SuKarne marinada 600 g ($239 paq)",
     "url": "https://www.soriana.com/arrachera-de-res-marinada-sukarne-600-gr/443169.html"
+   },
+   "florido": {
+    "p": 259.9,
+    "f": "2026-12-23",
+    "pres": "Arrachera de res por kg (sin marinar)",
+    "url": "https://tienda.elflorido.com.mx/productos/173"
    }
   },
   "frutas-aguacate": {
@@ -1292,6 +1550,12 @@
     "f": "2026-12-22",
     "pres": "Hass Jumbo por kg",
     "url": "https://www.soriana.com/aguacate-hass-jumbo-kg/1394186.html"
+   },
+   "florido": {
+    "p": 49.9,
+    "f": "2026-12-23",
+    "pres": "Hass por kg",
+    "url": "https://tienda.elflorido.com.mx/productos/5"
    }
   },
   "pan-tortillas-de-harina": {
@@ -1300,6 +1564,12 @@
     "f": "2026-12-21",
     "pres": "Del Hogar 20 pzas 760 g (2 x $64)",
     "url": "https://www.calimax.com.mx/productos?search=tortillas%20de%20harina"
+   },
+   "florido": {
+    "p": 39.9,
+    "f": "2026-12-23",
+    "pres": "Del Hogar 20 pzas 762 g",
+    "url": "https://tienda.elflorido.com.mx/productos/480"
    }
   }
  },
@@ -1513,6 +1783,48 @@
    "precio": "$49.80 MXN (antes $88.90)",
    "vigencia": "publicada en línea el 22 dic 2026 (sin fecha de término)",
    "url": "https://www.soriana.com/fresas-charola-con-454-gr/371.html"
+  },
+  {
+   "tienda": "florido",
+   "texto": "Aceite de canola Canoil 946 ml",
+   "precio": "$37.90 MXN",
+   "vigencia": "18 al 24 dic 2026 o hasta agotar existencias",
+   "url": "https://elflorido.com.mx/wp-content/uploads/2026/03/VOLANTE-TIJUANA-WEB-37.pdf"
+  },
+  {
+   "tienda": "florido",
+   "texto": "Mayonesa clásica Hellmann's 960 g",
+   "precio": "$79.90 MXN",
+   "vigencia": "18 al 24 dic 2026 o hasta agotar existencias",
+   "url": "https://elflorido.com.mx/wp-content/uploads/2026/03/VOLANTE-TIJUANA-WEB-37.pdf"
+  },
+  {
+   "tienda": "florido",
+   "texto": "Maíz blanco La Costeña 3 kg",
+   "precio": "$62.90 MXN",
+   "vigencia": "18 al 24 dic 2026 o hasta agotar existencias",
+   "url": "https://elflorido.com.mx/wp-content/uploads/2026/03/VOLANTE-TIJUANA-WEB-37.pdf"
+  },
+  {
+   "tienda": "florido",
+   "texto": "Queso Monterey rallado",
+   "precio": "$129.90 MXN por kg",
+   "vigencia": "18 al 24 dic 2026 o hasta agotar existencias",
+   "url": "https://elflorido.com.mx/wp-content/uploads/2026/03/VOLANTE-TIJUANA-WEB-37.pdf"
+  },
+  {
+   "tienda": "florido",
+   "texto": "Pierna de cerdo con hueso sin cuero",
+   "precio": "$59.90 MXN por kg",
+   "vigencia": "18 al 24 dic 2026 o hasta agotar existencias",
+   "url": "https://elflorido.com.mx/wp-content/uploads/2026/03/VOLANTE-TIJUANA-WEB-37.pdf"
+  },
+  {
+   "tienda": "florido",
+   "texto": "Manzana verde",
+   "precio": "$39.90 MXN por kg",
+   "vigencia": "18 al 24 dic 2026 o hasta agotar existencias",
+   "url": "https://elflorido.com.mx/wp-content/uploads/2026/03/VOLANTE-TIJUANA-WEB-37.pdf"
   }
  ]
 }
