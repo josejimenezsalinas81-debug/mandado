@@ -1,7 +1,7 @@
 {
- "fecha": "2026-12-23",
- "tc": 19.964,
- "tcFecha": "2026-12-22",
+ "fecha": "2026-12-24",
+ "tc": 19.9072,
+ "tcFecha": "2026-12-23",
  "canasta": [
   {
    "id": "lacteos-leche-entera",
@@ -285,7 +285,7 @@
   "lacteos-leche-deslactosada": {
    "costco-mx": {
     "p": 43.17,
-    "f": "2026-12-17",
+    "f": "2026-12-24",
     "pres": "Santa Clara UHT 6 x 1 L ($259 paq)",
     "url": "https://www.costco.com.mx/Grocery/Grocery/Leches-y-Bebidas/Santa-Clara-Leche-Deslactosada-6-pzas-de-1-l/p/668242"
    },
@@ -317,7 +317,7 @@
   "abarrotes-arroz": {
    "costco-mx": {
     "p": 44.22,
-    "f": "2026-12-17",
+    "f": "2026-12-24",
     "pres": "San Lázaro 5 x 900 g ($199 paq)",
     "url": "https://www.costco.com.mx/Grocery/Grocery/Semillas-Harinas-y-Pastas/San-Lazaro-Arroz-Super-Extra-5-pzas-de-900-g/p/523485"
    },
@@ -349,7 +349,7 @@
   "abarrotes-frijol-pinto": {
    "costco-mx": {
     "p": 64.22,
-    "f": "2026-12-17",
+    "f": "2026-12-24",
     "pres": "San Lázaro 5 x 900 g ($289 paq)",
     "url": "https://www.costco.com.mx/Grocery/Grocery/Semillas-Harinas-y-Pastas/San-Lazaro-Frijol-Pinto-Nacional-5-pzas-de-900-g/p/524192"
    },
@@ -381,7 +381,7 @@
   "abarrotes-aceite-vegetal": {
    "costco-mx": {
     "p": 299,
-    "f": "2026-12-17",
+    "f": "2026-12-24",
     "pres": "Capullo canola 3.7 L",
     "url": "https://www.costco.com.mx/Grocery/Grocery/Aceites-y-Vinagres/Capullo-Aceite-de-Canola-37-l/p/500276"
    },
@@ -413,7 +413,7 @@
   "abarrotes-aceite-de-oliva": {
    "costco-mx": {
     "p": 479,
-    "f": "2026-12-17",
+    "f": "2026-12-24",
     "pres": "Kirkland extra virgen 2 L",
     "url": "https://www.costco.com.mx/Grocery/Grocery/Aceites-y-Vinagres/Kirkland-Signature-Aceite-de-Oliva-Extravirgen-Italiano-2-L/p/71003"
    },
@@ -477,7 +477,7 @@
   "abarrotes-atun-en-lata": {
    "costco-mx": {
     "p": 31.9,
-    "f": "2026-12-17",
+    "f": "2026-12-24",
     "pres": "Dolores en agua 10 x 140 g ($319 paq)",
     "url": "https://www.costco.com.mx/Grocery/Grocery/Latas-y-Conservas/Dolores-Atun-en-Agua-10-pzas-de-140-g/p/626836"
    },
@@ -534,9 +534,9 @@
   },
   "desayuno-cafe-molido": {
    "costco-mx": {
-    "p": 319,
-    "f": "2026-12-17",
-    "pres": "Kirkland Chiapas 1 kg (oferta)",
+    "p": 419,
+    "f": "2026-12-24",
+    "pres": "Kirkland Chiapas 1 kg",
     "url": "https://www.costco.com.mx/Grocery/Grocery/Kirkland-Signature/Kirkland-Signature-Cafe-Molido-de-Chiapas-1-kg/p/601380"
    },
    "walmart-us": {
@@ -678,6 +678,12 @@
     "f": "2026-12-23",
     "pres": "Pétalo Rendimax 12 rollos 320 hojas",
     "url": "https://tienda.elflorido.com.mx/productos/23625"
+   },
+   "costco-us": {
+    "p": 23.99,
+    "f": "2026-12-24",
+    "pres": "Charmin Ultra Soft 30 rollos (cupón, $6 de descuento)",
+    "url": "https://www.costco.com/o/-/warehouse-savings"
    }
   },
   "limpieza-jabon-para-trastes": {
@@ -869,7 +875,7 @@
   "hogar-pilas-aa": {
    "costco-mx": {
     "p": 499,
-    "f": "2026-12-17",
+    "f": "2026-12-24",
     "pres": "Kirkland alcalinas 48 pzas",
     "url": "https://www.costco.com.mx/Ferreteria-Llantas-y-Automotriz/Herramientas-de-Trabajo/Baterias-y-Cargadores/Kirkland-Signature-Pilas-Alcalinas-AA-de-48-piezas/p/2322010"
    },
@@ -1470,6 +1476,12 @@
     "f": "2026-12-23",
     "pres": "Kellogg's Corn Flakes 540 g",
     "url": "https://tienda.elflorido.com.mx/productos/23298"
+   },
+   "costco-mx": {
+    "p": 149,
+    "f": "2026-12-24",
+    "pres": "Kellogg's Corn Flakes 860 g",
+    "url": "https://www.costco.com.mx/Grocery/Grocery/Galletas-y-Cereales/Kelloggs-Corn-Flakes-Cereal-860-g/p/655604"
    }
   },
   "bebidas-cerveza": {
@@ -1574,90 +1586,6 @@
   }
  },
  "ofertas": [
-  {
-   "tienda": "costco-mx",
-   "texto": "Detergente líquido Kirkland Signature 9.5 L",
-   "precio": "$349 MXN (antes $419)",
-   "vigencia": "hasta 20 dic 2026",
-   "url": "https://www.costco.com.mx/Grocery/Grocery/Kirkland-Signature/Kirkland-Signature-Detergente-Liquido-95-l/p/693858"
-  },
-  {
-   "tienda": "costco-mx",
-   "texto": "Papel higiénico Kirkland Signature 30 rollos",
-   "precio": "$439 MXN (antes $529)",
-   "vigencia": "hasta 20 dic 2026",
-   "url": "https://www.costco.com.mx/Grocery/Grocery/Higienicos-y-Desechables/Kirkland-Signature-Papel-Higienico-30-pzas/p/6262016"
-  },
-  {
-   "tienda": "costco-mx",
-   "texto": "Lavatrastes Axion Tricloro 2.8 L",
-   "precio": "$179 MXN (antes $249)",
-   "vigencia": "hasta 20 dic 2026",
-   "url": "https://www.costco.com.mx/Grocery/Grocery/Limpieza/Axion-Tricloro-Lavatrastes-Liquido-28-l/p/561998"
-  },
-  {
-   "tienda": "costco-mx",
-   "texto": "Café molido Kirkland Signature Chiapas 1 kg",
-   "precio": "$319 MXN (antes $419)",
-   "vigencia": "hasta 20 dic 2026",
-   "url": "https://www.costco.com.mx/Grocery/Grocery/Kirkland-Signature/Kirkland-Signature-Cafe-Molido-de-Chiapas-1-kg/p/601380"
-  },
-  {
-   "tienda": "costco-mx",
-   "texto": "Bolsas para basura Kirkland Signature 200 pzas de 49.2 L",
-   "precio": "$419 MXN (antes $549)",
-   "vigencia": "hasta 20 dic 2026",
-   "url": "https://www.costco.com.mx/Grocery/Grocery/Higienicos-y-Desechables/Kirkland-Signature-Bolsas-para-Bote-de-Basura-200-pzas-de-492-l/p/1089787"
-  },
-  {
-   "tienda": "costco-mx",
-   "texto": "Premios para perro BarKys palitos de carne 1 kg",
-   "precio": "$201.75 MXN (antes $269)",
-   "vigencia": "hasta 20 dic 2026",
-   "url": "https://www.costco.com.mx/Grocery/Grocery/Mascotas/BarKys-Palitos-de-Carne-1kg/p/500547"
-  },
-  {
-   "tienda": "costco-us",
-   "texto": "Salsa marinara Rao's Homemade 2 x 31.7 oz",
-   "precio": "$9.69 USD (con $3.30 de descuento)",
-   "vigencia": "16 nov al 20 dic 2026",
-   "url": "https://www.costco.com/warehouse-coupon-offers.html"
-  },
-  {
-   "tienda": "costco-us",
-   "texto": "Cápsulas K-Cup Donut Shop o McCafé 80 pzas",
-   "precio": "$31.99 USD (con $8 de descuento)",
-   "vigencia": "16 nov al 20 dic 2026",
-   "url": "https://www.costco.com/warehouse-coupon-offers.html"
-  },
-  {
-   "tienda": "costco-us",
-   "texto": "Premios para perro Top Chews cerdo y pollo 36 oz",
-   "precio": "$12.49 USD (con $5 de descuento)",
-   "vigencia": "16 nov al 20 dic 2026",
-   "url": "https://www.costco.com/warehouse-coupon-offers.html"
-  },
-  {
-   "tienda": "costco-us",
-   "texto": "Detergente líquido Kirkland Signature UltraClean 194 fl oz",
-   "precio": "$3.60 USD de descuento",
-   "vigencia": "16 nov al 20 dic 2026",
-   "url": "https://www.costco.com/warehouse-coupon-offers.html"
-  },
-  {
-   "tienda": "costco-us",
-   "texto": "Toallas de papel Bounty Advanced 12 rollos",
-   "precio": "$5.60 USD de descuento",
-   "vigencia": "16 nov al 20 dic 2026",
-   "url": "https://www.costco.com/warehouse-coupon-offers.html"
-  },
-  {
-   "tienda": "costco-us",
-   "texto": "Detergente Tide + OXI 138 fl oz",
-   "precio": "$4 USD de descuento",
-   "vigencia": "16 nov al 20 dic 2026",
-   "url": "https://www.costco.com/warehouse-coupon-offers.html"
-  },
   {
    "tienda": "walmart-us",
    "texto": "Coca-Cola 2 L (rollback)",
@@ -1825,6 +1753,48 @@
    "precio": "$39.90 MXN por kg",
    "vigencia": "18 al 24 dic 2026 o hasta agotar existencias",
    "url": "https://elflorido.com.mx/wp-content/uploads/2026/03/VOLANTE-TIJUANA-WEB-37.pdf"
+  },
+  {
+   "tienda": "costco-us",
+   "texto": "Papel higiénico Charmin Ultra Soft 30 rollos",
+   "precio": "$23.99 USD (con $6 de descuento)",
+   "vigencia": "21 dic 2026 al 18 ene 2027",
+   "url": "https://www.costco.com/o/-/warehouse-savings"
+  },
+  {
+   "tienda": "costco-us",
+   "texto": "Toallitas desinfectantes Clorox 5 x 85 pzas",
+   "precio": "$14.99 USD (con $4 de descuento)",
+   "vigencia": "21 dic 2026 al 18 ene 2027",
+   "url": "https://www.costco.com/o/-/warehouse-savings"
+  },
+  {
+   "tienda": "costco-us",
+   "texto": "Premios para perro Jerky Treats res 60 oz",
+   "precio": "$7.49 USD (con $5 de descuento)",
+   "vigencia": "21 dic 2026 al 18 ene 2027",
+   "url": "https://www.costco.com/o/-/warehouse-savings"
+  },
+  {
+   "tienda": "costco-us",
+   "texto": "Yogur griego Chobani 20g Protein 16 x 6.7 oz (solo en tienda)",
+   "precio": "$12.99 USD (con $6 de descuento)",
+   "vigencia": "21 dic 2026 al 18 ene 2027",
+   "url": "https://www.costco.com/o/-/warehouse-savings"
+  },
+  {
+   "tienda": "costco-us",
+   "texto": "Detergente líquido Tide Ultra Concentrated Original 170 fl oz",
+   "precio": "$5 USD de descuento",
+   "vigencia": "21 dic 2026 al 18 ene 2027",
+   "url": "https://www.costco.com/o/-/warehouse-savings"
+  },
+  {
+   "tienda": "costco-us",
+   "texto": "Crema de cacahuate Skippy o Jif 2 x 48 oz",
+   "precio": "$3.30 USD de descuento",
+   "vigencia": "21 dic 2026 al 18 ene 2027",
+   "url": "https://www.costco.com/o/-/warehouse-savings"
   }
  ]
 }
