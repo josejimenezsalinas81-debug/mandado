@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-25",
+ "fecha": "2026-12-26",
  "tc": 19.851,
  "tcFecha": "2026-12-24",
  "canasta": [
@@ -280,6 +280,12 @@
     "f": "2026-12-23",
     "pres": "Alpura Clásica 1 L",
     "url": "https://tienda.elflorido.com.mx/productos/8316"
+   },
+   "target": {
+    "p": 0.92,
+    "f": "2026-12-26",
+    "pres": "galón 3.78 L ($3.49)",
+    "url": "https://www.target.com/p/vitamin-d-whole-milk-1gal-good-38-gather-8482/-/A-13276134"
    }
   },
   "lacteos-leche-deslactosada": {
@@ -312,6 +318,12 @@
     "f": "2026-12-23",
     "pres": "Alpura deslactosada 1 L",
     "url": "https://tienda.elflorido.com.mx/productos/8328"
+   },
+   "target": {
+    "p": 2.37,
+    "f": "2026-12-26",
+    "pres": "Lactaid 1.89 L ($4.49)",
+    "url": "https://www.target.com/p/lactaid-lactose-free-whole-milk-0-5gal/-/A-13292765"
    }
   },
   "abarrotes-arroz": {
@@ -440,6 +452,12 @@
     "f": "2026-12-23",
     "pres": "Olibaja extra virgen 500 ml",
     "url": "https://tienda.elflorido.com.mx/productos/14358"
+   },
+   "target": {
+    "p": 6.39,
+    "f": "2026-12-26",
+    "pres": "16.9 fl oz",
+    "url": "https://www.target.com/p/extra-virgin-olive-oil-good-gather/-/A-89409909"
    }
   },
   "abarrotes-azucar": {
@@ -646,6 +664,12 @@
     "f": "2026-12-23",
     "pres": "Foca líquido 3.785 L",
     "url": "https://tienda.elflorido.com.mx/productos/537"
+   },
+   "target": {
+    "p": 12.99,
+    "f": "2026-12-26",
+    "pres": "Tide 80 fl oz",
+    "url": "https://www.target.com/p/tide-liquid-non-he-laundry-detergent-original-84-fl-oz/-/A-13918059"
    }
   },
   "limpieza-papel-higienico": {
@@ -684,6 +708,12 @@
     "f": "2026-12-24",
     "pres": "Charmin Ultra Soft 30 rollos (cupón, $6 de descuento)",
     "url": "https://www.costco.com/o/-/warehouse-savings"
+   },
+   "target": {
+    "p": 14.99,
+    "f": "2026-12-26",
+    "pres": "Charmin 12 mega rollos",
+    "url": "https://www.target.com/p/charmin-ultra-soft-toilet-paper-12-mega-rolls/-/A-75665977"
    }
   },
   "limpieza-jabon-para-trastes": {
@@ -844,6 +874,12 @@
     "f": "2026-12-23",
     "pres": "Colgate Triple Acción 140 ml",
     "url": "https://tienda.elflorido.com.mx/productos/20315"
+   },
+   "target": {
+    "p": 4.99,
+    "f": "2026-12-26",
+    "pres": "Colgate Total 5.1 oz",
+    "url": "https://www.target.com/p/colgate-total-advanced-deep-clean-toothpaste-4-8oz/-/A-76198337"
    }
   },
   "mascotas-croquetas-para-perro": {
@@ -870,6 +906,12 @@
     "f": "2026-12-23",
     "pres": "Pedigree adulto 13 kg + 2 kg gratis",
     "url": "https://tienda.elflorido.com.mx/productos/22943"
+   },
+   "target": {
+    "p": 15.99,
+    "f": "2026-12-26",
+    "pres": "Dog Chow 18.5 lb",
+    "url": "https://www.target.com/p/purina-dog-chow-with-real-chicken-adult-complete-38-balanced-dry-dog-food-18-5lbs/-/A-11223967"
    }
   },
   "hogar-pilas-aa": {
@@ -948,6 +990,12 @@
     "f": "2026-12-23",
     "pres": "Rancho Grande 12 pzas",
     "url": "https://tienda.elflorido.com.mx/productos/25979"
+   },
+   "target": {
+    "p": 2.99,
+    "f": "2026-12-26",
+    "pres": "12 pzas",
+    "url": "https://www.target.com/p/cage-free-fresh-grade-a-large-brown-eggs-12ct-good-38-gather-8482/-/A-14662561"
    }
   },
   "lacteos-mantequilla": {
@@ -1098,6 +1146,12 @@
     "f": "2026-12-23",
     "pres": "Fud Virginia de pavo 290 g",
     "url": "https://tienda.elflorido.com.mx/productos/186"
+   },
+   "target": {
+    "p": 3.99,
+    "f": "2026-12-26",
+    "pres": "paq 9 oz",
+    "url": "https://www.target.com/p/uncured-honey-ham-ultra-thin-deli-slices-9oz-good-38-gather-8482/-/A-54528288"
    }
   },
   "carnes-salmon": {
@@ -1124,6 +1178,12 @@
     "f": "2026-12-23",
     "pres": "Importado por kg",
     "url": "https://tienda.elflorido.com.mx/productos/1837"
+   },
+   "target": {
+    "p": 28.21,
+    "f": "2026-12-26",
+    "pres": "paq 30 oz ($23.99)",
+    "url": "https://www.target.com/p/skin-on-atlantic-salmon-family-pack-30oz-6pk-good-38-gather-8482/-/A-91121206"
    }
   },
   "frutas-cebolla-blanca": {
@@ -1176,6 +1236,12 @@
     "f": "2026-12-23",
     "pres": "Russet por kg",
     "url": "https://tienda.elflorido.com.mx/productos/37"
+   },
+   "target": {
+    "p": 1.94,
+    "f": "2026-12-26",
+    "pres": "bolsa 5 lb ($4.39)",
+    "url": "https://www.target.com/p/russet-potatoes-5lb-brand-may-vary/-/A-77775602"
    }
   },
   "bebidas-refresco-de-cola": {
@@ -1326,6 +1392,12 @@
     "f": "2026-12-23",
     "pres": "Mexicano por kg",
     "url": "https://tienda.elflorido.com.mx/productos/13"
+   },
+   "target": {
+    "p": 7.03,
+    "f": "2026-12-26",
+    "pres": "bolsa 1 lb ($3.19)",
+    "url": "https://www.target.com/p/limes-1lb-bag-good-38-gather-8482/-/A-84004243"
    }
   },
   "frutas-platano": {
@@ -1378,6 +1450,12 @@
     "f": "2026-12-23",
     "pres": "Gala por kg",
     "url": "https://tienda.elflorido.com.mx/productos/74"
+   },
+   "target": {
+    "p": 2.12,
+    "f": "2026-12-26",
+    "pres": "bolsa 3 lb ($2.89)",
+    "url": "https://www.target.com/p/gala-apples-3lb-bag-good-gather-8482/-/A-54579479"
    }
   },
   "frutas-fresa": {
@@ -1508,6 +1586,12 @@
     "f": "2026-12-23",
     "pres": "Tecate Light 12 latas 355 ml",
     "url": "https://tienda.elflorido.com.mx/productos/26"
+   },
+   "target": {
+    "p": 15.99,
+    "f": "2026-12-26",
+    "pres": "Modelo 12 latas 12 oz",
+    "url": "https://www.target.com/p/modelo-especial-lager-beer-12pk-12-fl-oz-cans/-/A-13417448"
    }
   },
   "lacteos-huevo-30-piezas": {
