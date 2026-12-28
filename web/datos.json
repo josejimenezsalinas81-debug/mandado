@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-26",
+ "fecha": "2026-12-27",
  "tc": 19.851,
  "tcFecha": "2026-12-24",
  "canasta": [
@@ -324,6 +324,12 @@
     "f": "2026-12-26",
     "pres": "Lactaid 1.89 L ($4.49)",
     "url": "https://www.target.com/p/lactaid-lactose-free-whole-milk-0-5gal/-/A-13292765"
+   },
+   "traderjoes": {
+    "p": 3.01,
+    "f": "2026-12-27",
+    "pres": "Orgánica deslactosada reducida en grasa 1.89 L ($5.69)",
+    "url": "https://www.traderjoes.com/home/products/pdp/organic-lactose-free-reduced-fat-milk-082978"
    }
   },
   "abarrotes-arroz": {
@@ -356,6 +362,12 @@
     "f": "2026-12-23",
     "pres": "Verde Valle súper extra 750 g ($39.90 bolsa)",
     "url": "https://tienda.elflorido.com.mx/productos/9470"
+   },
+   "traderjoes": {
+    "p": 2.93,
+    "f": "2026-12-27",
+    "pres": "Jazmín de Tailandia 3 lb ($3.99)",
+    "url": "https://www.traderjoes.com/home/products/pdp/jasmine-rice-from-thailand-052252"
    }
   },
   "abarrotes-frijol-pinto": {
@@ -458,6 +470,12 @@
     "f": "2026-12-26",
     "pres": "16.9 fl oz",
     "url": "https://www.target.com/p/extra-virgin-olive-oil-good-gather/-/A-89409909"
+   },
+   "traderjoes": {
+    "p": 8.99,
+    "f": "2026-12-27",
+    "pres": "California extra virgen 16.9 fl oz (500 ml)",
+    "url": "https://www.traderjoes.com/home/products/pdp/california-extra-virgin-olive-oil-066521"
    }
   },
   "abarrotes-azucar": {
@@ -490,6 +508,12 @@
     "f": "2026-12-23",
     "pres": "Zulka estándar 900 g ($28.90 bolsa)",
     "url": "https://tienda.elflorido.com.mx/productos/6936"
+   },
+   "traderjoes": {
+    "p": 4.95,
+    "f": "2026-12-27",
+    "pres": "Orgánica de caña 2 lb ($4.49)",
+    "url": "https://www.traderjoes.com/home/products/pdp/organic-cane-sugar-027042"
    }
   },
   "abarrotes-atun-en-lata": {
@@ -516,6 +540,12 @@
     "f": "2026-12-23",
     "pres": "Dolores en agua 133 g",
     "url": "https://tienda.elflorido.com.mx/productos/22835"
+   },
+   "traderjoes": {
+    "p": 1.99,
+    "f": "2026-12-27",
+    "pres": "Albacora en agua 4.5 oz (128 g)",
+    "url": "https://www.traderjoes.com/home/products/pdp/solid-white-albacore-tuna-in-water-sea-salt-added-074671"
    }
   },
   "abarrotes-pasta-espagueti": {
@@ -548,6 +578,12 @@
     "f": "2026-12-23",
     "pres": "Barilla spaghetti 500 g",
     "url": "https://tienda.elflorido.com.mx/productos/1104"
+   },
+   "traderjoes": {
+    "p": 0.99,
+    "f": "2026-12-27",
+    "pres": "Spaghetti 16 oz (454 g)",
+    "url": "https://www.traderjoes.com/home/products/pdp/spaghetti-084844"
    }
   },
   "desayuno-cafe-molido": {
@@ -574,6 +610,12 @@
     "f": "2026-12-22",
     "pres": "La Parroquia de Veracruz 400 g",
     "url": "https://www.soriana.com/cafe-la-parroquia-de-veracruz-tostado-y-molido-400-g/11944507.html"
+   },
+   "traderjoes": {
+    "p": 6.99,
+    "f": "2026-12-27",
+    "pres": "Joe Medium Roast 14 oz (397 g)",
+    "url": "https://www.traderjoes.com/home/products/pdp/joe-medium-roast-ground-coffee-056332"
    }
   },
   "desayuno-avena": {
@@ -600,6 +642,12 @@
     "f": "2026-12-23",
     "pres": "Quaker 3 Minutos 400 g",
     "url": "https://tienda.elflorido.com.mx/productos/8754"
+   },
+   "traderjoes": {
+    "p": 3.99,
+    "f": "2026-12-27",
+    "pres": "Rolled Oats 32 oz (907 g)",
+    "url": "https://www.traderjoes.com/home/products/pdp/rolled-oats-095764"
    }
   },
   "bebidas-agua-embotellada": {
@@ -670,6 +718,12 @@
     "f": "2026-12-26",
     "pres": "Tide 80 fl oz",
     "url": "https://www.target.com/p/tide-liquid-non-he-laundry-detergent-original-84-fl-oz/-/A-13918059"
+   },
+   "traderjoes": {
+    "p": 10.99,
+    "f": "2026-12-27",
+    "pres": "Líquido lavanda 100 fl oz (2.96 L)",
+    "url": "https://www.traderjoes.com/home/products/pdp/liquid-laundry-detergent-lavender-scent-065405"
    }
   },
   "limpieza-papel-higienico": {
@@ -714,6 +768,12 @@
     "f": "2026-12-26",
     "pres": "Charmin 12 mega rollos",
     "url": "https://www.target.com/p/charmin-ultra-soft-toilet-paper-12-mega-rolls/-/A-75665977"
+   },
+   "traderjoes": {
+    "p": 4.49,
+    "f": "2026-12-27",
+    "pres": "Super Soft Bath Tissue, paq (2100 ct)",
+    "url": "https://www.traderjoes.com/home/products/pdp/super-soft-bath-tissue-099131"
    }
   },
   "limpieza-jabon-para-trastes": {
@@ -746,6 +806,12 @@
     "f": "2026-12-23",
     "pres": "Axion Limón 750 ml",
     "url": "https://tienda.elflorido.com.mx/productos/382"
+   },
+   "traderjoes": {
+    "p": 3.29,
+    "f": "2026-12-27",
+    "pres": "Líquido cítrico 25 fl oz (739 ml)",
+    "url": "https://www.traderjoes.com/home/products/pdp/liquid-dish-soap-citrus-scent-058329"
    }
   },
   "limpieza-bolsas-para-basura": {
@@ -842,6 +908,12 @@
     "f": "2026-12-23",
     "pres": "Pantene Restauración 700 ml",
     "url": "https://tienda.elflorido.com.mx/productos/6255"
+   },
+   "traderjoes": {
+    "p": 4.99,
+    "f": "2026-12-27",
+    "pres": "Lemongrass Moisturizing 15.2 fl oz (450 ml)",
+    "url": "https://www.traderjoes.com/home/products/pdp/lemongrass-moisturizing-shampoo-074463"
    }
   },
   "higiene-pasta-de-dientes": {
@@ -880,6 +952,12 @@
     "f": "2026-12-26",
     "pres": "Colgate Total 5.1 oz",
     "url": "https://www.target.com/p/colgate-total-advanced-deep-clean-toothpaste-4-8oz/-/A-76198337"
+   },
+   "traderjoes": {
+    "p": 3.99,
+    "f": "2026-12-27",
+    "pres": "Sensitivity + Whitening con flúor 6 oz",
+    "url": "https://www.traderjoes.com/home/products/pdp/sensitivity-whitening-peppermint-fluoride-toothpaste-076820"
    }
   },
   "mascotas-croquetas-para-perro": {
@@ -996,6 +1074,12 @@
     "f": "2026-12-26",
     "pres": "12 pzas",
     "url": "https://www.target.com/p/cage-free-fresh-grade-a-large-brown-eggs-12ct-good-38-gather-8482/-/A-14662561"
+   },
+   "traderjoes": {
+    "p": 5.99,
+    "f": "2026-12-27",
+    "pres": "Pasture Raised café grande 12 pzas",
+    "url": "https://www.traderjoes.com/home/products/pdp/pasture-raised-large-brown-eggs-062124"
    }
   },
   "lacteos-mantequilla": {
@@ -1022,6 +1106,12 @@
     "f": "2026-12-23",
     "pres": "Lala barra 90 g",
     "url": "https://tienda.elflorido.com.mx/productos/7942"
+   },
+   "traderjoes": {
+    "p": 2.99,
+    "f": "2026-12-27",
+    "pres": "Con sal 16 oz (4 barras)",
+    "url": "https://www.traderjoes.com/home/products/pdp/butter-quarters-salted-006252"
    }
   },
   "lacteos-yogur-griego": {
@@ -1048,6 +1138,12 @@
     "f": "2026-12-23",
     "pres": "Yoplait griego natural 1 kg",
     "url": "https://tienda.elflorido.com.mx/productos/23012"
+   },
+   "traderjoes": {
+    "p": 5.49,
+    "f": "2026-12-27",
+    "pres": "Griego natural sin grasa 32 oz",
+    "url": "https://www.traderjoes.com/home/products/pdp/greek-nonfat-yogurt-plain-095732"
    }
   },
   "carnes-carne-molida-de-res": {
@@ -1074,6 +1170,12 @@
     "f": "2026-12-23",
     "pres": "Molida de res por kg",
     "url": "https://tienda.elflorido.com.mx/productos/249"
+   },
+   "traderjoes": {
+    "p": 14.31,
+    "f": "2026-12-27",
+    "pres": "80/20 paq 1 lb ($6.49/lb)",
+    "url": "https://www.traderjoes.com/home/products/pdp/ground-beef-80-lean-20-fat-091082"
    }
   },
   "carnes-bistec-de-res": {
@@ -1120,6 +1222,12 @@
     "f": "2026-12-23",
     "pres": "Burr ahumado 170 g",
     "url": "https://tienda.elflorido.com.mx/productos/20705"
+   },
+   "traderjoes": {
+    "p": 6.99,
+    "f": "2026-12-27",
+    "pres": "Uncured Apple Smoked 12 oz",
+    "url": "https://www.traderjoes.com/home/products/pdp/uncured-apple-smoked-bacon-074911"
    }
   },
   "carnes-jamon": {
@@ -1184,6 +1292,12 @@
     "f": "2026-12-26",
     "pres": "paq 30 oz ($23.99)",
     "url": "https://www.target.com/p/skin-on-atlantic-salmon-family-pack-30oz-6pk-good-38-gather-8482/-/A-91121206"
+   },
+   "traderjoes": {
+    "p": 28.64,
+    "f": "2026-12-27",
+    "pres": "Atlántico fresco BBQ cut ($12.99/lb)",
+    "url": "https://www.traderjoes.com/home/products/pdp/bbq-cut-fresh-atlantic-salmon-fillets-024455"
    }
   },
   "frutas-cebolla-blanca": {
@@ -1288,6 +1402,12 @@
     "f": "2026-12-22",
     "pres": "Vogue 3 rollos de 60 hojas dobles",
     "url": "https://www.soriana.com/servitoalla-vogue-3-rollos-60-hojas-dobles/1398962.html"
+   },
+   "traderjoes": {
+    "p": 3.99,
+    "f": "2026-12-27",
+    "pres": "Slim Size, paq (450 ct)",
+    "url": "https://www.traderjoes.com/home/products/pdp/slim-size-paper-towels-044191"
    }
   },
   "lacteos-queso-fresco": {
@@ -1314,6 +1434,12 @@
     "f": "2026-12-23",
     "pres": "Buenrostro 400 g",
     "url": "https://tienda.elflorido.com.mx/productos/20617"
+   },
+   "traderjoes": {
+    "p": 3.79,
+    "f": "2026-12-27",
+    "pres": "Queso Fresco 8 oz (227 g)",
+    "url": "https://www.traderjoes.com/home/products/pdp/queso-fresco-082763"
    }
   },
   "carnes-pechuga-de-pollo": {
@@ -1340,6 +1466,12 @@
     "f": "2026-12-23",
     "pres": "Sin hueso por kg",
     "url": "https://tienda.elflorido.com.mx/productos/3"
+   },
+   "traderjoes": {
+    "p": 17.62,
+    "f": "2026-12-27",
+    "pres": "Orgánica sin hueso ($7.99/lb)",
+    "url": "https://www.traderjoes.com/home/products/pdp/organic-free-range-boneless-skinless-chicken-breasts-063550"
    }
   },
   "frutas-jitomate": {
@@ -1482,6 +1614,12 @@
     "f": "2026-12-23",
     "pres": "Domo 1 lb (454 g)",
     "url": "https://tienda.elflorido.com.mx/productos/309"
+   },
+   "traderjoes": {
+    "p": 5.49,
+    "f": "2026-12-27",
+    "pres": "caja 1 lb (454 g)",
+    "url": "https://www.traderjoes.com/home/products/pdp/strawberries-1-lb-035878"
    }
   },
   "pan-tortillas-de-maiz": {
@@ -1534,6 +1672,12 @@
     "f": "2026-12-23",
     "pres": "Bimbo blanco 620 g",
     "url": "https://tienda.elflorido.com.mx/productos/21556"
+   },
+   "traderjoes": {
+    "p": 2.29,
+    "f": "2026-12-27",
+    "pres": "White Sliced 22 oz (624 g)",
+    "url": "https://www.traderjoes.com/home/products/pdp/white-sliced-bread-060500"
    }
   },
   "desayuno-cereal": {
@@ -1560,6 +1704,12 @@
     "f": "2026-12-24",
     "pres": "Kellogg's Corn Flakes 860 g",
     "url": "https://www.costco.com.mx/Grocery/Grocery/Galletas-y-Cereales/Kelloggs-Corn-Flakes-Cereal-860-g/p/655604"
+   },
+   "traderjoes": {
+    "p": 2.99,
+    "f": "2026-12-27",
+    "pres": "Organic Corn Flakes 12 oz (340 g)",
+    "url": "https://www.traderjoes.com/home/products/pdp/organic-corn-flakes-cereal-092331"
    }
   },
   "bebidas-cerveza": {
@@ -1592,6 +1742,12 @@
     "f": "2026-12-26",
     "pres": "Modelo 12 latas 12 oz",
     "url": "https://www.target.com/p/modelo-especial-lager-beer-12pk-12-fl-oz-cans/-/A-13417448"
+   },
+   "traderjoes": {
+    "p": 8.99,
+    "f": "2026-12-27",
+    "pres": "Simpler Times Lager 12 latas 12 oz",
+    "url": "https://www.traderjoes.com/home/products/pdp/simpler-times-lager-12pk-162590"
    }
   },
   "lacteos-huevo-30-piezas": {
@@ -1666,6 +1822,12 @@
     "f": "2026-12-23",
     "pres": "Del Hogar 20 pzas 762 g",
     "url": "https://tienda.elflorido.com.mx/productos/480"
+   },
+   "traderjoes": {
+    "p": 2.29,
+    "f": "2026-12-27",
+    "pres": "Flour Tortillas 24 oz (680 g)",
+    "url": "https://www.traderjoes.com/home/products/pdp/flour-tortillas-092395"
    }
   }
  },
