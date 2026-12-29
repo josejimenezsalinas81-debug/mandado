@@ -1,7 +1,7 @@
 {
- "fecha": "2026-12-27",
- "tc": 19.851,
- "tcFecha": "2026-12-24",
+ "fecha": "2026-12-28",
+ "tc": 19.9152,
+ "tcFecha": "2026-12-28",
  "canasta": [
   {
    "id": "lacteos-leche-entera",
@@ -265,7 +265,7 @@
    },
    "calimax": {
     "p": 32.5,
-    "f": "2026-12-21",
+    "f": "2026-12-28",
     "pres": "Jersey UHT 1 L (2 x $60)",
     "url": "https://www.calimax.com.mx/productos?search=leche%20entera"
    },
@@ -303,7 +303,7 @@
    },
    "calimax": {
     "p": 33.0,
-    "f": "2026-12-21",
+    "f": "2026-12-28",
     "pres": "Jersey UHT 1 L (2 x $60)",
     "url": "https://www.calimax.com.mx/productos?search=leche%20deslactosada"
    },
@@ -346,9 +346,9 @@
     "url": "https://www.walmart.com/ip/Great-Value-Long-Grain-Enriched-Rice-5-lbs/10315395"
    },
    "calimax": {
-    "p": 46.11,
-    "f": "2026-12-21",
-    "pres": "Verde Valle súper extra 900 g ($41.50 bolsa)",
+    "p": 41.0,
+    "f": "2026-12-28",
+    "pres": "Verde Valle súper extra 900 g ($36.90 bolsa, oferta, antes $41.50)",
     "url": "https://www.calimax.com.mx/productos?search=arroz"
    },
    "soriana": {
@@ -384,9 +384,9 @@
     "url": "https://www.walmart.com/ip/Great-Value-Pinto-Beans-4-lb/10314948"
    },
    "calimax": {
-    "p": 49.89,
-    "f": "2026-12-21",
-    "pres": "Verde Valle 900 g ($44.90 bolsa)",
+    "p": 41.0,
+    "f": "2026-12-28",
+    "pres": "Verde Valle 900 g ($36.90 bolsa, oferta, antes $44.90)",
     "url": "https://www.calimax.com.mx/productos?search=frijol%20pinto"
    },
    "soriana": {
@@ -417,7 +417,7 @@
    },
    "calimax": {
     "p": 49.9,
-    "f": "2026-12-21",
+    "f": "2026-12-28",
     "pres": "1-2-3 1 L",
     "url": "https://www.calimax.com.mx/productos?search=aceite%20vegetal"
    },
@@ -449,7 +449,7 @@
    },
    "calimax": {
     "p": 132.0,
-    "f": "2026-12-21",
+    "f": "2026-12-28",
     "pres": "Max Select extra virgen 500 ml",
     "url": "https://www.calimax.com.mx/productos?search=aceite%20de%20oliva%20extra%20virgen"
    },
@@ -493,7 +493,7 @@
    },
    "calimax": {
     "p": 30.56,
-    "f": "2026-12-21",
+    "f": "2026-12-28",
     "pres": "Zulka estándar 900 g ($27.50 bolsa, oferta)",
     "url": "https://www.calimax.com.mx/productos?search=azucar%20estandar"
    },
@@ -531,7 +531,7 @@
    },
    "calimax": {
     "p": 22.9,
-    "f": "2026-12-21",
+    "f": "2026-12-28",
     "pres": "Dolores en agua 130 g (oferta, antes $26.90)",
     "url": "https://www.calimax.com.mx/productos?search=atun%20en%20agua"
    },
@@ -563,7 +563,7 @@
    },
    "calimax": {
     "p": 20.5,
-    "f": "2026-12-21",
+    "f": "2026-12-28",
     "pres": "Talia 453 g",
     "url": "https://www.calimax.com.mx/productos?search=espagueti"
    },
@@ -601,7 +601,7 @@
    },
    "calimax": {
     "p": 189.0,
-    "f": "2026-12-21",
+    "f": "2026-12-28",
     "pres": "Garat 454 g (oferta, antes $222)",
     "url": "https://www.calimax.com.mx/productos?search=cafe%20molido"
    },
@@ -633,7 +633,7 @@
    },
    "calimax": {
     "p": 49.5,
-    "f": "2026-12-21",
+    "f": "2026-12-28",
     "pres": "Quaker 3 Minutos 400 g",
     "url": "https://www.calimax.com.mx/productos?search=avena"
    },
@@ -665,7 +665,7 @@
    },
    "calimax": {
     "p": 84.5,
-    "f": "2026-12-21",
+    "f": "2026-12-28",
     "pres": "Max Select 24 x 500 ml",
     "url": "https://www.calimax.com.mx/productos?search=agua%20purificada"
    },
@@ -696,9 +696,9 @@
     "url": "https://www.walmart.com/ip/Tide-Ultra-Stain-Release-Liquid-Laundry-Detergent-Original-Scent-84-fl-oz-43-Loads/5927651799"
    },
    "calimax": {
-    "p": 129.0,
-    "f": "2026-12-21",
-    "pres": "Foca líquido 3.785 L (oferta, antes $139)",
+    "p": 139.0,
+    "f": "2026-12-28",
+    "pres": "Foca líquido 3.785 L",
     "url": "https://www.calimax.com.mx/productos?search=detergente%20liquido%20ropa"
    },
    "soriana": {
@@ -741,7 +741,7 @@
    },
    "calimax": {
     "p": 62.9,
-    "f": "2026-12-21",
+    "f": "2026-12-28",
     "pres": "Adorable con aroma 12 rollos (oferta, antes $75.50)",
     "url": "https://www.calimax.com.mx/productos?search=papel%20higienico"
    },
@@ -790,9 +790,9 @@
     "url": "https://www.walmart.com/ip/Dawn-Ultra-Dishwashing-Liquid-Original-Scent-18-Fl-oz/1095568875"
    },
    "calimax": {
-    "p": 32.9,
-    "f": "2026-12-21",
-    "pres": "Axion Limón 750 ml (oferta, antes $64.50)",
+    "p": 64.5,
+    "f": "2026-12-28",
+    "pres": "Axion Limón 750 ml",
     "url": "https://www.calimax.com.mx/productos?search=lavatrastes%20liquido"
    },
    "soriana": {
@@ -829,7 +829,7 @@
    },
    "calimax": {
     "p": 40.9,
-    "f": "2026-12-21",
+    "f": "2026-12-28",
     "pres": "Costalitos grandes 62 x 80 cm, 10 bolsas",
     "url": "https://www.calimax.com.mx/productos?search=bolsas%20para%20basura"
    },
@@ -860,9 +860,9 @@
     "url": "https://www.walmart.com/ip/Clorox-Disinfecting-Liquid-Bleach-Cleaner-Regular-Scent-81-fl-oz/586467973"
    },
    "calimax": {
-    "p": 26.9,
-    "f": "2026-12-21",
-    "pres": "Cloralex regular 2 L (oferta, antes $37.50)",
+    "p": 37.5,
+    "f": "2026-12-28",
+    "pres": "Cloralex regular 2 L",
     "url": "https://www.calimax.com.mx/productos?search=cloro"
    },
    "soriana": {
@@ -893,7 +893,7 @@
    },
    "calimax": {
     "p": 168.0,
-    "f": "2026-12-21",
+    "f": "2026-12-28",
     "pres": "Pantene 700 ml (2 x $199)",
     "url": "https://www.calimax.com.mx/productos?search=shampoo%20pantene"
    },
@@ -931,7 +931,7 @@
    },
    "calimax": {
     "p": 67.42,
-    "f": "2026-12-21",
+    "f": "2026-12-28",
     "pres": "Colgate Total 12 150 ml (oferta, antes $91.90)",
     "url": "https://www.calimax.com.mx/productos?search=pasta%20dental%20colgate%20total"
    },
@@ -975,7 +975,7 @@
    },
    "calimax": {
     "p": 595.0,
-    "f": "2026-12-21",
+    "f": "2026-12-28",
     "pres": "Pedigree adulto 12 kg",
     "url": "https://www.calimax.com.mx/productos?search=croquetas%20perro%20adulto"
    },
@@ -1007,7 +1007,7 @@
    },
    "calimax": {
     "p": 133.6,
-    "f": "2026-12-21",
+    "f": "2026-12-28",
     "pres": "Energizer Max 6 pzas (4+2, oferta, antes $171)",
     "url": "https://www.calimax.com.mx/productos?search=pilas%20aa"
    },
@@ -1033,7 +1033,7 @@
    },
    "calimax": {
     "p": 65.9,
-    "f": "2026-12-21",
+    "f": "2026-12-28",
     "pres": "Max Select 3 focos LED 9 W",
     "url": "https://www.calimax.com.mx/productos?search=foco%20led"
    },
@@ -1052,8 +1052,8 @@
     "url": "https://www.walmart.com/ip/Great-Value-Cage-Free-Large-White-Eggs-12-Count/421705528"
    },
    "calimax": {
-    "p": 48.9,
-    "f": "2026-12-21",
+    "p": 49.9,
+    "f": "2026-12-28",
     "pres": "Bachoco blanco 12 pzas",
     "url": "https://www.calimax.com.mx/categoria/lacteos-y-huevo"
    },
@@ -1091,7 +1091,7 @@
    },
    "calimax": {
     "p": 149.0,
-    "f": "2026-12-21",
+    "f": "2026-12-28",
     "pres": "Challenge con sal 454 g (oferta, antes $169)",
     "url": "https://www.calimax.com.mx/productos?search=mantequilla%20con%20sal"
    },
@@ -1122,9 +1122,9 @@
     "url": "https://www.walmart.com/ip/Great-Value-Greek-Plain-Nonfat-Yogurt-32-oz-Tub/26559565"
    },
    "calimax": {
-    "p": 117.0,
-    "f": "2026-12-21",
-    "pres": "Oikos natural sin endulzar 900 g",
+    "p": 99.5,
+    "f": "2026-12-28",
+    "pres": "Oikos natural sin endulzar 900 g (oferta, antes $117)",
     "url": "https://www.calimax.com.mx/productos?search=yogurt%20griego%20natural"
    },
    "soriana": {
@@ -1155,7 +1155,7 @@
    },
    "calimax": {
     "p": 249.0,
-    "f": "2026-12-21",
+    "f": "2026-12-28",
     "pres": "Molida selecta 80/20 1 kg",
     "url": "https://www.calimax.com.mx/productos?search=molida%20de%20res"
    },
@@ -1187,7 +1187,7 @@
    },
    "calimax": {
     "p": 189.0,
-    "f": "2026-12-21",
+    "f": "2026-12-28",
     "pres": "Bistec paleta Max Grill por kg (oferta, antes $229)",
     "url": "https://www.calimax.com.mx/productos?search=bistec%20de%20res"
    },
@@ -1207,7 +1207,7 @@
    },
    "calimax": {
     "p": 78.5,
-    "f": "2026-12-21",
+    "f": "2026-12-28",
     "pres": "Fud 250 g (oferta, antes $84.90)",
     "url": "https://www.calimax.com.mx/productos?search=tocino"
    },
@@ -1239,7 +1239,7 @@
    },
    "calimax": {
     "p": 55.9,
-    "f": "2026-12-21",
+    "f": "2026-12-28",
     "pres": "Fud Virginia de pavo 290 g (oferta, antes $61.50)",
     "url": "https://www.calimax.com.mx/productos?search=jamon%20de%20pavo"
    },
@@ -1271,7 +1271,7 @@
    },
    "calimax": {
     "p": 316.0,
-    "f": "2026-12-21",
+    "f": "2026-12-28",
     "pres": "Fresco en lonja por kg",
     "url": "https://www.calimax.com.mx/productos?search=salmon"
    },
@@ -1308,9 +1308,9 @@
     "url": "https://www.walmart.com/ip/Fresh-Whole-White-Onions-Each/51259208"
    },
    "calimax": {
-    "p": 33.9,
-    "f": "2026-12-21",
-    "pres": "Limpia por kg (oferta, antes $37.90)",
+    "p": 32.9,
+    "f": "2026-12-28",
+    "pres": "Limpia por kg (oferta, antes $44.90)",
     "url": "https://www.calimax.com.mx/productos?search=cebolla%20blanca"
    },
    "soriana": {
@@ -1334,9 +1334,9 @@
     "url": "https://www.walmart.com/ip/Fresh-Whole-Russet-Potatoes-5lb-bag/10447837"
    },
    "calimax": {
-    "p": 48.9,
-    "f": "2026-12-21",
-    "pres": "Blanca por kg (Russet $19.90/kg)",
+    "p": 69.9,
+    "f": "2026-12-28",
+    "pres": "Blanca por kg (Russet $29.90/kg)",
     "url": "https://www.calimax.com.mx/productos?search=papa%20blanca"
    },
    "soriana": {
@@ -1367,7 +1367,7 @@
    },
    "calimax": {
     "p": 46.0,
-    "f": "2026-12-21",
+    "f": "2026-12-28",
     "pres": "Coca-Cola 2 L",
     "url": "https://www.calimax.com.mx/productos?search=coca%20cola"
    },
@@ -1392,8 +1392,8 @@
     "url": "https://www.walmart.com/ip/Bounty-Essentials-Paper-Towels-Select-a-Size-6-Double-Rolls/5308263928"
    },
    "calimax": {
-    "p": 30.0,
-    "f": "2026-12-21",
+    "p": 29.9,
+    "f": "2026-12-28",
     "pres": "Max Select 3 rollos de 60 hojas (oferta, antes $33.90)",
     "url": "https://www.calimax.com.mx/productos?search=servitoalla"
    },
@@ -1418,8 +1418,8 @@
     "url": "https://www.walmart.com/ip/Cacique-Ranchero-Queso-Fresco-Fresh-Mexican-Crumbling-Cheese-Part-Skim-Milk-10-oz-Refrigerated/10451920"
    },
    "calimax": {
-    "p": 69.0,
-    "f": "2026-12-21",
+    "p": 76.9,
+    "f": "2026-12-28",
     "pres": "Zwan 360 g (oferta, antes $84.90)",
     "url": "https://www.calimax.com.mx/productos?search=queso%20fresco"
    },
@@ -1450,9 +1450,9 @@
     "url": "https://www.walmart.com/ip/Freshness-Guaranteed-Boneless-Skinless-Chicken-Breasts-30--73-lb-Tray/27935840"
    },
    "calimax": {
-    "p": 79.9,
-    "f": "2026-12-21",
-    "pres": "Natural sin hueso por kg (oferta, antes $101)",
+    "p": 101.0,
+    "f": "2026-12-28",
+    "pres": "Natural sin hueso por kg",
     "url": "https://www.calimax.com.mx/productos?search=pechuga%20de%20pollo"
    },
    "soriana": {
@@ -1483,7 +1483,7 @@
    },
    "calimax": {
     "p": 78.9,
-    "f": "2026-12-21",
+    "f": "2026-12-28",
     "pres": "Saladette por kg",
     "url": "https://www.calimax.com.mx/productos?search=tomate%20saladet"
    },
@@ -1508,8 +1508,8 @@
     "url": "https://www.walmart.com/ip/Fresh-Limes-2-lb-Bag/44391064"
    },
    "calimax": {
-    "p": 28.9,
-    "f": "2026-12-21",
+    "p": 27.9,
+    "f": "2026-12-28",
     "pres": "Mexicano Premium por kg (oferta, antes $29.90)",
     "url": "https://www.calimax.com.mx/productos?search=limon"
    },
@@ -1541,7 +1541,7 @@
    },
    "calimax": {
     "p": 26.9,
-    "f": "2026-12-21",
+    "f": "2026-12-28",
     "pres": "Portalimón por kg (oferta, antes $33.90)",
     "url": "https://www.calimax.com.mx/productos?search=platano"
    },
@@ -1567,7 +1567,7 @@
    },
    "calimax": {
     "p": 59.9,
-    "f": "2026-12-21",
+    "f": "2026-12-28",
     "pres": "Gala por kg (oferta, antes $71.50)",
     "url": "https://www.calimax.com.mx/productos?search=manzana%20gala"
    },
@@ -1599,7 +1599,7 @@
    },
    "calimax": {
     "p": 115.0,
-    "f": "2026-12-21",
+    "f": "2026-12-28",
     "pres": "Domo 453.6 g",
     "url": "https://www.calimax.com.mx/productos?search=fresa"
    },
@@ -1631,7 +1631,7 @@
    },
    "calimax": {
     "p": 18.9,
-    "f": "2026-12-21",
+    "f": "2026-12-28",
     "pres": "Max Select 1 kg",
     "url": "https://www.calimax.com.mx/productos?search=tortillas%20de%20maiz"
    },
@@ -1657,7 +1657,7 @@
    },
    "calimax": {
     "p": 38.9,
-    "f": "2026-12-21",
+    "f": "2026-12-28",
     "pres": "Bimbo blanco 620 g (oferta, antes $42.50)",
     "url": "https://www.calimax.com.mx/productos?search=pan%20blanco%20bimbo"
    },
@@ -1689,7 +1689,7 @@
    },
    "calimax": {
     "p": 71.5,
-    "f": "2026-12-21",
+    "f": "2026-12-28",
     "pres": "Kellogg's Corn Flakes 540 g",
     "url": "https://www.calimax.com.mx/productos?search=corn%20flakes"
    },
@@ -1721,7 +1721,7 @@
    },
    "calimax": {
     "p": 192.0,
-    "f": "2026-12-21",
+    "f": "2026-12-28",
     "pres": "Modelo Especial 12 latas (oferta, antes $212)",
     "url": "https://www.calimax.com.mx/productos?search=cerveza%2012%20pack"
    },
@@ -1753,8 +1753,8 @@
   "lacteos-huevo-30-piezas": {
    "calimax": {
     "p": 86.9,
-    "f": "2026-12-21",
-    "pres": "Bachoco blanco 30 pzas (oferta, antes $91.90)",
+    "f": "2026-12-28",
+    "pres": "Bachoco blanco 30 pzas (oferta, antes $96.90)",
     "url": "https://www.calimax.com.mx/categoria/lacteos-y-huevo"
    },
    "soriana": {
@@ -1773,7 +1773,7 @@
   "carnes-arrachera": {
    "calimax": {
     "p": 343.64,
-    "f": "2026-12-21",
+    "f": "2026-12-28",
     "pres": "Max Grill marinada 550 g ($189 paq)",
     "url": "https://www.calimax.com.mx/productos?search=arrachera"
    },
@@ -1793,7 +1793,7 @@
   "frutas-aguacate": {
    "calimax": {
     "p": 119.0,
-    "f": "2026-12-21",
+    "f": "2026-12-28",
     "pres": "Hass Premium por kg (Hass regular $79.90 agotado)",
     "url": "https://www.calimax.com.mx/productos?search=aguacate%20hass"
    },
@@ -1813,7 +1813,7 @@
   "pan-tortillas-de-harina": {
    "calimax": {
     "p": 40.0,
-    "f": "2026-12-21",
+    "f": "2026-12-28",
     "pres": "Del Hogar 20 pzas 760 g (2 x $64)",
     "url": "https://www.calimax.com.mx/productos?search=tortillas%20de%20harina"
    },
@@ -1876,45 +1876,45 @@
   },
   {
    "tienda": "calimax",
-   "texto": "Lavatrastes Axion Limón 750 ml",
-   "precio": "$32.90 MXN (antes $64.50)",
-   "vigencia": "publicada en línea el 21 dic 2026 (sin fecha de término)",
+   "texto": "Sobres Pedigree 100 g o Whiskas 85 g, 6 piezas",
+   "precio": "6 x $63 MXN ($12 c/u)",
+   "vigencia": "vista en línea el 28 dic 2026 (sin fecha de término)",
+   "url": "https://www.calimax.com.mx/promos/ofertas-de-la-semana?sortBy=offer"
+  },
+  {
+   "tienda": "calimax",
+   "texto": "Lavatrastes Axion Limón 1.4 L",
+   "precio": "$68.90 MXN (antes $114)",
+   "vigencia": "vista en línea el 28 dic 2026 (sin fecha de término)",
    "url": "https://www.calimax.com.mx/productos?search=lavatrastes%20liquido"
   },
   {
    "tienda": "calimax",
-   "texto": "Pechuga de pollo natural sin hueso, por kg",
-   "precio": "$79.90 MXN/kg (antes $101)",
-   "vigencia": "publicada en línea el 21 dic 2026 (sin fecha de término)",
-   "url": "https://www.calimax.com.mx/productos?search=pechuga%20de%20pollo"
+   "texto": "Arroz Morelos Verde Valle 1 kg",
+   "precio": "$39.90 MXN (antes $63.90)",
+   "vigencia": "vista en línea el 28 dic 2026 (sin fecha de término)",
+   "url": "https://www.calimax.com.mx/productos?search=arroz"
+  },
+  {
+   "tienda": "calimax",
+   "texto": "Frijol pinto Verde Valle 900 g",
+   "precio": "$36.90 MXN (antes $44.90)",
+   "vigencia": "vista en línea el 28 dic 2026 (sin fecha de término)",
+   "url": "https://www.calimax.com.mx/productos?search=frijol%20pinto"
   },
   {
    "tienda": "calimax",
    "texto": "Pasta dental Colgate Total 12 100 ml",
    "precio": "$45 MXN (antes $70.90)",
-   "vigencia": "publicada en línea el 21 dic 2026 (sin fecha de término)",
+   "vigencia": "vista en línea el 28 dic 2026 (sin fecha de término)",
    "url": "https://www.calimax.com.mx/productos?search=pasta%20dental%20colgate%20total"
   },
   {
    "tienda": "calimax",
-   "texto": "Cloro Cloralex regular 2 L",
-   "precio": "$26.90 MXN (antes $37.50)",
-   "vigencia": "publicada en línea el 21 dic 2026 (sin fecha de término)",
-   "url": "https://www.calimax.com.mx/productos?search=cloro"
-  },
-  {
-   "tienda": "calimax",
-   "texto": "Sobres Pedigree 100 g o Whiskas 85 g, 6 piezas",
-   "precio": "6 x $63 MXN ($12 c/u)",
-   "vigencia": "publicada en línea el 21 dic 2026 (sin fecha de término)",
-   "url": "https://www.calimax.com.mx/promos/ofertas-de-la-semana?sortBy=offer"
-  },
-  {
-   "tienda": "calimax",
-   "texto": "Limpiador Fabuloso 1 L al 3 x 2",
-   "precio": "3 x 2 ($55.90 MXN c/u)",
-   "vigencia": "publicada en línea el 21 dic 2026 (sin fecha de término)",
-   "url": "https://www.calimax.com.mx/promos/ofertas-de-la-semana?sortBy=offer"
+   "texto": "Papel higiénico Adorable con aroma 12 rollos",
+   "precio": "$62.90 MXN (antes $75.50)",
+   "vigencia": "vista en línea el 28 dic 2026 (sin fecha de término)",
+   "url": "https://www.calimax.com.mx/productos?search=papel%20higienico"
   },
   {
    "tienda": "soriana",
