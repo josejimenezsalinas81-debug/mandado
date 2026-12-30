@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-28",
+ "fecha": "2026-12-29",
  "tc": 19.9152,
  "tcFecha": "2026-12-28",
  "canasta": [
@@ -1917,48 +1917,6 @@
    "url": "https://www.calimax.com.mx/productos?search=papel%20higienico"
   },
   {
-   "tienda": "soriana",
-   "texto": "Lavatrastes Axion líquido (640 ml, 750 ml, 900 ml y más) al 3 x 2",
-   "precio": "3 x 2 (750 ml: $59.90 MXN c/u, $39.93 llevando 3)",
-   "vigencia": "publicada en línea el 22 dic 2026 (sin fecha de término)",
-   "url": "https://www.soriana.com/lavatrastes-axion-limon-liquido-750-ml/1307009.html"
-  },
-  {
-   "tienda": "soriana",
-   "texto": "Pasta dental Colgate Total 160 ml",
-   "precio": "$69 MXN (antes $102)",
-   "vigencia": "publicada en línea el 22 dic 2026 (sin fecha de término)",
-   "url": "https://www.soriana.com/pasta-dental-colgate-total-prevencion-activa-original-mint-160-ml/11452262.html"
-  },
-  {
-   "tienda": "soriana",
-   "texto": "Detergente líquido Carisma 3.785 L, rebajado y al 3 x 2",
-   "precio": "$144.90 MXN (antes $179), 3 x 2",
-   "vigencia": "publicada en línea el 22 dic 2026 (sin fecha de término)",
-   "url": "https://www.soriana.com/detergente-liquido-carisma-3.785-lt/11378026.html"
-  },
-  {
-   "tienda": "soriana",
-   "texto": "Pasta Barilla espagueti 450 g al 3 x 2",
-   "precio": "3 x 2 ($27.50 MXN c/u, $18.33 llevando 3)",
-   "vigencia": "publicada en línea el 22 dic 2026 (sin fecha de término)",
-   "url": "https://www.soriana.com/pasta-barilla-spaghetti-no.5-450-g/11709823.html"
-  },
-  {
-   "tienda": "soriana",
-   "texto": "Leche entera Valley Foods 1 L",
-   "precio": "2 x $65 MXN ($36.90 c/u)",
-   "vigencia": "publicada en línea el 22 dic 2026 (sin fecha de término)",
-   "url": "https://www.soriana.com/leche-entera-valley-foods-1-l/11712182.html"
-  },
-  {
-   "tienda": "soriana",
-   "texto": "Fresas charola 454 g",
-   "precio": "$49.80 MXN (antes $88.90)",
-   "vigencia": "publicada en línea el 22 dic 2026 (sin fecha de término)",
-   "url": "https://www.soriana.com/fresas-charola-con-454-gr/371.html"
-  },
-  {
    "tienda": "florido",
    "texto": "Aceite de canola Canoil 946 ml",
    "precio": "$37.90 MXN",
@@ -2041,6 +1999,48 @@
    "precio": "$3.30 USD de descuento",
    "vigencia": "21 dic 2026 al 18 ene 2027",
    "url": "https://www.costco.com/o/-/warehouse-savings"
+  },
+  {
+   "tienda": "soriana",
+   "texto": "Huevo blanco Bachoco 30 piezas",
+   "precio": "$69.90 MXN",
+   "vigencia": "29 y 30 dic 2026 (Martes y Miércoles del Campo, folleto nacional según Ámbito; confirmar en tienda de Tijuana)",
+   "url": "https://www.ambito.com/mexico/economia/las-ofertas-del-martes-y-miercoles-del-campo-soriana-del-29-y-30-diciembre-2026-n6360355"
+  },
+  {
+   "tienda": "soriana",
+   "texto": "Molida de res 80/20",
+   "precio": "$108.90 MXN/kg",
+   "vigencia": "29 y 30 dic 2026 (Martes y Miércoles del Campo, folleto nacional según Ámbito; confirmar en tienda de Tijuana)",
+   "url": "https://www.ambito.com/mexico/economia/las-ofertas-del-martes-y-miercoles-del-campo-soriana-del-29-y-30-diciembre-2026-n6360355"
+  },
+  {
+   "tienda": "soriana",
+   "texto": "Pechuga de pollo sin hueso Pilgrim's en charola",
+   "precio": "$159.90 MXN/kg",
+   "vigencia": "29 y 30 dic 2026 (Martes y Miércoles del Campo, folleto nacional según Ámbito; confirmar en tienda de Tijuana)",
+   "url": "https://www.ambito.com/mexico/economia/las-ofertas-del-martes-y-miercoles-del-campo-soriana-del-29-y-30-diciembre-2026-n6360355"
+  },
+  {
+   "tienda": "soriana",
+   "texto": "Bistec de res para asar",
+   "precio": "$198.90 MXN/kg",
+   "vigencia": "29 y 30 dic 2026 (Martes y Miércoles del Campo, folleto nacional según Ámbito; confirmar en tienda de Tijuana)",
+   "url": "https://www.ambito.com/mexico/economia/las-ofertas-del-martes-y-miercoles-del-campo-soriana-del-29-y-30-diciembre-2026-n6360355"
+  },
+  {
+   "tienda": "soriana",
+   "texto": "Filete de salmón con piel Valley Foods Fresh",
+   "precio": "$328 MXN/kg",
+   "vigencia": "29 y 30 dic 2026 (Martes y Miércoles del Campo, folleto nacional según Ámbito; confirmar en tienda de Tijuana)",
+   "url": "https://www.ambito.com/mexico/economia/las-ofertas-del-martes-y-miercoles-del-campo-soriana-del-29-y-30-diciembre-2026-n6360355"
+  },
+  {
+   "tienda": "soriana",
+   "texto": "Manzana a granel",
+   "precio": "$41.80 MXN/kg",
+   "vigencia": "29 y 30 dic 2026 (Martes y Miércoles del Campo, folleto nacional según Ámbito; confirmar en tienda de Tijuana)",
+   "url": "https://www.ambito.com/mexico/economia/las-ofertas-del-martes-y-miercoles-del-campo-soriana-del-29-y-30-diciembre-2026-n6360355"
   }
  ]
 }
