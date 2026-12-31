@@ -1,7 +1,7 @@
 {
- "fecha": "2026-12-29",
- "tc": 19.9152,
- "tcFecha": "2026-12-28",
+ "fecha": "2026-12-30",
+ "tc": 20.0067,
+ "tcFecha": "2026-12-30",
  "canasta": [
   {
    "id": "lacteos-leche-entera",
@@ -1915,48 +1915,6 @@
    "precio": "$62.90 MXN (antes $75.50)",
    "vigencia": "vista en línea el 28 dic 2026 (sin fecha de término)",
    "url": "https://www.calimax.com.mx/productos?search=papel%20higienico"
-  },
-  {
-   "tienda": "florido",
-   "texto": "Aceite de canola Canoil 946 ml",
-   "precio": "$37.90 MXN",
-   "vigencia": "18 al 24 dic 2026 o hasta agotar existencias",
-   "url": "https://elflorido.com.mx/wp-content/uploads/2026/03/VOLANTE-TIJUANA-WEB-37.pdf"
-  },
-  {
-   "tienda": "florido",
-   "texto": "Mayonesa clásica Hellmann's 960 g",
-   "precio": "$79.90 MXN",
-   "vigencia": "18 al 24 dic 2026 o hasta agotar existencias",
-   "url": "https://elflorido.com.mx/wp-content/uploads/2026/03/VOLANTE-TIJUANA-WEB-37.pdf"
-  },
-  {
-   "tienda": "florido",
-   "texto": "Maíz blanco La Costeña 3 kg",
-   "precio": "$62.90 MXN",
-   "vigencia": "18 al 24 dic 2026 o hasta agotar existencias",
-   "url": "https://elflorido.com.mx/wp-content/uploads/2026/03/VOLANTE-TIJUANA-WEB-37.pdf"
-  },
-  {
-   "tienda": "florido",
-   "texto": "Queso Monterey rallado",
-   "precio": "$129.90 MXN por kg",
-   "vigencia": "18 al 24 dic 2026 o hasta agotar existencias",
-   "url": "https://elflorido.com.mx/wp-content/uploads/2026/03/VOLANTE-TIJUANA-WEB-37.pdf"
-  },
-  {
-   "tienda": "florido",
-   "texto": "Pierna de cerdo con hueso sin cuero",
-   "precio": "$59.90 MXN por kg",
-   "vigencia": "18 al 24 dic 2026 o hasta agotar existencias",
-   "url": "https://elflorido.com.mx/wp-content/uploads/2026/03/VOLANTE-TIJUANA-WEB-37.pdf"
-  },
-  {
-   "tienda": "florido",
-   "texto": "Manzana verde",
-   "precio": "$39.90 MXN por kg",
-   "vigencia": "18 al 24 dic 2026 o hasta agotar existencias",
-   "url": "https://elflorido.com.mx/wp-content/uploads/2026/03/VOLANTE-TIJUANA-WEB-37.pdf"
   },
   {
    "tienda": "costco-us",
