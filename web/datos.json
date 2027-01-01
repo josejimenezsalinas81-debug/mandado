@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-30",
+ "fecha": "2026-12-31",
  "tc": 20.0067,
  "tcFecha": "2026-12-30",
  "canasta": [
@@ -759,7 +759,7 @@
    },
    "costco-us": {
     "p": 23.99,
-    "f": "2026-12-24",
+    "f": "2026-12-31",
     "pres": "Charmin Ultra Soft 30 rollos (cupón, $6 de descuento)",
     "url": "https://www.costco.com/o/-/warehouse-savings"
    },
@@ -848,9 +848,9 @@
   },
   "limpieza-cloro": {
    "costco-mx": {
-    "p": 179,
-    "f": "2026-12-17",
-    "pres": "Clorox Power gel 10 kg (oferta)",
+    "p": 229,
+    "f": "2026-12-31",
+    "pres": "Clorox Power gel 10 kg",
     "url": "https://www.costco.com.mx/Grocery/Grocery/Limpieza/Clorox-Power-Cloro-en-Gel-10-kg/p/678200"
    },
    "walmart-us": {
@@ -880,9 +880,9 @@
   },
   "higiene-champu": {
    "costco-mx": {
-    "p": 175.2,
-    "f": "2026-12-17",
-    "pres": "Pantene Pro-V 1.19 L (oferta)",
+    "p": 219,
+    "f": "2026-12-31",
+    "pres": "Pantene Pro-V 1.19 L",
     "url": "https://www.costco.com.mx/Grocery/Grocery/Belleza-y-Cuidado-Personal/Pantene-Pro-V-Shampoo-Complete-Care-Multi-Beneficios-119-L/p/681668"
    },
    "walmart-us": {
@@ -1917,48 +1917,6 @@
    "url": "https://www.calimax.com.mx/productos?search=papel%20higienico"
   },
   {
-   "tienda": "costco-us",
-   "texto": "Papel higiénico Charmin Ultra Soft 30 rollos",
-   "precio": "$23.99 USD (con $6 de descuento)",
-   "vigencia": "21 dic 2026 al 18 ene 2027",
-   "url": "https://www.costco.com/o/-/warehouse-savings"
-  },
-  {
-   "tienda": "costco-us",
-   "texto": "Toallitas desinfectantes Clorox 5 x 85 pzas",
-   "precio": "$14.99 USD (con $4 de descuento)",
-   "vigencia": "21 dic 2026 al 18 ene 2027",
-   "url": "https://www.costco.com/o/-/warehouse-savings"
-  },
-  {
-   "tienda": "costco-us",
-   "texto": "Premios para perro Jerky Treats res 60 oz",
-   "precio": "$7.49 USD (con $5 de descuento)",
-   "vigencia": "21 dic 2026 al 18 ene 2027",
-   "url": "https://www.costco.com/o/-/warehouse-savings"
-  },
-  {
-   "tienda": "costco-us",
-   "texto": "Yogur griego Chobani 20g Protein 16 x 6.7 oz (solo en tienda)",
-   "precio": "$12.99 USD (con $6 de descuento)",
-   "vigencia": "21 dic 2026 al 18 ene 2027",
-   "url": "https://www.costco.com/o/-/warehouse-savings"
-  },
-  {
-   "tienda": "costco-us",
-   "texto": "Detergente líquido Tide Ultra Concentrated Original 170 fl oz",
-   "precio": "$5 USD de descuento",
-   "vigencia": "21 dic 2026 al 18 ene 2027",
-   "url": "https://www.costco.com/o/-/warehouse-savings"
-  },
-  {
-   "tienda": "costco-us",
-   "texto": "Crema de cacahuate Skippy o Jif 2 x 48 oz",
-   "precio": "$3.30 USD de descuento",
-   "vigencia": "21 dic 2026 al 18 ene 2027",
-   "url": "https://www.costco.com/o/-/warehouse-savings"
-  },
-  {
    "tienda": "soriana",
    "texto": "Huevo blanco Bachoco 30 piezas",
    "precio": "$69.90 MXN",
@@ -1999,6 +1957,48 @@
    "precio": "$41.80 MXN/kg",
    "vigencia": "29 y 30 dic 2026 (Martes y Miércoles del Campo, folleto nacional según Ámbito; confirmar en tienda de Tijuana)",
    "url": "https://www.ambito.com/mexico/economia/las-ofertas-del-martes-y-miercoles-del-campo-soriana-del-29-y-30-diciembre-2026-n6360355"
+  },
+  {
+   "tienda": "costco-us",
+   "texto": "Papel higiénico Charmin Ultra Soft 30 rollos",
+   "precio": "$23.99 USD (con $6 de descuento)",
+   "vigencia": "21 dic 2026 al 18 ene 2027",
+   "url": "https://www.costco.com/o/-/warehouse-savings"
+  },
+  {
+   "tienda": "costco-us",
+   "texto": "Toallitas desinfectantes Clorox 5 x 85 pzas",
+   "precio": "$14.99 USD (con $4 de descuento)",
+   "vigencia": "21 dic 2026 al 18 ene 2027",
+   "url": "https://www.costco.com/o/-/warehouse-savings"
+  },
+  {
+   "tienda": "costco-us",
+   "texto": "Croquetas para perro Blue Buffalo adulto pollo y arroz 38 lb (solo en tienda)",
+   "precio": "$15 USD de descuento",
+   "vigencia": "21 dic 2026 al 18 ene 2027",
+   "url": "https://www.costco.com/o/-/warehouse-savings"
+  },
+  {
+   "tienda": "costco-us",
+   "texto": "Detergente líquido Tide 170 fl oz",
+   "precio": "$5 USD de descuento",
+   "vigencia": "21 dic 2026 al 18 ene 2027",
+   "url": "https://www.costco.com/o/-/warehouse-savings"
+  },
+  {
+   "tienda": "costco-us",
+   "texto": "Yogur griego Chobani 20g Protein 16 x 6.7 oz (solo en tienda)",
+   "precio": "$12.99 USD (con $6 de descuento)",
+   "vigencia": "21 dic 2026 al 18 ene 2027",
+   "url": "https://www.costco.com/o/-/warehouse-savings"
+  },
+  {
+   "tienda": "costco-us",
+   "texto": "Café molido Starbucks Pike Place 32 oz",
+   "precio": "$6 USD de descuento",
+   "vigencia": "21 dic 2026 al 18 ene 2027",
+   "url": "https://www.costco.com/o/-/warehouse-savings"
   }
  ]
 }
