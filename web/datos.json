@@ -1,7 +1,7 @@
 {
- "fecha": "2026-12-31",
- "tc": 20.0067,
- "tcFecha": "2026-12-30",
+ "fecha": "2027-01-01",
+ "tc": 20.0343,
+ "tcFecha": "2026-12-31",
  "canasta": [
   {
    "id": "lacteos-leche-entera",
@@ -258,10 +258,10 @@
     "url": "https://www.costco.com.mx/Grocery/Grocery/Leches-y-Bebidas/Santa-Clara-Leche-Entera-6-pzas-de-1-l/p/668241"
    },
    "walmart-us": {
-    "p": 0.98,
-    "f": "2026-12-18",
-    "pres": "Great Value galón 3.78 L ($3.72)",
-    "url": "https://www.walmart.com/ip/Great-Value-Whole-Vitamin-D-Milk-Gallon/10450114"
+    "p": 1.03,
+    "f": "2027-01-01",
+    "pres": "Great Value galón 3.78 L ($3.90)",
+    "url": "https://www.walmart.com/ip/Great-Value-Whole-Vitamin-D-Milk-Gallon-128-fl-oz/10450114"
    },
    "calimax": {
     "p": 32.5,
@@ -691,7 +691,7 @@
    },
    "walmart-us": {
     "p": 12.97,
-    "f": "2026-12-18",
+    "f": "2027-01-01",
     "pres": "Tide Ultra Stain Release 84 fl oz (2.48 L)",
     "url": "https://www.walmart.com/ip/Tide-Ultra-Stain-Release-Liquid-Laundry-Detergent-Original-Scent-84-fl-oz-43-Loads/5927651799"
    },
@@ -735,7 +735,7 @@
    },
    "walmart-us": {
     "p": 9.98,
-    "f": "2026-12-18",
+    "f": "2027-01-01",
     "pres": "Great Value Soft & Strong 12 mega rollos",
     "url": "https://www.walmart.com/ip/Great-Value-Soft-Strong-Premium-Toilet-Paper-12-Mega-Rolls/294238821"
    },
@@ -887,7 +887,7 @@
    },
    "walmart-us": {
     "p": 9.97,
-    "f": "2026-12-18",
+    "f": "2027-01-01",
     "pres": "Pantene Pro-V 27.7 fl oz (819 ml)",
     "url": "https://www.walmart.com/ip/Pantene-ProV-Shampoo-Daily-Moisture-Renewal-277-oz/155024682"
    },
@@ -969,7 +969,7 @@
    },
    "walmart-us": {
     "p": 16.98,
-    "f": "2026-12-18",
+    "f": "2027-01-01",
     "pres": "Pedigree adulto pollo 18 lb (8.16 kg)",
     "url": "https://www.walmart.com/ip/Pedigree-High-Protein-Roasted-Chicken--Vegetable-Flavor-Adult-Dry-Dog-Food-18-lb-Bag/365811940"
    },
@@ -1027,7 +1027,7 @@
    },
    "walmart-us": {
     "p": 6.97,
-    "f": "2026-12-18",
+    "f": "2027-01-01",
     "pres": "Great Value 4 focos LED 60W",
     "url": "https://www.walmart.com/ip/Great-Value-A19-LED-Light-Bulbs-60W-Equivalent-Soft-White-General-Purpose-9-Year-4-Pack/17385660876"
    },
@@ -1181,7 +1181,7 @@
   "carnes-bistec-de-res": {
    "walmart-us": {
     "p": 25.22,
-    "f": "2026-12-18",
+    "f": "2027-01-01",
     "pres": "Milanesa top round (prom. $11.44/lb)",
     "url": "https://www.walmart.com/ip/Top-Round-Beef-for-Milanesa-7-per-Tray-Fresh-0-95-2-3-lb/21553583"
    },
@@ -1201,7 +1201,7 @@
   "carnes-tocino": {
    "walmart-us": {
     "p": 4.54,
-    "f": "2026-12-18",
+    "f": "2027-01-01",
     "pres": "Great Value ahumado 16 oz",
     "url": "https://www.walmart.com/ip/Great-Value-Sliced-Hickory-Smoked-Original-Bacon-16-oz/1526212837"
    },
@@ -1233,7 +1233,7 @@
   "carnes-jamon": {
    "walmart-us": {
     "p": 4.47,
-    "f": "2026-12-18",
+    "f": "2027-01-01",
     "pres": "Great Value cocido 16 oz",
     "url": "https://www.walmart.com/ip/Great-Value-Cooked-Ham-16-oz/10315957"
    },
@@ -1265,7 +1265,7 @@
   "carnes-salmon": {
    "walmart-us": {
     "p": 29.63,
-    "f": "2026-12-18",
+    "f": "2027-01-01",
     "pres": "Marketside Atlántico congelado 1 lb ($13.44/lb)",
     "url": "https://www.walmart.com/ip/Marketside-Skinless-Atlantic-Salmon-Portions-1-lb-Bag-Frozen-Fish/1971171415"
    },
@@ -1302,9 +1302,9 @@
   },
   "frutas-cebolla-blanca": {
    "walmart-us": {
-    "p": 2.73,
-    "f": "2026-12-18",
-    "pres": "a granel ($1.24/lb)",
+    "p": 1.98,
+    "f": "2027-01-01",
+    "pres": "a granel ($0.90/lb, rebajada)",
     "url": "https://www.walmart.com/ip/Fresh-Whole-White-Onions-Each/51259208"
    },
    "calimax": {
@@ -1624,9 +1624,9 @@
   },
   "pan-tortillas-de-maiz": {
    "walmart-us": {
-    "p": 2.12,
-    "f": "2026-12-18",
-    "pres": "Guerrero 80 pzas ($3.98, 6¢/oz)",
+    "p": 1.84,
+    "f": "2027-01-01",
+    "pres": "Guerrero 80 pzas ($3.48, 5.2¢/oz)",
     "url": "https://www.walmart.com/ip/Guerrero-White-Corn-Tortillas-80-Count/12166719"
    },
    "calimax": {
@@ -1683,7 +1683,7 @@
   "desayuno-cereal": {
    "walmart-us": {
     "p": 4.5,
-    "f": "2026-12-18",
+    "f": "2027-01-01",
     "pres": "Kellogg's Corn Flakes 18 oz (510 g, antes $4.98)",
     "url": "https://www.walmart.com/ip/Kellogg-s-Corn-Flakes-Original-Breakfast-Cereal-8-Vitamins-and-Minerals-Family-Size-18-oz/10818608"
    },
@@ -1833,48 +1833,6 @@
  },
  "ofertas": [
   {
-   "tienda": "walmart-us",
-   "texto": "Coca-Cola 2 L (rollback)",
-   "precio": "$1.97 USD (antes $2.97)",
-   "vigencia": "rollback publicado al 18 dic 2026 (sin fecha de término)",
-   "url": "https://www.walmart.com/ip/Coca-Cola-Soda-Pop-2-Liters-Bottle/16618684"
-  },
-  {
-   "tienda": "walmart-us",
-   "texto": "Papa Russet bolsa 5 lb (rollback)",
-   "precio": "$2.47 USD (antes $3.76)",
-   "vigencia": "rollback publicado al 18 dic 2026 (sin fecha de término)",
-   "url": "https://www.walmart.com/ip/Fresh-Whole-Russet-Potatoes-5lb-bag/10447837"
-  },
-  {
-   "tienda": "walmart-us",
-   "texto": "Pechuga de pollo sin hueso, charola familiar (rollback)",
-   "precio": "$2.23 USD/lb promedio (charola $11.15, antes $12.85)",
-   "vigencia": "rollback publicado al 18 dic 2026 (sin fecha de término)",
-   "url": "https://www.walmart.com/ip/Freshness-Guaranteed-Boneless-Skinless-Chicken-Breasts-30--73-lb-Tray/27935840"
-  },
-  {
-   "tienda": "walmart-us",
-   "texto": "Café Folgers Classic Roast 25.9 oz (rollback)",
-   "precio": "$12.96 USD (antes $14.96)",
-   "vigencia": "rollback publicado al 18 dic 2026 (sin fecha de término)",
-   "url": "https://www.walmart.com/ip/Folgers-Classic-Roast-Ground-Coffee-Medium-Roast-25-9-oz-Canister/578550306"
-  },
-  {
-   "tienda": "walmart-us",
-   "texto": "Jabón para trastes Dawn Ultra repuesto 87 fl oz (rollback)",
-   "precio": "$9.94 USD (antes $11.84)",
-   "vigencia": "rollback publicado al 18 dic 2026 (sin fecha de término)",
-   "url": "https://www.walmart.com/ip/Dawn-Ultra-Dishwashing-Liquid-Refill-Jug-Dish-Soap-Original-87-Fl-oz/18159717376"
-  },
-  {
-   "tienda": "walmart-us",
-   "texto": "Cebolla blanca bolsa 3 lb (rollback)",
-   "precio": "$3.29 USD (antes $4.27)",
-   "vigencia": "rollback publicado al 18 dic 2026 (sin fecha de término)",
-   "url": "https://www.walmart.com/ip/Fresh-White-Onions-3-lb-Bag/172435859"
-  },
-  {
    "tienda": "calimax",
    "texto": "Sobres Pedigree 100 g o Whiskas 85 g, 6 piezas",
    "precio": "6 x $63 MXN ($12 c/u)",
@@ -1999,6 +1957,13 @@
    "precio": "$6 USD de descuento",
    "vigencia": "21 dic 2026 al 18 ene 2027",
    "url": "https://www.costco.com/o/-/warehouse-savings"
+  },
+  {
+   "tienda": "walmart-us",
+   "texto": "Cebolla blanca a granel (precio rebajado)",
+   "precio": "$0.90 USD/lb (pieza aprox. $0.64, antes $0.91)",
+   "vigencia": "precio rebajado publicado al 1 ene 2027 (sin fecha de término)",
+   "url": "https://www.walmart.com/ip/Fresh-Whole-White-Onions-Each/51259208"
   }
  ]
 }
